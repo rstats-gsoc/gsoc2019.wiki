@@ -68,3 +68,13 @@ MENTORS: please think of some tests for prospective students.
 ** Solutions of tests
 
 Students, please post a link to your test results here.
+
+Name: Adithya Shashidhara Shettar
+
+Email: ashettar@es.iitr.ac.in
+
+University: Indian Institute of Technology, Roorkee
+
+Course: Integrated MTech Geophysical Technology
+
+Solution to Easy Test: [[https://github.com/aditator/Seg3IsBack/blob/master/Tests.md][Easy Test]]
