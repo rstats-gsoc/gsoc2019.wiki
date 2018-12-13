@@ -78,3 +78,4 @@ University: Indian Institute of Technology, Roorkee
 Course: Integrated MTech Geophysical Technology
 
 Solution to Easy Test: [[https://github.com/aditator/Seg3IsBack/blob/master/Tests.md][Easy Test]]
+Solution to Medium Test: [[https://github.com/aditator/GSoc-2019/blob/master/README.md][Medium Test]]
