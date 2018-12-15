@@ -1,6 +1,6 @@
 ** Background
 
-[[https://github.com/tdhock/animint][Animint]] is an R package for making interactive animated data
+[[https://github.com/tdhock/animint2][animint2]] is an R package for making interactive animated data
 visualizations on the web, using ggplot syntax and two new keywords:
 - *showSelected=variable* means that only the subset of the data that
   corresponds to the selected value of *variable* will be shown.
@@ -8,11 +8,8 @@ visualizations on the web, using ggplot syntax and two new keywords:
   change the currently selected value of *variable*.
 Toby Dylan Hocking initiated the project in 2013, and Susan VanderPlas
 (2013), Carson Sievert (2014), Tony Tsai (2015), Kevin Ferris (2015),
-and Faizan Khan (2016-2017) have provided important contributions during
-previous GSOC projects.
-
-[[https://github.com/tdhock/animint2][Animint2]] is a re-write of animint, intended to be easier to install
-and put on CRAN (which is the goal of this GSOC project).
+Faizan Khan (2016-2017), and Vivek Kumar have provided important
+contributions during previous GSOC projects.
 
 ** Related work
 
@@ -41,30 +38,15 @@ For even more related work see the [[http://cran.r-project.org/web/views/Graphic
 views on CRAN, and [[http://www.cs.ubc.ca/group/infovis/resources.shtml][Visualization design resources from the UBC InfoVis
 Group]].
 
-** GSOC 2018 coding project: animint2 on CRAN
+** GSOC 2018 coding project: new animint2 features
 
-Currently animint2 depends on [[https://github.com/faizan-khan-iit/ggplot2/tree/validate-params][faizan-khan-iit/ggplot2@validate-params]],
-which is a fork of ggplot2 (the forked pacakge was re-named
-ggplot2Animint) with a few modifications necessary for defining
-interactive ggplots. However there is a major issue that needs to be
-fixed: S3 methods for =ggplot= objects defined in the standard
-=ggplot2= package conflict with the objects/methods used for
-animint. The goal of this GSOC project is to fix this and clean up
-animint2 in preparation for a CRAN submission:
-- copy all the code from Faizan's ggplot2 fork into a new branch of
-  animint2, so we only need to submit/maintain animint2 on CRAN
-  (rather than both ggplot2Animint and animint2).
-- change =ggplot= function to =a_plot= and change the class/method
-  names as well, so that the new =aplot= objects/methods do not
-  conflict with ggplot2.
-- change functions such as =geom_point= to =a_geom_point= -- the
-  prefixed =a_= is for easy tab completion for all animint2 functions.
-- Run R CMD check --as-cran and eliminate all ERRORs and WARNINGs,
-  then submit to CRAN at the end of GSOC.
+The goal of this GSOC project is to implement new features for
+animint2 in order to make it possible to do more kinds of interactive
+data visualization, and to more easily maintain the code.
 
-An ideal student project also will implement several new features to
-Animint, and also write some tests and documentation (vignette, web
-page, [[http://kferris10.github.io/AnimintBlog/][blog]]). Some [[https://github.com/tdhock/animint/blob/master/NEWS][important items from the TODO list]]:
+An ideal student project will also plan to write some tests and
+documentation (vignette, web page, [[http://kferris10.github.io/AnimintBlog/][blog]]). Some [[https://github.com/tdhock/animint/blob/master/NEWS][important items from
+the TODO list]]:
 - object-oriented implementation of geoms -- currently they are
   implemented with a lot of conditional code (if geom is point then,
   else if geom is rect then, etc). Move that code to a new method
@@ -74,7 +56,6 @@ page, [[http://kferris10.github.io/AnimintBlog/][blog]]). Some [[https://github.
   =merge= function allows combining the ENTER and UPDATE selections,
   which reduces duplication and can make animint.js code easier to
   understand, [[https://medium.com/@mbostock/what-makes-software-good-943557f8a488#.us4uzn75p][as explained in this article]].
-- htmlwidgets/crosstalk support -- [[https://github.com/ropensci/plotly/blob/cef67b6651c5d329d28cae26a9581e46ac97fbc6/tests/testthat/test-animate-highlight.R][see how Carson did this with plotly]].
 - New aesthetics that only make sense on the web/SVG (not in ggplot2),
   for example [[https://github.com/tdhock/animint/issues/32][an aesthetic for stroke-opacity and fill-opacity]].
 - Support for [[https://github.com/tdhock/animint/pull/31][multiple clickSelects aesthetics per geom]].
@@ -83,15 +64,15 @@ page, [[http://kferris10.github.io/AnimintBlog/][blog]]). Some [[https://github.
   for all other geoms. This should be configurable using new
   aesthetics such as selected.color, selected.alpha, etc.
 - introduce dependency on data.table, so that data visualizations with
-  large data sets can be compiled faster.
+  large data sets can be compiled faster. The example to
+  benchmark would be [[https://github.com/tdhock/animint-book/blob/master/Ch14-PeakSegJoint.Rmd][the PeakSegJoint data viz]].
 - New [[https://github.com/tdhock/animint/issues/117][hoverSelects]] aesthetic which updates the selection just by
   hovering the mouse over an element, [[https://github.com/ropensci/RSelenium/issues/59][including tests that simulate
   mouseover/mouseout events]].
 - Last year Faizan implemented updating of axes/legends after changing
   the currently displayed data subset. Currently the computations are
-  done in the compiler but there are some limitations (ask
-  @faizan-khan-iit), so it would be preferable to move the
-  computations to the renderer.
+  done in the compiler but there are some limitations, so it would be
+  preferable to move the computations to the renderer.
 - Compute stats based on the current subset, e.g. [[http://dc-js.github.io/dc.js/crime/index.html][total homicides]],
   maybe animint syntax [[https://github.com/tdhock/animint/blob/master/inst/examples/stats.R][like this]].
 Any other ideas for improving Animint are welcome as well!
@@ -100,7 +81,7 @@ Any other ideas for improving Animint are welcome as well!
 
 Animint already provides useRs with some unique features for
 interactive data visualization. At the end of GSOC, the animint2
-package will be more portable, and perhaps have even more features,
+package will be easier to maintain, and have even more features,
 tests, and documentation.
 
 ** Frequently Asked Questions
@@ -114,7 +95,8 @@ blocks examples]].
 ** Mentors
 
 Please get in touch with [[https://github.com/tdhock][Toby Dylan Hocking]] <tdhock5@gmail.com> and
-[[https://github.com/faizan-khan-iit][Faizan Khan]] <faizan.khan.iitbhu@gmail.com> after completing at least one of the tests below.
+[[https://github.com/faizan-khan-iit][Faizan Khan]] <faizan.khan.iitbhu@gmail.com> after completing at least
+one of the tests below.
 
 ** Tests
 
@@ -147,7 +129,10 @@ be selected.
 - Hard: write a [[https://github.com/tdhock/animint/wiki/Testing][testthat unit test]] based on one of your Animint
   visualizations. Fork animint and add a renderer test (using
   animint2HTML) to tests/testthat/test-renderer3-YOUR-TEST.R, then
-  send us a Pull Request.
+  send us a Pull Request. Upload a screencast to youtube that shows
+  you executing your test from the R command line (make sure to show
+  two windows, a remote-controlled browser window rendering the data
+  viz, and the R script/terminal that executes the test code).
 
 ** Solutions of tests
 

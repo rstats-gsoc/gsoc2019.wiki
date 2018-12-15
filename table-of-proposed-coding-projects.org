@@ -10,6 +10,7 @@ Test and post a link to your solution on the proposal's wiki page.
 | [[Animated interactive ggplots]] | need students | TD Hocking, F Khan    | JavaScript       |
 | [[Segmentor3IsBack]]             | need students | A Cleynen, TD Hocking | C++              |
 | [[data.table]]                   | need students | Matt Dowle            | C                |
+| [[file:fuzz-testing.org][Fuzz testing]]                 | need students | A Groce, TD Hocking   | C++              |
 
 Project ideas have a 'Status' column which describes the current
 status of mentor and student interest.  Project ideas where no student
