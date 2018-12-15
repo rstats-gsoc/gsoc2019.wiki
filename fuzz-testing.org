@@ -15,7 +15,7 @@ testing framework that allows easy testing of C++ programs with fuzzers.
 - [[https://github.com/r-lib/testthat][testthat]] provides functions for defining tests, similar to
   deepstate.
 
-** GSOC 2018 coding project: deepstate for R
+** GSOC coding project: deepstate for R
 
 The goal of this GSOC project is to implement new features for
 defining unit tests in R code that can be used with deepstate/fuzzers.

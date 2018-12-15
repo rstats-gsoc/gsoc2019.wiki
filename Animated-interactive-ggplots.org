@@ -38,7 +38,7 @@ For even more related work see the [[http://cran.r-project.org/web/views/Graphic
 views on CRAN, and [[http://www.cs.ubc.ca/group/infovis/resources.shtml][Visualization design resources from the UBC InfoVis
 Group]].
 
-** GSOC 2018 coding project: new animint2 features
+** GSOC coding project: new animint2 features
 
 The goal of this GSOC project is to implement new features for
 animint2 in order to make it possible to do more kinds of interactive
