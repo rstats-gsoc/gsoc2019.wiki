@@ -52,7 +52,7 @@ be selected.
 - Students, please post a link to your test results here.
   Name: Ronnie Gandhi
 
-  Email:gronnie@cs.iitr.ac.in
+  Email: gronnie@cs.iitr.ac.in
 
   Website: [[https://bit.ly/2QiU0Rn][RonnieGandhi]]
 
