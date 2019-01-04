@@ -2,23 +2,24 @@
 
 Most R packages that implement neural networks of perceptron type (one input layer, one normalized layer, one hidden layer with nonlinear activation function usually tanh, one normalized layer, one output output layer) for regression purpose (i.e. NN(X1, ..., Xn) = E[Y], as opposite to classification) use very poor learning algorithm(s) and never find the global minimum of the objective function in the parameter space. Most of the time, a first order algorithm is used when neural networks, as any nonlinear function, require a second order algorithm. 
 
-In 2015, I conducted a private benchmark on more than 20 R packages with a few datasets that I know well. The result was a disaster. More than 18 packages did not converge correctly and only 2 packages found the right values. I feel that an updated and more formal evaluation should be usefull for the whole R community and would like to invite a student to conduct new tests under my guidance and publish the results in one task view and in the R-Journal.
+In 2015, I conducted a private benchmark on more than 20 R packages with a few datasets that I know well. The result was a disaster. More than 18 packages did not converge correctly and only 2 packages found the right values. I feel that an updated and more formal evaluation should be useful for the whole R community and would like to invite a student to conduct new tests under my guidance and publish the results in one task view and in the R-Journal.
 
 
 ** Related work
 
-What other R packages with similar functionality already exist? Why
-aren't they good enough?
+Such a benchmark has never been conducted so far (on R packages). This work 
+
 
 ** Details of your coding project
 
-What exactly do you want your student to code in the 3-month deadline?
-What functions? What do they do? Docs? Tests? Vignettes?
+We expect a student with a sound knowledge of nonlinear regression algorithms (BFGS, Levenberg-Marquardt). The purpose of this work is to benchmark 20 to 30 R packages with 3 to 5 simple datasets and write a comprehensive report on the performance of each package.
+
+A simple code to call each package, test them against the datasets and collect the results is to be written. This can lead to a meta-package. The biggest effort will be on writing the results in a nice report, for instance directly in the R-Journal format (which can be easily accessed through the "rticles" package).
+
 
 ** Expected impact
 
-Mentors, please explain how this project will produce a useful package
-for the R community.
+With this work, we wish to alert R users about the varying performance of neural network packages. We expect a bigger impact on package authors and maintainer and wish that such a benchmark will convince them to shift to better algorithms.
 
 ** Mentors
 
