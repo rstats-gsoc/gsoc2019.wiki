@@ -7,9 +7,9 @@ In 2015, I conducted a private benchmark on more than 20 R packages with a few d
 
 ** Related work
 
-Such a benchmark has never been conducted so far (on R packages). This work is supported by 
-[[https://www.psiweb.org/sigs-special-interest-groups/aims][AIM]] who received some funding from the R-Consortium 
-[[https://www.r-consortium.org/projects/awarded-projects][R-Consortium]]. 
+Such a benchmark has never been conducted so far (on R packages). This work is acknowledged by 
+[[https://www.psiweb.org/sigs-special-interest-groups/aims][AIM SIG]] who received some funding from the 
+[[https://www.r-consortium.org/projects/awarded-projects][R-Consortium]] (section /PSI application for collaboration to create online R package validation repository/). Results will be published on their web pages. Some connections can also be established with [[https://gitlab.com/nashjc/histoRicalg][histoRicalg]]. 
 
 
 ** Details of your coding project
@@ -21,7 +21,7 @@ A simple code to call each package, test them against the datasets and collect t
 
 ** Expected impact
 
-With this work, we wish to alert R users about the varying performance of neural network packages. We expect a bigger impact on package authors and maintainer and wish that such a benchmark will convince them to shift to better algorithms.
+With this work, we wish to alert R users about the varying performance of neural network packages. We expect a bigger impact on package maintainer and authors and hope that such a benchmark will convince them to shift to better algorithms.
 
 ** Mentors
 
@@ -36,11 +36,13 @@ Students, please contact mentors below after completing at least one of the test
 ** Tests
 
 Students, please do one or more of the following tests before contacting the mentors above.
-- Can you explain the difference between first and second order algorithm?
-- Can you site a few books on this topic? Which one have you read? understood?
+- Can you explain the difference between first and second order algorithms?
+- Can you cite a few books on this topic? Which one have you read? understood?
 - Is back-propagation necessary for neural networks?
 - Is back-propagation useful for neural networks? Why?
 - How many local minima can you expect after regression?
+- In case of several outputs, why is it better to have one model per output?
+- Give a few examples of your R code.
 
 
 /MENTORS: write several tests that potential students can do to demonstrate their capabilities for this particular project./
