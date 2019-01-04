@@ -1,7 +1,9 @@
 ** Background
 
-Explain the motivation for your coding project. What problem would it
-solve?
+Most R packages that implement neural networks of perceptron type (one input layer, one normalized layer, one hidden layer with nonlinear activation function usually tanh, one normalized layer, one output output layer) for regression purpose (i.e. NN(X1, ..., Xn) = E[Y], as opposite to classification) use very poor learning algorithm(s) and never find the global minimum of the objective function in the parameter space. Most of the time, a first order algorithm is used when neural networks, as any nonlinear function, require a second order algorithm. 
+
+In 2015, I conducted a private benchmark on more than 20 R packages with a few datasets that I know well. The result was a disaster. More than 18 packages did not converge correctly and only 2 packages found the right values. I feel that an updated and more formal evaluation should be usefull for the whole R community and would like to invite a student to conduct new tests under my guidance and publish the results in one task view and in the R-Journal.
+
 
 ** Related work
 
