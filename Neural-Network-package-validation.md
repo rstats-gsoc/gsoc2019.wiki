@@ -5,9 +5,13 @@ Most R packages that implement neural networks of perceptron type (one input lay
 In 2015, I conducted a private benchmark on more than 20 R packages with a few datasets that I know well. The result was a disaster. More than 18 packages did not converge correctly and only 2 packages found the right values. I feel that an updated and more formal evaluation should be useful for the whole R community and would like to invite a student to conduct new tests under my guidance and publish the results in one task view and in the R-Journal.
 
 
-** Related work
+## Related work
 
-Such a benchmark has never been conducted so far (on R packages). This work 
+Such a benchmark has never been conducted so far (on R packages). This work is supported by 
+[[https://www.psiweb.org/sigs-special-interest-groups/aims][AIM]] who received some funding from the R-Consortium 
+[[https://www.r-consortium.org/projects/awarded-projects][R-Consortium]]. 
+
+
 
 
 ** Details of your coding project
