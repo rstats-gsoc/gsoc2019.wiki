@@ -7,6 +7,7 @@ Test and post a link to your solution on the proposal's wiki page.
 | Proposal                     | Status        | Mentors               | Non-R languages? |
 |------------------------------+---------------+-----------------------+------------------|
 | [[MENTORS: Copy this template!]] |               |                       |                  |
+| [[Neural Network package validation]] | need students | P Kiener, C Dutang    |                  |
 | [[Animated interactive ggplots]] | need students | TD Hocking, F Khan    | JavaScript       |
 | [[Segmentor3IsBack]]             | need students | A Cleynen, TD Hocking | C++              |
 | [[data.table]]                   | need students | Matt Dowle            | C                |
