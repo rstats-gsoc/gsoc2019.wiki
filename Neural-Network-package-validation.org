@@ -55,6 +55,6 @@ Students, please do one or more of the following tests before contacting the men
 
 ** Solutions of tests
 
-Students, please send your test results to Patrice Kiener <fattailsr@inmodelia.com>. One attached file at a maximum or a *.7z compressed file. 
+Students, please send your test results to Patrice Kiener <fattailsr@inmodelia.com>. List your answer to the various question in the body of the email. For the R code, one attached file at a maximum or a *.7z compressed file with a few files. 
 
 
