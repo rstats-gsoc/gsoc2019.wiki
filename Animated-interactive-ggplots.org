@@ -139,11 +139,17 @@ be selected.
 - Students, please post a link to your test results here.
 
 Name: Anshul Goel
+
 Course: BS_MS Student in Economics (majorly Econometrics)
+
 University: Indian Institute of Technology, Kanpur
+
 email: anshul96go@gmail.com, ganshul@iitk.ac.in
 
-Output: [[http://bl.ocks.org/anshul96go/raw/318a0cded4f5ed38c710628b53359525/][Result]]
+Output: 
+
+[[http://bl.ocks.org/anshul96go/raw/318a0cded4f5ed38c710628b53359525/][Result]]
+
 [[https://github.com/anshul96go/R_animint2][Code]]
 
 
