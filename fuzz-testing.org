@@ -1,24 +1,28 @@
 ** Background
 
 Fuzzers are computer programs that are used to detect security holes
-in other programs, by sending those programs inputs that are initially
-random, but eventually learned to be pathological. [[https://github.com/trailofbits/deepstate][deepstate]] is a
-testing framework that allows easy testing of C++ programs with fuzzers. 
+in other programs, by sending those programs inputs that may fall outside the expected inputs, and thus reveal subtle bugs in the code.  Most such fuzzers are driven by code coverage.  Some fuzzers learn from previous inputs and results to produce inputs that exercise the code under test more effectively. [[https://github.com/trailofbits/deepstate][DeepState]] is a
+testing framework that allows easy testing of C and C++ programs with sophisticated fuzzers. R has some simple random testers, but no _coverage-driven_ fuzzers that learn to produce interesting inputs.
 
 ** Related work
 
 - [[https://github.com/mdlincoln/fuzzr][fuzzr]] provides less sophisticated random testing of R
   functions. (and no framework for writing unit tests)
 - [[https://github.com/r-lib/covr][covr]] provides instrumentation of R code for unit
-  testing. (instrumentation is also necessary for fuzzers to learn a
+  testing. (instrumentation is required for more sophisticated fuzzers to learn a
   function from inputs to the execution path through the code)
 - [[https://github.com/r-lib/testthat][testthat]] provides functions for defining tests, similar to
   deepstate.
 
-** GSOC coding project: deepstate for R
+** GSOC coding project: "DeepState" for R
 
 The goal of this GSOC project is to implement new features for
-defining unit tests in R code that can be used with deepstate/fuzzers.
+defining unit tests in R code with coverage-driven fuzzing support.
+If feasible, a DeepState-like approach that allows multiple back-end
+fuzzers would be good; however, instrumentation that would make this
+useful may be hard to achieve.  For an example of such an effort, see
+[python-afl](https://github.com/jwilk/python-afl), which instruments non-compiled
+Python code so that [AFL](http://lcamtuf.coredump.cx/afl/), a well-known and very successful fuzzer, can test Python.
 
 After implementing the framework, we will use it to detect bugs in
 several widely used R packages (including base R).
@@ -27,7 +31,7 @@ TODO more detailed goals.
 
 ** Expected impact
 
-Currently R package developeRs do not systematically use random
+Currently R package developers do not systematically use random
 testing on their code; this project would make it much easier to do
 so. If we end up detecting new bugs in R packages, it will result in
 improvements to these packages.
