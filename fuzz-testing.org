@@ -21,8 +21,8 @@ defining unit tests in R code with coverage-driven fuzzing support.
 If feasible, a DeepState-like approach that allows multiple back-end
 fuzzers would be good; however, instrumentation that would make this
 useful may be hard to achieve.  For an example of such an effort, see
-[python-afl](https://github.com/jwilk/python-afl), which instruments non-compiled
-Python code so that [AFL](http://lcamtuf.coredump.cx/afl/), a well-known and very successful fuzzer, can test Python.
+[[https://github.com/jwilk/python-afl][python-afl]], which instruments non-compiled
+Python code so that [[http://lcamtuf.coredump.cx/afl/][AFL]], a well-known and very successful fuzzer, can test Python.
 
 After implementing the framework, we will use it to detect bugs in
 several widely used R packages (including base R).
