@@ -8,8 +8,10 @@ visualizations on the web, using ggplot syntax and two new keywords:
   change the currently selected value of *variable*.
 Toby Dylan Hocking initiated the project in 2013, and Susan VanderPlas
 (2013), Carson Sievert (2014), Tony Tsai (2015), Kevin Ferris (2015),
-Faizan Khan (2016-2017), and Vivek Kumar have provided important
+Faizan Khan (2016-2017), and Vivek Kumar (2018) have provided important
 contributions during previous GSOC projects.
+
+[[http://members.cbio.mines-paristech.fr/~thocking/animint2-manual/Ch02-ggplot2.html][The animint2 manual]] is the definitive reference on how to design data visualizations using animint2.
 
 ** Related work
 
