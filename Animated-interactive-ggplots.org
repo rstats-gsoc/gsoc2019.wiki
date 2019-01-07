@@ -147,9 +147,7 @@ University: Indian Institute of Technology, Kanpur
 email: anshul96go@gmail.com, ganshul@iitk.ac.in
 
 Output: 
-
-[[http://bl.ocks.org/anshul96go/raw/318a0cded4f5ed38c710628b53359525/][Result]]
-
+[[http://bl.ocks.org/anshul96go/raw/3c8a70d3c7f9ae1f7701be9d1a127d9d/][Result]]
 [[https://github.com/anshul96go/R_animint2][Code]]
 
 
