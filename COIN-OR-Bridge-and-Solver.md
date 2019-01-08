@@ -17,6 +17,14 @@ There are two or three COIN-OR solvers that have been integrated with R, Symphon
 
 > What exactly do you want your student to code in the 3-month deadline? What functions? What do they do? Docs? Tests? Vignettes?
 
+The goal of this project is:
+
+- to make available one or two of the COIN-OR solvers for the R optimization community, preferably Ipopt and one of the Mixed-Integer Non-Linear Programs (MINLP);
+
+- to provide the necessary infrastructure to make it possible to more easily integrate other solvers in R;
+
+- describe a procedure and document it in a vignette or article to make integrating more solvers a straightforward task.
+
 
 ## Expected impact
 
