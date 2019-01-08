@@ -23,7 +23,7 @@ The goal of this project is:
 
 - to provide the necessary infrastructure to make it possible to more easily integrate other solvers in R;
 
-- describe a procedure and document it in a vignette or article to make integrating more solvers a straightforward task.
+- to describe a procedure and document it in a vignette or article to make integrating more solvers a straightforward task.
 
 
 ## Expected impact
