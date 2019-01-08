@@ -30,10 +30,11 @@ Selected events from the [[https://developers.google.com/open-source/gsoc/timeli
 
 | When   | What                  |
 |--------+-----------------------|
-|  | Org applications      |
-|  | Student applications  |
-|  | Student coding period |
-|  | Phase 1 evals         |
-|  | Phase 2 evals         |
-|  | Final evals           |
+| Feb 6  | Org applications due      |
+| Feb 26 | List of accepted orgs published |
+| April 9 | Student applications due  |
+| May 27 - Aug 26 | Student coding period |
+| June 28 | Phase 1 evals         |
+| July 26 | Phase 2 evals         |
+| Sept 2 | Final evals           |
 
