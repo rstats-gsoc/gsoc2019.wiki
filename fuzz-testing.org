@@ -27,7 +27,27 @@ Python code so that [[http://lcamtuf.coredump.cx/afl/][AFL]], a well-known and v
 After implementing the framework, we will use it to detect bugs in
 several widely used R packages (including base R).
 
-TODO more detailed goals.
+*** Project idea 1: mutated inputs to R functions
+
+The fuzzr package generates random inputs from scratch in order to test R functions. For this idea we would use a different approach for generating inputs: start with a random input (arg1, arg2, arg3) for an R function, and then mutate that argument based on code coverage criteria. 
+- interesting inputs are ones that result in more code coverage.
+- keep a queue of interesting inputs to use, ranked by interest.
+- coverage used to select which of the arguments to mutate.
+- need to define functions in R for mutating various basic (atomic vectors) and complex types (list, data frame).
+
+*** Project idea 2: interfacing DeepState with R
+
+This idea is a bit more complicated, probably only should be attempted by a very talented student.
+
+Create an R package that provides a function =fuzz_C(Rfun)= which takes as input an R function =Rfun= that uses =.C= to call compiled C/C++ code. 
+- analyze the source code of =Rfun= to determine valid input types to the .C call (types and lengths of atomic vectors).
+- analyze if-stop/stopifnot R code to determine valid input values.
+- generate DeepState C++ code based on the inferred valid inputs.
+- use DeepState with fuzzer e.g. AFL or libfuzzer to detect new crashes.
+- may also try correctness testing by analyzing R test cases.
+
+Examples of code that uses .C to call compiled code, passing atomic vectors:
+- [[https://github.com/tdhock/PeakSegOptimal/blob/master/R/PeakSegFPOP.R][PeakSegFPOP R function]]
 
 ** Expected impact
 
@@ -48,8 +68,8 @@ Do one or several --- doing more hard tests makes you more likely to
 be selected.
 - Easy: use fuzzr on one of your favorite R functions, and post the
   results to a gist.
-- Medium: TODO
-- Hard: TODO
+- Medium: write R functions for mutating input values of various types (numeric, integer, data.frame). The function should take one R object as input, and return an object of the same type, but with mutated values.
+- Hard: use covr to write an R function that takes as input an R package, and outputs unique coverage sets for each R function in that package --- what are the lines of code that only it runs?
 
 ** Solutions of tests
 
