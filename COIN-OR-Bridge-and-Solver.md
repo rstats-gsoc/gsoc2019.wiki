@@ -2,16 +2,16 @@
 
 > Explain the motivation for your coding project. What problem would it solve?
 
-COIN-OR, the "Computational Infrastructure for Operations Research", is an initiqative of the ... that provides open source software for the operations research community, especially in the area of optimization solvers. The COIN-OR [Projects](https://www.coin-or.org/projects/) Web site provides links to celebrated optimization software projects,e.g., Ipopt, BONMIN, or Couenne, to name a few.
+COIN-OR, the "Computational Infrastructure for Operations Research", is an initiative of the COIN-OR Foundation that provides open source software for the operations research community, especially in the area of optimization solvers. The COIN-OR [Projects](https://www.coin-or.org/projects/) Web site provides links to celebrated optimization software projects,e.g., Ipopt, BONMIN, or Couenne, to name a few.
 
-This project shall generate a procedure to make COIN-OR optimization software available for the R community, provide code to bridge to some of these solvers, and proof this concept by wrapping two solvers, preferably Ipopt and Couenne, into R packages redy to be published on CRAN.
+This project shall generate a procedure to make COIN-OR optimization software available for the R community, provide code to bridge to some of these solvers, and proof this concept by wrapping two solvers, preferably Ipopt and Couenne, into R packages ready to be published on CRAN.
 
 
 ## Related work
 
 > What other R packages with similar functionality already exist? Why aren't they good enough?
 
-There are two or three COIN-OR solvers that have been integrated with R, Symphony and CLC/CBC for example, but in general it is still unclear how to do this efficiently for other solvers.
+There are two or three COIN-OR solvers that have been integrated with R, Symphony and CLC/CBC for example, but in general, it is still unclear how to do this efficiently for other solvers.
 
 ## Details of your coding project
 
@@ -48,7 +48,7 @@ COIN-OR is a lively community that produces excellent software in optimization a
 
 - Solve several optimization test problems with the help of these installed solvers, writing the objective functions in C.
 
-- Find Python and/or Julia packages that wrap COIN-OR solvers, find out how they integrate these solvers, and solve the test problems within these environments.
+- Find Python and/or Julia packages that wrap COIN-OR solvers, find out how they integrate these solvers and solve the test problems within these environments.
 
 - Look at R packages that wrap COIN-OR solvers (see above) and describe how they solve the infrastructure challenge of installing and integrating.
 
