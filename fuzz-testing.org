@@ -89,4 +89,4 @@ be selected.
 
   Solution to Medium Test: [[https://gist.github.com/RonnieGandhi/eda09b5788a26ea490072ac7f37f680e][Medium]]
 
-  Solution to Hard Test: TODO
+  Solution to Hard Test: [[https://gist.github.com/RonnieGandhi/1457b00564d19aa9288c64d68b36ce6f][Hard]]
