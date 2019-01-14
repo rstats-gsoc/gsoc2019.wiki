@@ -11,18 +11,22 @@ aren't they good enough?
 ** Details of your coding project
 
 Find one or more students to fix/close some of the hundreds of
-outstanding [[https://github.com/Rdatatable/data.table/issues][issues]]. TODO add more details.
-- details about which issues are a priority for a 3-month project.
-- Are there separate groups of issues that would be good to assign to
-  separate students? 
-- Maybe one student could work on code coverage and/or performance
-  testing ([[https://github.com/analyticalmonk/Rperform][Rperform]]).
+outstanding [[https://github.com/Rdatatable/data.table/issues][issues]]. 
+
+Maybe would be good to start with the [[https://github.com/Rdatatable/data.table/issues?q=is%3Aissue+is%3Aopen+label%3Abeginner-task][issues labeled as beginner-task]].
 
 ** Expected impact
-
-TODO: describe how this project will help data.table and the larger R
-community.
+data.table is one of the most widely used R packages.
 
 ** Mentors/tests
 
-- Toby Dylan Hocking <toby.hocking@r-project.org> is a user of data.table, and can be a mentor, but there needs to be two mentors. So any potential students would need to find a second co-mentor who is familiar with the data.table internals. Arun Srinivasan, co-author of data.table, does not have enough time to mentor for GSOC2018. To find a co-mentor I would suggest finding an outstanding data.table issue, and then submit a Pull Request (PR) which fixes the issue, in order to prove that you have the skills needed to contribute to data.table. After your PR is merged, ask the person who merged it if they can mentor you in GSOC.
+If a student can look at what exists already, define their own tests and really want to be mentored then Matt Dowle will consider being a mentor (TDH copied this from RGSOC2018).  There is a ton of material in the slides, videos and over 6,000 stack overflow questions and answers.  If they can find the material for themselves and work out what they feel is most important  -- that is the test.  My measure of a good student is if they can work it out for themselves and define their own project.
+
+If any student shows the initiative to look at the project, search the project and discussions about it, and pick something off to work on that interests them,  I'll consider mentoring them. That's the test.
+
+It would be easier for me if a student approached and said something like : 
+
+-  "I want to do some serious C at low level". I could then propose something there.  
+-  "I want to write documentation/vignette/whitepaper". Then I could suggest writing about data.table code that hasn't been written about before.
+-  "I want to close 100 issues, one per day".  Then maybe I could pick the ones where that might be possible.
+-  or anything else like that
