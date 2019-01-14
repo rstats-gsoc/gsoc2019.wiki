@@ -91,7 +91,7 @@ be selected.
 
   Solution to Hard Test: [[https://gist.github.com/RonnieGandhi/1457b00564d19aa9288c64d68b36ce6f][Hard]]
 
-* Name: Rohan Dudeja
+- Name: Rohan Dudeja
 
   Email: f2016516@pilani.bits-pilani.ac.in
 
