@@ -1,7 +1,6 @@
 ** Background
 
-The [[https://github.com/Rdatatable/data.table][data.table]] package is an invaluable tool for data analysis. TODO
-more background info.
+The [[https://github.com/Rdatatable/data.table][data.table]] package is an invaluable tool for data analysis and manipulation.
 
 ** Related work /impact
 
