@@ -3,11 +3,9 @@
 The [[https://github.com/Rdatatable/data.table][data.table]] package is an invaluable tool for data analysis. TODO
 more background info.
 
-** Related work
+** Related work /impact
 
-TODO What other R packages with similar functionality already exist? Why
-aren't they good enough?
-
+data.table is one of the most widely used R packages.
 ** Details of your coding project
 
 Find one or more students to fix/close some of the hundreds of
@@ -15,8 +13,6 @@ outstanding [[https://github.com/Rdatatable/data.table/issues][issues]].
 
 Maybe would be good to start with the [[https://github.com/Rdatatable/data.table/issues?q=is%3Aissue+is%3Aopen+label%3Abeginner-task][issues labeled as beginner-task]].
 
-** Expected impact
-data.table is one of the most widely used R packages.
 
 ** Mentors/tests
 
