@@ -2,7 +2,7 @@
 
 Most R packages that implement neural networks of perceptron type (one input layer, one normalized layer, one hidden layer with nonlinear activation function usually tanh(), one normalized layer, one output output layer) for regression purpose (i.e. NN(X1, ..., Xn) = E[Y], as opposite to classification) use very poor learning algorithm(s) and never find the global minimum of the objective function in the parameter space. Most of the time, a first order algorithm is used when neural networks, as any nonlinear function, require a second order algorithm. 
 
-In 2015, I conducted a private benchmark on more than 20 R packages with a few datasets that I know well. The result was a disaster. More than 18 packages did not converge correctly and only 2 packages found the right values. I feel that an updated and more formal evaluation should be useful for the whole R community and would like to invite a student to conduct new tests under my guidance and publish the results in one task view and in the R-Journal.
+In 2015, Patrice Kiener conducted a private benchmark on more than 20 R packages with a few known datasets. The result was a disaster. More than 18 packages did not converge correctly and only 2 packages found the right values. Patrice Kiener conclude that an updated and more formal evaluation should be useful for the whole R community. He would like to invite a student to conduct new comprehensive and automatic tests and publish the results in one task view and in the R-Journal.
 
 
 ** Related work
@@ -14,9 +14,10 @@ Such a benchmark has never been conducted so far (on R packages). This work is a
 
 ** Details of your coding project
 
-We expect a student with a sound knowledge of nonlinear regression algorithms (BFGS, Levenberg-Marquardt). The purpose of this work is to benchmark 20 to 30 R packages with 3 to 5 simple datasets and write a comprehensive report on the performance of each package.
+We expect a student with a sound knowledge of nonlinear regression algorithms (BFGS, Levenberg-Marquardt). The purpose of this work is (1) to benchmark 20 to 30 R packages with 3 to 5 simple datasets and (2) to write a comprehensive report on the performance of each package. 
 
-A simple code to call each package, test them against the datasets and collect the results is to be written. This can lead to a meta-package. The biggest effort will be on writing the results in a nice report, for instance directly in the R-Journal format (which can be easily accessed through the "rticles" package).
+(1) A simple code to call each package, test them against the datasets and collect the results is to be written. This can lead to a meta-package to ease the benchmark procedure as well as to perform another benchmark in the future. 
+(2) The biggest effort will be on writing the results in a nice report : The report may include also an introduction to both neural network and optimization methods. Furthermore, the report may follow directly the R-Journal format (which can be easily accessed through the "rticles" package).
 
 
 ** Expected impact
@@ -28,9 +29,7 @@ With this work, we wish to alert R users about the varying performance of neural
 Students, please contact mentors below after completing at least one of the tests below.
 
 - Patrice Kiener <fattailsr@inmodelia.com> is the author of the R package FatTailsR and has 18 years of experience with neural networks of perceptron type. 
-- Christophe Dutang <christophe.dutang@ensimag.fr> has authored more than 10 packages, maintains the task view related to Distributions and has previous GSOC experience with NAME_OF_OPEN_SOURCE_ORGANIZATION in 2015-2016.
-
-/MENTORS: fill in this part. each project needs 2 mentors. One should be an expert R programmer with previous package development experience, and the other can be a domain expert in some other field or application area (optimization, bioinformatics, machine learning, data viz, etc). Ideally one of the two mentors should have previous experience with GSOC (either as a student or mentor). Please provide contact info for each mentor, along with qualifications. Example:/
+- Christophe Dutang <christophe.dutang@ensimag.fr> has authored more than 10 packages, maintains the task views related to Probability Distributions and Extreme Value Analysis. He also had previous GSOC experience with the markovchain package in 2015 and 2016, see https://summerofcode.withgoogle.com/archive/2016/projects/6215670362537984/.
 
 
 ** Tests
