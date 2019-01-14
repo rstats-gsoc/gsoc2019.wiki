@@ -22,7 +22,7 @@ We expect a student with a sound knowledge of nonlinear regression algorithms (B
 
 ** Expected impact
 
-With this work, we wish to alert R users about the varying performance of neural network packages. We expect a bigger impact on package maintainer and authors and hope that such a benchmark will convince them to shift to better algorithms.
+With this work, we wish to alert R users about the varying performance of neural network packages. Users, both from academia and private companies, should be aware the strength and the weaknesses of the packages they used. Neural networks tend to be used as a black box, especially nowadays with the advent of machine learning and artifical intelligence procedures. We expect a bigger impact on package maintainer and authors and hope that such a benchmark will convince them to shift to better algorithms.
 
 ** Mentors
 
