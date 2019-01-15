@@ -17,7 +17,7 @@ None of these packages use exact search methodology.  ECP is the closest with it
 
 ## Details of your coding project
 
-This project will expand the =changepoint= R package by including functionality to detect changes in second order structure.  The function will mirror the functionality of the =cpt.mean= and =cpt.var= functions.  More specifically:
+This project will expand the _changepoint_ R package by including functionality to detect changes in second order structure.  The function will mirror the functionality of the _cpt.mean_ and _cpt.var_ functions.  More specifically:
 
 - Fork changepoint, with [TravisCI for
   GNU/Linux testing](https://docs.travis-ci.com/user/languages/r/), [Appveyor for windows testing](https://github.com/krlmlr/r-appveyor) and [Coveralls for
@@ -27,7 +27,7 @@ This project will expand the =changepoint= R package by including functionality 
 - Extend the AR1/2 code to AR(p) functionality.
 - Write functionality for a change in LSW autocorrelation based on a recent paper from Chapman, Eckley and Killick (2018+).
 - Write user facing functions and plotting tools.
-- Write some extensive test cases using =testthat= and building on existing tests in the =changepoint= package. Goal: 100% coverage in both R and C code by the end of summer.  If time allows, port applicable tests back to =EnvCpt= to increase coverage.
+- Write some extensive test cases using _testthat_ and building on existing tests in the _changepoint_ package. Goal: 100% coverage in both R and C code by the end of summer.  If time allows, port applicable tests back to _EnvCpt_ to increase coverage.
 - Extend the JSS changepoint paper to include how to use the updated package.  Include this as a vignette to the package
 
 ## Expected impact
@@ -48,7 +48,7 @@ of the tests below.
 
 *Medium:* Fork the [changepoint](https://github.com/rkillick/changepoint) or [EnvCpt](https://github.com/rkillick/EnvCpt) package on github and write some new tests to increase the code coverage.  Commit these back to the main repository.
 
-*Hard:* Wrap your easy task into an R function that takes arguments to fit a change in AR1/AR2 with or without a trend, remembering to include checks on your code.  Write a package which includes tests for your functions.  Upload to github and link in =TravisCI= testing and code coverage via =covr=.
+*Hard:* Wrap your easy task into an R function that takes arguments to fit a change in AR1/AR2 with or without a trend, remembering to include checks on your code.  Write a package which includes tests for your functions.  Upload to github and link in _TravisCI_ testing and code coverage via _covr_.
 
 ## Solutions of tests
 
