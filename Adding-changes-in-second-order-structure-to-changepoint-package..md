@@ -41,6 +41,7 @@ Students, please contact mentors below after completing at least one
 of the tests below.
 
 - Rebecca Killick <r.killick@lancs.ac.uk>
+- Jamie-Leigh Chapman [LinkedIn](https://www.linkedin.com/in/jamieleighchapman/)
 
 ## Tests
 
