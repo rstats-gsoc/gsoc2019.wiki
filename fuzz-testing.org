@@ -97,7 +97,7 @@ be selected.
 
   University: Birla Institute of Technology and Science, Pilani
 
-  Course: B.E Electrical and Electronic Engineering ,M.Sc Mathematics
+  Course: Integrated M.Sc Mathematics and B.E Electrical and Electronics Engineering.
 
   Solution to Easy Test: [[https://gist.github.com/RohanDudeja/f16171bacb64471d1446048dd67666a5][Easy]]
 
