@@ -89,7 +89,7 @@ be selected.
 
   Solution to Medium Test: [[https://gist.github.com/RonnieGandhi/eda09b5788a26ea490072ac7f37f680e][Medium]]
 
-  Solution to Hard Test: [[https://gist.github.com/RonnieGandhi/1457b00564d19aa9288c64d68b36ce6f][Hard]]
+  Solution to Hard Test: [[https://drive.google.com/open?id=1y_YFZxG71Cb5DW8f69sEbEQtLi4oOnnP][Hard]](Link to drive containing the file for function and screenshots of results)
 
 - Name: Rohan Dudeja
 
