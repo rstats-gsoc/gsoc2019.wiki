@@ -9,7 +9,7 @@ In 2015, Patrice Kiener conducted a private benchmark on more than twenty R pack
 
 Such a benchmark has never been conducted on R packages so far. This work is acknowledged by 
 [[https://www.psiweb.org/sigs-special-interest-groups/aims][AIM SIG]] who received some funding from the 
-[[https://www.r-consortium.org/projects/awarded-projects][R-Consortium]] (section /PSI application for collaboration to create online R package validation repository/). Some connections can also be established with the project [[https://gitlab.com/nashjc/histoRicalg][histoRicalg]]. 
+[[https://www.r-consortium.org/projects/awarded-projects][R-Consortium]] (section /PSI application for collaboration to create online R package validation repository/). Some connections can also be established with the [[https://gitlab.com/nashjc/histoRicalg][histoRicalg]] project. 
 
 
 ** Details of your coding project
@@ -31,7 +31,7 @@ Neural networks are understood as black boxes, especially nowadays with the adve
 
 Students, please contact mentors below after completing at least one of the tests below.
 
-- [[http://inmodelia.com/][Patrice Kiener]] <gsoc2019@inmodelia.com> is the author of the R package FatTailsR and has 18 years of experience with neural networks of perceptron type. 
+- [[http://www.inmodelia.com/][Patrice Kiener]] <gsoc2019@inmodelia.com> is the author of the R package FatTailsR and has 18 years of experience with neural networks of perceptron type. 
 - [[http://dutangc.free.fr/][Christophe Dutang]] <gsoc2019@inmodelia.com> has authored or contributed to more than 10 packages, maintains the task views related to Probability Distributions and Extreme Value Analysis. He also had previous GSOC experience with the markovchain package in 2015 and 2016, see [[https://summerofcode.withgoogle.com/archive/2016/projects/6215670362537984/][https://summerofcode.withgoogle.com/archive/2016/]].
 
 
@@ -51,6 +51,8 @@ If several students have an equal score after this first serie of questions, a f
 
 ** Solutions of tests
 
-Students, please send your test results to Patrice Kiener <gsoc2019@inmodelia.com>. List your answers to the various questions in the body of the email. For the R code, one attached -.R file at a maximum or one -.7z compressed file that concatenates a few -.R (-.Rmd) files. 
+Students, please send your test results to Patrice Kiener <gsoc2019@inmodelia.com>. 
+
+List your answers to the various questions in the body of the email. For the R code, one attached -.R file at a maximum or one -.7z compressed file that concatenates a few -.R (-.Rmd) files. 
 
 
