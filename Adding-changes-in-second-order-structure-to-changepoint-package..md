@@ -56,7 +56,7 @@ of the tests below.
 Students, please post a link to your test results here.
 - Name: Rohan Dudeja
 
-  Email: f2016516@pilani.bits-pilani.ac.in
+  Email: f2016516@pilani.bits-pilani.ac.in , rohanddj@gmail.com
 
   University: Birla Institute of Technology and Science, Pilani
 
