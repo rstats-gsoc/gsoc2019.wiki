@@ -2,27 +2,27 @@
 
 Most R packages that implement neural networks of perceptron type (one input layer, one normalized layer, one hidden layer with nonlinear activation function usually tanh(), one normalized layer, one output output layer) for regression purpose (i.e. NN(X1, ..., Xn) = E[Y], as opposite to classification) use very poor learning algorithm(s) and never find the global minimum of the objective function in the parameter space. Most of the time, a first order algorithm is used when neural networks, as any nonlinear function, require a second order algorithm. 
 
-In 2015, Patrice Kiener conducted a private benchmark on more than 20 R packages with a few known datasets. The result was a disaster. More than 18 packages did not converge correctly and only 2 packages found the right values. Patrice Kiener conclude that an updated and more formal evaluation should be useful for the whole R community. He would like to invite a student to conduct new comprehensive and automatic tests and publish the results in one task view and in the R-Journal.
+In 2015, Patrice Kiener conducted a private benchmark on more than twenty R packages with a few known datasets. The result was a disaster. More than 18 packages did not converge correctly and only 2 packages found the right values. We feel that an updated and more formal evaluation should be realized and communicated to the whole R community. We therefore invite a student to apply for this new benchmark under our guidance and publish his results in one task view and in the R-Journal.
 
 
 ** Related work
 
-Such a benchmark has never been conducted so far (on R packages). This work is acknowledged by 
+Such a benchmark has never been conducted so far on R packages. This work is acknowledged by 
 [[https://www.psiweb.org/sigs-special-interest-groups/aims][AIM SIG]] who received some funding from the 
-[[https://www.r-consortium.org/projects/awarded-projects][R-Consortium]] (section /PSI application for collaboration to create online R package validation repository/). Results will be published on their web pages. Some connections can also be established with [[https://gitlab.com/nashjc/histoRicalg][histoRicalg]]. 
+[[https://www.r-consortium.org/projects/awarded-projects][R-Consortium]] (section /PSI application for collaboration to create online R package validation repository/). Some connections can also be established with [[https://gitlab.com/nashjc/histoRicalg][histoRicalg]]. 
 
 
 ** Details of your coding project
 
 We expect a student with a sound knowledge of nonlinear regression algorithms (BFGS, Levenberg-Marquardt). The purpose of this work is (1) to benchmark 20 to 30 R packages with 3 to 5 simple datasets and (2) to write a comprehensive report on the performance of each package. 
 
-(1) A simple code to call each package, test them against the datasets and collect the results is to be written. This can lead to a meta-package to ease the benchmark procedure as well as to perform another benchmark in the future. 
+(1) A simple code to call each package, test them against the datasets and collect the results is to be written. This can lead to a meta-package to ease the benchmark procedure as well as to perform other benchmarks in the future. 
 (2) The biggest effort will be on writing the results in a nice report : The report may include also an introduction to both neural network and optimization methods. Furthermore, the report may follow directly the R-Journal format (which can be easily accessed through the "rticles" package).
 
 
 ** Expected impact
 
-With this work, we wish to alert R users about the varying performance of neural network packages. Users, both from academia and private companies, should be aware the strength and the weaknesses of the packages they used. Neural networks tend to be used as a black box, especially nowadays with the advent of machine learning and artifical intelligence procedures. We expect a bigger impact on package maintainer and authors and hope that such a benchmark will convince them to shift to better algorithms.
+With this work, we wish to alert R users about the varying performance of neural network packages. Users, both from academia and private companies, should be aware of the strengths and the weaknesses of the packages they use. Neural networks tend to be used as a black box, especially nowadays with the advent of machine learning and artifical intelligence procedures. We expect a bigger impact on package maintainers and authors and hope that such a benchmark will convince them to shift to better algorithms.
 
 ** Mentors
 
