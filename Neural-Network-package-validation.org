@@ -7,9 +7,9 @@ In 2015, Patrice Kiener conducted a private benchmark on more than twenty R pack
 
 ** Related work
 
-Such a benchmark has never been conducted so far on R packages. This work is acknowledged by 
+Such a benchmark has never been conducted on R packages so far. This work is acknowledged by 
 [[https://www.psiweb.org/sigs-special-interest-groups/aims][AIM SIG]] who received some funding from the 
-[[https://www.r-consortium.org/projects/awarded-projects][R-Consortium]] (section /PSI application for collaboration to create online R package validation repository/). Some connections can also be established with [[https://gitlab.com/nashjc/histoRicalg][histoRicalg]]. 
+[[https://www.r-consortium.org/projects/awarded-projects][R-Consortium]] (section /PSI application for collaboration to create online R package validation repository/). Some connections can also be established with the project [[https://gitlab.com/nashjc/histoRicalg][histoRicalg]]. 
 
 
 ** Details of your coding project
@@ -17,12 +17,15 @@ Such a benchmark has never been conducted so far on R packages. This work is ack
 We expect a student with a sound knowledge of nonlinear regression algorithms (BFGS, Levenberg-Marquardt). The purpose of this work is (1) to benchmark 20 to 30 R packages with 3 to 5 simple datasets and (2) to write a comprehensive report on the performance of each package. 
 
 (1) A simple code to call each package, test them against the datasets and collect the results is to be written. This can lead to a meta-package to ease the benchmark procedure as well as to perform other benchmarks in the future. 
-(2) The biggest effort will be on writing the results in a nice report : The report may include also an introduction to both neural network and optimization methods. Furthermore, the report may follow directly the R-Journal format (which can be easily accessed through the "rticles" package).
+
+(2) The biggest effort will be on writing the results in a nice report, if possible directly in the R-Journal format (which can be easily accessed through the "rticles" package). An introduction to both neural networks and optimization methods is expected. 
 
 
 ** Expected impact
 
-With this work, we wish to alert R users about the varying performance of neural network packages. Users, both from academia and private companies, should be aware of the strengths and the weaknesses of the packages they use. Neural networks tend to be used as a black box, especially nowadays with the advent of machine learning and artifical intelligence procedures. We expect a bigger impact on package maintainers and authors and hope that such a benchmark will convince them to shift to better algorithms.
+With this work, we wish to alert R users about the varying performance of neural network packages. Users, both from academia and private companies, should be aware of the strengths and the weaknesses of the packages they use. We expect a bigger impact on package maintainers and authors and hope that such a benchmark will convince them to shift to better algorithms.
+
+Neural networks are understood as black boxes, especially nowadays with the advent of machine learning and artifical intelligence procedures, but a minimum of care is to be taken when creating a R package.
 
 ** Mentors
 
