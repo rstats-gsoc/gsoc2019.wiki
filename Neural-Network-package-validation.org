@@ -25,14 +25,14 @@ We expect a student with a sound knowledge of nonlinear regression algorithms (B
 
 With this work, we wish to alert R users about the varying performance of neural network packages. Users, both from academia and private companies, should be aware of the strengths and the weaknesses of the packages they use. We expect a bigger impact on package maintainers and authors and hope that such a benchmark will convince them to shift to better algorithms.
 
-Neural networks are understood as black boxes, especially nowadays with the advent of machine learning and artifical intelligence procedures, but a minimum of care and sound mathematical approach should be taken when creating a R package.
+Neural networks are understood as black boxes, especially nowadays with the advent of machine learning and artifical intelligence procedures, but a minimum of care and a sound mathematical approach should be taken when writing an R package.
 
 ** Mentors
 
 Students, please contact mentors below after completing at least one of the tests below.
 
 - [[http://www.inmodelia.com/][Patrice Kiener]] <gsoc2019@inmodelia.com> is the author of the R package FatTailsR and has 18 years of experience with neural networks of perceptron type. 
-- [[http://dutangc.free.fr/][Christophe Dutang]] <gsoc2019@inmodelia.com> has authored or contributed to more than 10 packages, maintains the task views related to Probability Distributions and Extreme Value Analysis. He also had previous GSOC experience with the markovchain package in 2015 and 2016, see [[https://summerofcode.withgoogle.com/archive/2016/projects/6215670362537984/][https://summerofcode.withgoogle.com/archive/2016/]].
+- [[http://dutangc.free.fr/][Christophe Dutang]] <gsoc2019@inmodelia.com> has authored or contributed to more than 10 packages and maintains the task views related to Probability Distributions and Extreme Value Analysis. He also had previous GSOC experience with the markovchain package in 2015 and 2016, see [[https://summerofcode.withgoogle.com/archive/2016/projects/6215670362537984/][https://summerofcode.withgoogle.com/archive/2016/]].
 
 
 ** Tests
