@@ -25,7 +25,7 @@ We expect a student with a sound knowledge of nonlinear regression algorithms (B
 
 With this work, we wish to alert R users about the varying performance of neural network packages. Users, both from academia and private companies, should be aware of the strengths and the weaknesses of the packages they use. We expect a bigger impact on package maintainers and authors and hope that such a benchmark will convince them to shift to better algorithms.
 
-Neural networks are understood as black boxes, especially nowadays with the advent of machine learning and artifical intelligence procedures, but a minimum of care is to be taken when creating a R package.
+Neural networks are understood as black boxes, especially nowadays with the advent of machine learning and artifical intelligence procedures, but a minimum of care and sound mathematical approach should be taken when creating a R package.
 
 ** Mentors
 
