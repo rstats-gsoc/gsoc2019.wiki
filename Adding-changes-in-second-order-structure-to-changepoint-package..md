@@ -54,3 +54,16 @@ of the tests below.
 ## Solutions of tests
 
 Students, please post a link to your test results here.
+- Name: Rohan Dudeja
+
+  Email: f2016516@pilani.bits-pilani.ac.in
+
+  University: Birla Institute of Technology and Science, Pilani
+
+  Course: Integrated M.Sc Mathematics and B.E Electrical and Electronics Engineering.
+
+  Solution to Easy Test: [EasyTask](https://gist.github.com/RohanDudeja/1ffa49b38ee6c79b730294a4993eb746)
+
+  Solution to Medium Test: TODO
+
+  Solution to Hard Test: TODO
