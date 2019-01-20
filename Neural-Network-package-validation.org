@@ -28,8 +28,8 @@ With this work, we wish to alert R users about the varying performance of neural
 
 Students, please contact mentors below after completing at least one of the tests below.
 
-- [[http://inmodelia.com/][Patrice Kiener]] <fattailsr@inmodelia.com> is the author of the R package FatTailsR and has 18 years of experience with neural networks of perceptron type. 
-- [[http://dutangc.free.fr/][Christophe Dutang]] <christophe.dutang@ensimag.fr> has authored or contributed to more than 10 packages, maintains the task views related to Probability Distributions and Extreme Value Analysis. He also had previous GSOC experience with the markovchain package in 2015 and 2016, see [[https://summerofcode.withgoogle.com/archive/2016/projects/6215670362537984/][https://summerofcode.withgoogle.com/archive/2016/]].
+- [[http://inmodelia.com/][Patrice Kiener]] <gsoc2019@inmodelia.com> is the author of the R package FatTailsR and has 18 years of experience with neural networks of perceptron type. 
+- [[http://dutangc.free.fr/][Christophe Dutang]] <gsoc2019@inmodelia.com> has authored or contributed to more than 10 packages, maintains the task views related to Probability Distributions and Extreme Value Analysis. He also had previous GSOC experience with the markovchain package in 2015 and 2016, see [[https://summerofcode.withgoogle.com/archive/2016/projects/6215670362537984/][https://summerofcode.withgoogle.com/archive/2016/]].
 
 
 ** Tests
@@ -44,10 +44,10 @@ Students, please do one or more of the following tests before contacting the men
 - Give a few examples of your R code.
 - Have you ever contributed to an R package? if yes, which one?
 
-
+If several students have an equal score after this first serie of questions, a few other (unpublished) questions will be asked.
 
 ** Solutions of tests
 
-Students, please send your test results to Patrice Kiener <fattailsr@inmodelia.com>. List your answers to the various questions in the body of the email. For the R code, one attached -.R file at a maximum or one -.7z compressed file that concatenates a few -.R (-.Rmd) files. 
+Students, please send your test results to Patrice Kiener <gsoc2019@inmodelia.com>. List your answers to the various questions in the body of the email. For the R code, one attached -.R file at a maximum or one -.7z compressed file that concatenates a few -.R (-.Rmd) files. 
 
 
