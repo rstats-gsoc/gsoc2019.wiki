@@ -93,16 +93,4 @@ be selected.
 
   Solution to Hard Test: [[https://drive.google.com/open?id=1y_YFZxG71Cb5DW8f69sEbEQtLi4oOnnP][Hard]] (Link to drive containing the file for function and screenshots of results)
 -------------------------------------------------------------------------------------------------------------
-- Name: Rohan Dudeja
 
-  Email: f2016516@pilani.bits-pilani.ac.in
-
-  University: Birla Institute of Technology and Science, Pilani
-
-  Course: Integrated M.Sc Mathematics and B.E Electrical and Electronics Engineering.
-
-  Solution to Easy Test: [[https://gist.github.com/RohanDudeja/f16171bacb64471d1446048dd67666a5][Easy]]
-
-  Solution to Medium Test: TODO
-
-  Solution to Hard Test: TODO
