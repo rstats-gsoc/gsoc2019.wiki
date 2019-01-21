@@ -55,4 +55,6 @@ Students, please send your test results to Patrice Kiener <gsoc2019@inmodelia.co
 
 List your answers to the various questions in the body of the email. For the R code, one attached -.R file at a maximum or one -.7z compressed file that concatenates a few -.R (-.Rmd) files. 
 
-Students can apply from February 26, 2019 to April 9, 2019, 18:00 UTC as per the [[https://developers.google.com/open-source/gsoc/timeline][GSoC 2019 timeline]].
+Students can apply from February 26, 2019 to April 9, 2019, 18:00 UTC as per the [[https://developers.google.com/open-source/gsoc/timeline][GSoC 2019 timeline]] and the [[https://github.com/rstats-gsoc/gsoc2019/wiki][RStats-GSoC schedule]].
+
+
