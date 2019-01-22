@@ -9,7 +9,7 @@ In 2015, Patrice Kiener conducted a private benchmark on more than twenty R pack
 
 Such a benchmark has never been conducted on R packages so far. This work is acknowledged by 
 [[https://www.psiweb.org/sigs-special-interest-groups/aims][AIM SIG]] who received some funding from the 
-[[https://www.r-consortium.org/projects/awarded-projects][R-Consortium]] (section /PSI application for collaboration to create online R package validation repository/) to validate base code and R packages in the pharmaceutical field. Visit the [[https://www.pharmar.org/refs][pharmar]] website. Some connections can also be established with the [[https://gitlab.com/nashjc/histoRicalg][histoRicalg]] project. 
+[[https://www.r-consortium.org/projects/awarded-projects][R-Consortium]] (section /PSI application for collaboration to create online R package validation repository/) to validate Base and Recommended R packages in the pharmaceutical field and clinical trials. Visit the [[https://www.pharmar.org/refs][pharmar]] website. Some connections can also be established with the [[https://gitlab.com/nashjc/histoRicalg][histoRicalg]] project. 
 
 
 ** Details of your coding project
