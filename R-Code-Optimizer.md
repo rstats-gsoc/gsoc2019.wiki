@@ -154,8 +154,12 @@ learning, data viz, etc). Ideally one of the two mentors should have
 previous experience with GSOC (either as a student or mentor). Please
 provide contact info for each mentor, along with qualifications.
 
-  - ?? <mail> has developed the XX package, and …
-  - NW? <mail> is an expert in …
+  - To be found
+  - Dr. Nicolás Wolovick - [academic
+    website](https://www.cs.famaf.unc.edu.ar/~nicolasw/) - is an expert
+    in high-performance computing, optimizing compilers, low-level
+    programming, etc. Teaches the “operating systems” course since 2002,
+    and “parallel computing” since 2012.
 
 ## Student
 
