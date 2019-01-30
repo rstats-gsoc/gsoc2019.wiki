@@ -15,7 +15,7 @@ Test and post a link to your solution on the proposal's wiki page.
 | [[data.table]]                   | need students | Matt Dowle            | C                |
 | [[file:fuzz-testing.org][Fuzz testing]] | need students | A Groce, TD Hocking   | C++              |
 | [[COIN-OR Bridge and Solver]]    | need students | H. W. Borchers, tbd.  | C/C++, Python, Julia |
-| [[R Code Optimizer]]             | waiting for mentors response | ?? | Maybe C |
+| [[R Code Optimizer]]             | waiting for mentors response | N. Wolovick, ?? | Maybe C |
 
 Project ideas have a 'Status' column which describes the current
 status of mentor and student interest.  Project ideas where no student
