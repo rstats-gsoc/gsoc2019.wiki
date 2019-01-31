@@ -56,6 +56,11 @@ testing on their code; this project would make it much easier to do
 so. If we end up detecting new bugs in R packages, it will result in
 improvements to these packages.
 
+** Non-mentors
+
+These people have already been contacted and are not interested to co-mentor, so please do not bother them.
+- matthew.d.lincoln@gmail.com
+
 ** Mentors
 
 Please get in touch with mentors after completing at least
