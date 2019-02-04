@@ -74,6 +74,12 @@ The main goal of this GSOC project is to get the iregnet package on CRAN.
 - make sure docs and tests pass all CRAN checks.
 - write a vignette which explains the statistical model, optimization problem, and shows how to use iregnet on several data sets.
 - write a vignette with speed/optimization accuracy comparisons (glmnet, survival, iregnet).
+Tests that make sure it works for several data sets:
+- data("neuroblastomaProcessed", package="penaltyLearning") is about learning a function for predicting breakpoints in DNA copy number profiles.
+- data("penalty.learning", package="iregnet") is about learning a function for predicting peaks in epigenomic data.
+- there are several more data sets on penalty function learning for predicting peaks in epigenomic data:
+  - Labels/intervals: https://raw.githubusercontent.com/tdhock/feature-learning-benchmark/master/labeled_problems_targets.csv
+  - Inputs/features: https://raw.githubusercontent.com/tdhock/feature-learning-benchmark/master/labeled_problems_features.csv
   
 ** Expected impact
 
