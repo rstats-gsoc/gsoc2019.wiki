@@ -63,7 +63,7 @@ Yes
 
 ** Which years did you participate?
 
-2008-2016
+2008-2018
 
 ** For each year you have participated, provide counts of successful and total students.
 
@@ -128,7 +128,7 @@ data science, visualization, statistics, graphics, machine learning
 
 ** ideas list
 
-https://github.com/rstats-gsoc/gsoc2017/wiki/table-of-proposed-coding-projects
+https://github.com/rstats-gsoc/gsoc2019/wiki/table-of-proposed-coding-projects
 
 ** Short description
 
