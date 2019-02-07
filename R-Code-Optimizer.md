@@ -146,20 +146,14 @@ reality.
 
 <!-- Students, please contact mentors below after completing at least one of the tests below. -->
 
-MENTORS: fill in this part. each project needs 2 mentors. **One should
-be an expert R programmer with previous package development
-experience**, and **the other can be a domain expert in some other
-field** or application area (optimization, bioinformatics, machine
-learning, data viz, etc). Ideally one of the two mentors should have
-previous experience with GSOC (either as a student or mentor). Please
-provide contact info for each mentor, along with qualifications.
-
-  - To be found
-  - Dr. Nicolás Wolovick - [academic
-    website](https://www.cs.famaf.unc.edu.ar/~nicolasw/) - is an expert
-    in high-performance computing, optimizing compilers, low-level
-    programming, etc. Teaches the “operating systems” course since 2002,
-    and “parallel computing” since 2012.
+1.  [Dr. Nicolás Wolovick](https://www.cs.famaf.unc.edu.ar/~nicolasw/) -
+    is an expert in high-performance computing, optimizing compilers,
+    low-level programming, etc. Teaches the “operating systems” course
+    since 2002, and “parallel computing” since 2012.
+2.  [Dr. Yihui Xie](https://github.com/yihui) - well, every R user knows
+    him, he has authored knitr, bookdown, DT, formatR, highr, servr,
+    testit, and many other high impact R packages. He has been a GSOC
+    mentor three times (2012, 2014 and 2017).
 
 ## Student
 
