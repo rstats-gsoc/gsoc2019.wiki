@@ -67,7 +67,7 @@ These people have already been contacted and are not interested to co-mentor, so
 Please get in touch with mentors after completing at least
 one of the tests below.
 - [[https://github.com/agroce][Alex Groce]] <alex.groce@nau.edu> is a researcher/expert on software testing.
-- [[https://github.com/tdhock][Toby Dylan Hocking]] <toby.hocking@r-project.org> has R package development experience and could co-mentor this project.
+- [[https://github.com/jimhester][Jim Hester]] <james.f.hester@gmail.com> has is co-author of covr and has agreed to co-mentor.
 
 ** Tests
 
