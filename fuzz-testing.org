@@ -6,6 +6,7 @@ testing framework that allows easy testing of C and C++ programs with sophistica
 
 ** Related work
 
+- Filip Krikava presented some related work at UseR 2018 about coverage guided automatic test generation  http://bit.ly/user18-genthat
 - [[https://github.com/mdlincoln/fuzzr][fuzzr]] provides less sophisticated random testing of R
   functions. (and no framework for writing unit tests)
 - [[https://github.com/r-lib/covr][covr]] provides instrumentation of R code for unit
