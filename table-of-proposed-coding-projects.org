@@ -13,7 +13,7 @@ Test and post a link to your solution on the proposal's wiki page.
 | [[iregnet on CRAN]] | need students | TD Hocking, A Khare | C++|
 | [[Segmentor3IsBack]]             | need students | A Cleynen, TD Hocking | C++              |
 | [[data.table]]                   | need students | Matt Dowle            | C                |
-| [[file:fuzz-testing.org][Fuzz testing]] | need students | A Groce, TD Hocking   | C++              |
+| [[file:fuzz-testing.org][Fuzz testing]] | need students | A Groce, J Hester| C++              |
 | [[COIN-OR Bridge and Solver]]    | need students | H. W. Borchers, tbd.  | C/C++, Python, Julia |
 | [[R Code Optimizer]]             | waiting for mentors response | [[https://www.cs.famaf.unc.edu.ar/~nicolasw/][N. Wolovick]], [[https://github.com/yihui][Yihui Xie]] | Maybe C |
 
