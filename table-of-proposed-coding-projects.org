@@ -16,6 +16,7 @@ Test and post a link to your solution on the proposal's wiki page.
 | [[file:fuzz-testing.org][Fuzz testing]] | need students | A Groce, J Hester| C++              |
 | [[COIN-OR Bridge and Solver]]    | need students | H. W. Borchers, tbd.  | C/C++, Python, Julia |
 | [[R Code Optimizer]]             | waiting for mentors response | [[https://www.cs.famaf.unc.edu.ar/~nicolasw/][N. Wolovick]], [[https://github.com/yihui][Yihui Xie]] | Maybe C |
+|[[https://github.com/rstats-gsoc/gsoc2019/wiki/Grinnellian-ecological-niches-and-ellipsoids-in-R][ellipsenm: Grinnellian ecological niches and ellipsoids in R]] |Potential student| [[https://github.com/luismurao][Luis Osorio-Olvera]], [[https://github.com/vijaybarve][Vijay Barve]], [[https://github.com/narayanibarve][Narayani Barve]]|        |
 
 Project ideas have a 'Status' column which describes the current
 status of mentor and student interest.  Project ideas where no student
