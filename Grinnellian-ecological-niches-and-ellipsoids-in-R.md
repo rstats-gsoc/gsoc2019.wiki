@@ -11,12 +11,13 @@ Few options exist to perform ecological niche modeling-related analyses using el
 ## Details of your coding project
 
 In general, we expect to obtain tools to perform the analyses listed below. Analyses are expected to be performed using environmental and species occurrence data, and the geographic component of niches should be considered. Visualizations in geographic and environmental space as well as appropriate documentation and some vignettes will also be required.
-Characterization of ecological niches based on ellipsoids (models)
-Projection of ellipsoid based models to other scenarios
-Transformation of suitability layers from other algorithms into niche centroid distance models
-Projection of transformed niche centroid distance models to other scenarios
-Analyses of overlap among ellipsoidal ecological niche models 
-Plots of results from analyses performed with other functions 
+
+ - Characterization of ecological niches based on ellipsoids (models).
+ - Projection of ellipsoid based models to other scenarios.
+ - Transformation of suitability layers from other algorithms into niche centroid distance models
+ - Projection of transformed niche centroid distance models to other scenarios
+ - Analyses of overlap among ellipsoidal ecological niche models 
+- Plots of results from analyses performed with other functions 
 
 
 ## Expected impact
