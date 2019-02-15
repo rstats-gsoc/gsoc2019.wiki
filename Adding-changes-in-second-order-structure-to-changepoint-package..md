@@ -70,7 +70,7 @@ Students, please post a link to your test results here.
 
 - **Name** : Aditya Samantaray  
 
-  **Email** : aditya.samantaray1@gmail.com, b517003@iiit-bh.ac.in  
+  **Email** : b517003@iiit-bh.ac.in, aditya.samantaray1@gmail.com  
 
   **University** : International Institute of Information Technology, Bhubaneswar  
 
