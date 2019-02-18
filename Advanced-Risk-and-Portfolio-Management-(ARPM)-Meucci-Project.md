@@ -27,7 +27,7 @@ We envision the following steps for this project:
 * Work with the GSoC mentor(s) to write core script functions, which will then be used on the ARPM Lab
 * Complete minimal documentation
 
-The project will be developed with https://www.rstudio.com/ and stored on https://github.com. In order to efficiently manage the development of the package, the various tasks and deadlines will be managed via https://asana.com/.
+The project will be developed with https://www.rstudio.com/ and stored on [https://gitlab.com](https://gitlab.com/arpm-lab/arpm_r). In order to efficiently manage the development of the package, the various tasks and deadlines will be managed via https://asana.com/.
 
 ## Mentors
 
