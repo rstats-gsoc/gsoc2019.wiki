@@ -1,42 +1,48 @@
 ** Background
 
-The Optimal partitioning algorithm [[https://arxiv.org/abs/math/0309285][arXiv paper]]
+The Optimal partitioning algorithm, [[https://arxiv.org/abs/math/0309285][arXiv paper]], computes the solution to the penalized changepoint problem (best model for a given non-negative real-valued penalty parameter) in quadratic time. It is relatively straightforward to code in C, but there is no R package that provides a reference implementation.
 
 ** Related work
 
-What other R packages with similar functionality already exist? Why
-aren't they good enough?
+There are many other R packages that compute optimal changepoint models.
+- changepoint: provides the cpt.mean, ... functions which compute the optimal solution to the penalized problem via the PELT algorithm, which is log-linear time complexity.
+- Fpop::fpop computes the optimal solution to the penalized problem via the FPOP algorithm, which is also log-linear time complexity.
 
 ** Details of your coding project
 
-What exactly do you want your student to code in the 3-month deadline?
-What functions? What do they do? Docs? Tests? Vignettes?
+Code a new R package opart which implements the optimal partitioning algorithm.
+- opart::opart_gaussian(data.vec, penalty) should compute the optimal changepoint model for a vector of real-valued data and a non-negative real-valued penalty, given the square loss (to minimize) / gaussian likelihood (to maximize).
+- it should call a C++ function int opart_gaussian(int n_data, double *data_ptr, double penalty, double *cost_ptr, int *end_ptr), where
+  - return value is an error status code (0 for success).
+  - n_data is the number of observations.
+  - data_ptr is a pointer to those data values.
+  - penalty is the non-negative penalty constant.
+  - cost_ptr is a pointer to the optimal cost values of the best models from 1 to n_data.
+  - end_ptr is a pointer to the optimal segment ends. 
+    - there are maximimally n_data segments, in which case end_ptr -> [ 0 1 2 ... n_data-1 ].
+    - there is minimally 1 segment, in which case end_ptr -> [ n_data-1 -2 -2 ... -2 ], where
+      -2 is a placeholder value indicating that segment is not used in the optimal model.
+- other functions that compute other optimal models if there is time.
+- documentation with informative examples.
+- tests for (1) correct outputs given valid inputs, and (2) informative error messages given invalid inputs.
+- vignette comparing speed of opart::opart_gaussian with changepoint::cpt.mean and Fpop::fpop -- plot computation time as a function of data set size.
 
 ** Expected impact
 
-Mentors, please explain how this project will produce a useful package
-for the R community.
+This R package will benefit the changepoint community by providing an efficient C++ reference implementation of the standard Optimal Partitioning algorithm that has been missing in R. Its simplicity makes it easy to modify (which is not true of other algorithms such as FPOP), which will be useful when developing other changepoint models/algorithms.
 
 ** Mentors
-
 Students, please contact mentors below after completing at least one
 of the tests below.
-
-MENTORS: fill in this part. each project needs 2 mentors. One should be an expert R programmer with previous package development experience, and the other can be a domain expert in some other field or application area (optimization, bioinformatics, machine learning, data viz, etc). Ideally one of the two mentors should have previous experience with GSOC (either as a student or mentor). Please provide contact info for each mentor, along with qualifications. Example:
-- Toby Hocking <toby.hocking@r-project.org> is the author of R packages X and Y.
-- Other Dev <other.dev@gmail.com> is an expert in machine learning, and has previous GSOC experience with NAME_OF_OPEN_SOURCE_ORGANIZATION in 2015-2016.
+- Toby Hocking <toby.hocking@r-project.org> is the author of several R packages for changepoint detection including Fpop.
+- TODO.
 
 ** Tests
-
 Students, please do one or more of the following tests before
 contacting the mentors above.
-
-MENTORS: write several tests that potential students can do to demonstrate their capabilities for this particular project.
-Ask some hard questions that will give you insight about how the students write code to solve problems. You'll see that the harder the questions that you ask, the easier it will be for you to choose between the students that apply for your project!
- Please modify the suggestions below to make them specific for your project.
-- Easy: something that any useR should be able to do, e.g. download some existing package listed in the Related Work, and run it on some example data.
-- Medium: something a bit more complicated. You can encourage students to write a script or some functions that show their R coding abilities.
-- Hard: Can the student write a package with Rd files, tests, and vigettes? If your package interfaces with non-R code, can the student write in that other language?
+- Easy: run either changepoint::cpt.mean or Fpop::fpop on one of the data sets (vector of logratio values for a given profile.id/chromosome combination) in neuroblatoma$profiles from data(neuroblastoma, package="neuroblastoma"). For one penalty parameter, plot the data as black points and the optimal segment means as horizontal green line segments.
+- Medium: for two data sets and three penalty parameters, plot the data and optimal models using a ggplot with facet_grid(segments ~ profile.id + chromosome)
+- Hard: use microbenchmark to compute the timings of changepoint::cpt.mean and Fpop::fpop of several neuroblastoma data sets of different sizes (or all of them). Plot the computation time versus data set size.
 
 ** Solutions of tests
 
