@@ -17,9 +17,7 @@ iii) Quantitative portfolio management across asset management, insurance, and b
 
 This project takes its inspiration from previous GSoC projects in 2012, 2013 and 2014, as well as the new interactive [ARPM Lab](https://www.arpm.co/lab/).
 
-Meucci's innovations include Entropy Pooling (technique for fully flexible portfolio construction), Factors on Demand (on-the-fly factor model for optimal hedging), Effective Number of Bets (entropy statistic for diversification management), Fully Flexible Probabilities (technique for on-the-fly stress-test and estimation without re-pricing), and Copula-Marginal Algorithm (algorithm to generate panic copulas).
-
-The development version of the functions backing the [ARPM Lab](https://www.arpm.co/lab/) scripts is available at https://github.com/R-Finance/Meucci.
+The development version of the functions backing the [ARPM Lab](https://www.arpm.co/lab/) scripts is available at https://gitlab.com/arpm-lab/arpm_r.
 
 We envision the following steps for this project:
 
@@ -31,14 +29,14 @@ The project will be developed with https://www.rstudio.com/ and stored on [https
 
 ## Mentors
 
-Erol Biceroglu, Prof. Brian Peterson, Prof. Dr. David Ardia, and Prof. Dr. Attilio Meucci.
+Erol Biceroglu, Prof. Brian Peterson, Prof. Dr. David Ardia, and Attilio Meucci.
 
 ## Tests
 
 The official test for this project can be found [at this link](https://drive.google.com/file/d/0Bx2D7if2YYptOW1VLXp1bTBMOExZOFhtWWJ3UGhSd0FtUlJj/view?usp=sharing).
 
 In addition to the test above, applicants should demonstrate that they have:
-* A very good working knowledge of programming in R, (with the potential to use Rcpp and C++). 
+* A very good working knowledge of programming in R. 
 * A very good working knowledge of Roxygen for the documentation.
 * Familiarities with the construction of R packages.
 * Good coding standards (Google’s C++ and R style guide).
@@ -54,6 +52,4 @@ Students, please post a link to your test results here.
 
 ## References
 
-Meucci, Attilio. 2005. “Risk and Asset Allocation.” Springer Finance Textbooks. https://www.arpm.co/book/.
-
-Meucci, Attilio, Fully Flexible Views: Theory and Practice (August 8, 2008). Fully Flexible Views: Theory and Practice, Risk, Vol. 21, No. 10, pp. 97-102, October 2008. Available at SSRN: https://ssrn.com/abstract=1213325
+[ARPM Lab](https://www.arpm.co) 
