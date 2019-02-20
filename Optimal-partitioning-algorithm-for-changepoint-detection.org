@@ -33,9 +33,7 @@ This R package will benefit the changepoint community by providing an efficient 
 
 ** Mentors
 Students, please contact mentors below after completing at least one
-of the tests below.
-- Toby Hocking <toby.hocking@r-project.org> is the author of several R packages for changepoint detection including Fpop.
-- TODO.
+of the tests below. Toby Hocking <toby.hocking@r-project.org> and Guillem Rigaill <guillem.rigaill@inra.fr> are the authors of several R packages for changepoint detection including Fpop.
 
 ** Tests
 Students, please do one or more of the following tests before
