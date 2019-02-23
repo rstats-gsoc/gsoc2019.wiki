@@ -50,7 +50,7 @@ Students, please do one or more of the following tests before contacting the men
 
 Students, please post a link to your test results here.
 
-  **Student name:** Marlon E. Cobos
+- **Student name:** Marlon E. Cobos
 
   **Email:** manubio13@gmail.com, marloncobos@ku.edu
 
