@@ -50,6 +50,16 @@ Students, please do one or more of the following tests before contacting the men
 
 Students, please post a link to your test results here.
 
+  **Student name:** Marlon E. Cobos
+
+  **Email:** manubio13@gmail.com, marloncobos@ku.edu
+
+  **University:** University of Kansas
+
+  **Program:** Ph.D. in Ecology and Evolutionary Biology
+
+  **Solution to All Tests:** [Test solutions](https://github.com/marlonecobos/Elllipsoid_enm_test/blob/master/Marlon_E_Cobos_test.md)
+
 ## References
 
  - Jiménez A.,J Soberón, A. Christen, Desiereé Soto. 2019. On the problem of modeling a fundamental niche from occurrence data. Ecological Modelling DOI: https://doi.org/10.1016/j.ecolmodel.2019.01.020 
