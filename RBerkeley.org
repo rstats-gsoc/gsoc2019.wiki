@@ -13,7 +13,8 @@ It would be useful to have BerkeleyDB on CRAN in order to support applications/p
 
 - address the issues that made CRAN remove BerkeleyDB.
 - setup a git repo with CI / code coverage.
-- either fork https://github.com/hrbrmstr/RBerkeley or continue development there if possible
+- either fork https://github.com/hrbrmstr/RBerkeley or continue development there if possible.
+- add C code to support BerkeleyDB Standard Template Library (STL). [[https://blogs.oracle.com/berkeleydb/the-c-standard-template-library-as-a-bdb-database-part-1][blog]] [[https://docs.oracle.com/cd/E17276_01/html/programmer_reference/stl.html][API docs]]
 - write more tests to increase code coverage.
 - you can use this old version https://github.com/tdhock/PeakSegDisk/commit/190ce1c5e7774f27c38304e43a74cb0d860686c5 of PeakSegDisk as an example of how RBerkeley should/could be used -- make a new repo with this code, add LinkingTo: RBerkeley, and use it for testing.
 - add a vignette explaining how to use RBerkeley in R and in C++.
