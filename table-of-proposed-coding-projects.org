@@ -10,6 +10,7 @@ Test and post a link to your solution on the proposal's wiki page.
 | [[Adding changes in second order structure to changepoint package.]] | need students | R Killick, J-L Chapman    | C                 |
 | [[Neural Network package validation]] | need students | P Kiener, C Dutang    |                  |
 | [[Animated interactive ggplots]] | need students | TD Hocking, F Khan    | JavaScript       |
+| [[RBerkeley]] | need students | TD Hocking    | C/C++       |
 | [[iregnet on CRAN]] | need students | TD Hocking, A Khare | C++|
 | [[Segmentor3IsBack]]             | need students | A Cleynen, TD Hocking | C++              |
 | [[data.table]]                   | need students | Matt Dowle            | C                |
