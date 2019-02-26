@@ -80,4 +80,18 @@ Students, please post a link to your test results here.
 
   **Solution to Medium Test** : TODO  
 
-  **Solution to Hard Test** : TODO  
+  **Solution to Hard Test** : TODO
+
+- **Name** : Basil Singh 
+
+  **Email** : basil@iitk.ac.in, b_singh3@outlook.com 
+
+  **University** : IIndian Institute of Technology, Kanpur  
+
+  **Course** : Bachelor of Science (B.S.) Economic Sciences 
+
+  **Solution to Easy Test** : [Solution](https://gist.github.com/Basil-3/07acefeac452a7d7528481e80d5872b8)  
+
+  **Solution to Medium Test** : TODO  
+
+  **Solution to Hard Test** : TODO    
