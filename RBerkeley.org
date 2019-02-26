@@ -28,8 +28,8 @@ After this GSOC project the RBerkeley package will be back on CRAN, and package 
 Students, please contact mentors below after completing at least one
 of the tests below.
 
-- Toby Hocking <toby.hocking@r-project.org> would be a user of RBerkeley if it was on CRAN.
-- STUDENTS: if you want to do this project, you need to find a second mentor! Best would be if you could email the author of RBerkeley Bob Rudis <bob@rudis.net> and ask him/her to mentor, otherwise try posting on gsoc-r@googlegroups.com 
+- Jeff Ryan <jeff.a.ryan@gmail.com> is the original author and can mentor.
+- Toby Hocking <toby.hocking@r-project.org> proposed this project, and would be a user of RBerkeley if it was on CRAN.
 
 ** Tests
 
