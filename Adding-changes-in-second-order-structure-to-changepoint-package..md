@@ -86,7 +86,7 @@ Students, please post a link to your test results here.
 
   **Email** : basil@iitk.ac.in, b_singh3@outlook.com 
 
-  **University** : IIndian Institute of Technology, Kanpur  
+  **University** : Indian Institute of Technology, Kanpur  
 
   **Course** : Bachelor of Science (B.S.) Economic Sciences 
 
