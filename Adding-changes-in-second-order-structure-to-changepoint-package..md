@@ -54,6 +54,19 @@ of the tests below.
 ## Solutions of tests
 
 Students, please post a link to your test results here.
+- **Name** : Basil Singh 
+
+  **Email** : basil@iitk.ac.in, b_singh3@outlook.com 
+
+  **University** : Indian Institute of Technology, Kanpur  
+
+  **Course** : Bachelor of Science (B.S.) Economic Sciences 
+
+  **Solution to Easy Test** : [Solution](https://gist.github.com/Basil-3/07acefeac452a7d7528481e80d5872b8)  
+
+  **Solution to Medium Test** : TODO  
+
+  **Solution to Hard Test** : TODO
 - Name: Rohan Dudeja
 
   Email: f2016516@pilani.bits-pilani.ac.in , rohanddj@gmail.com
@@ -82,16 +95,4 @@ Students, please post a link to your test results here.
 
   **Solution to Hard Test** : TODO
 
-- **Name** : Basil Singh 
-
-  **Email** : basil@iitk.ac.in, b_singh3@outlook.com 
-
-  **University** : Indian Institute of Technology, Kanpur  
-
-  **Course** : Bachelor of Science (B.S.) Economic Sciences 
-
-  **Solution to Easy Test** : [Solution](https://gist.github.com/Basil-3/07acefeac452a7d7528481e80d5872b8)  
-
-  **Solution to Medium Test** : TODO  
-
-  **Solution to Hard Test** : TODO    
+    
