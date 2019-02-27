@@ -13,6 +13,7 @@ aren't they good enough?
   * Set up a test environment using the R-package 'testthat'
   * Clean-up different notations, e.g. camelCase vs. underscore vs. dot
   * Improve documentation throughout the package, possibly by using the R-package 'roxygen2'
+  * Add vignettes
 
 * Fixing bugs
   * Update examples and functions where needed to be compatible with the millisecond data from TAQ.
