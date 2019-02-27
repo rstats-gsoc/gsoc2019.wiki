@@ -48,7 +48,9 @@ In addition to the test above, applicants should demonstrate that they have:
 ## Solutions of tests
 
 Students, please post a link to your test results here.
+
 Camden Wang, camdenwang@pitt.edu, https://www.linkedin.com/in/camdenwang/
+
 Test results @ http://pitt.edu/~zhw61/ARPMtest.R
 
 
