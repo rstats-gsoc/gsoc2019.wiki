@@ -43,10 +43,10 @@ Segmentor3IsBack package.
 
 ** Mentors
 
-- Guillem Rigaill <guillem.rigaill@inra.fr> is the author of several R packages for changepoint detection.
 - Toby Dylan Hocking <toby.hocking@r-project.org> is a user of
   Segmentor3IsBack, is familiar with Travis/Coveralls, and can suggest
   some tests.
+- Guillem Rigaill <guillem.rigaill@inra.fr> is the author of several R packages for changepoint detection.
 
 ** Tests
 
