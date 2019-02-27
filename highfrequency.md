@@ -9,6 +9,9 @@ aren't they good enough?
 
 ** Details of your coding project
 
+Update examples and functions where needed to be compatible with the millisecond data from TAQ.
+Include a spotdrift estimation function. 
+(...)
 What exactly do you want your student to code in the 3-month deadline?
 What functions? What do they do? Docs? Tests? Vignettes?
 
