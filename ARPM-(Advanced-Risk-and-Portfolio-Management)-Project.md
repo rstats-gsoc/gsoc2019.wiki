@@ -49,6 +49,15 @@ In addition to the test above, applicants should demonstrate that they have:
 
 Students, please post a link to your test results here.
 
+- **Student name:** Camden Wang
+
+  **Email:** CamdenWang@pitt.edu
+
+  **University:** University of Pittsburgh
+
+  **Program:** Ph.D. in Statistics
+
+  **Solution to All Tests:** [Test solutions](https://github.com/zanderwang/GSOC/blob/master/ARPMtest.R)
 
 
 ## References
