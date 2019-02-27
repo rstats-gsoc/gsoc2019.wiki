@@ -10,7 +10,7 @@ The `ggplotly()` function in Carson Sievert's [plotly](https://plotly-book.cpsie
 
 We see this project as a collaboration between Haley Jeppson, who has expertise in R, with the ggplot2 architecture and experience with Vega-Lite -- and the GSOC student, who we imagine to have a computer-science background, with experience in automatic code-generation, perhaps along the lines what the Python [Altair project has implemented](https://altair-viz.github.io/user_guide/internals.html).
 
-At the end of three months, we expect a functional R package that will translate a ggplot2 object into a Vega-Lite specification. We expect that we will start with non-faceted charts, and implement a subset of geoms such as points, lines, and bars. Haley will be responsible for the creation and maintenance of the R package - the GSOC student will be responsible for devising a maintainable framework that could maintain  "connections" with both the Vega-Lite schema and the ggplot2 object, even as each evolves. 
+At the end of three months, we expect a functional R package that will translate a ggplot object into a Vega-Lite specification. We expect that we will start with non-faceted charts, and implement a subset of geoms such as points, lines, and bars. Haley will be responsible for the creation and maintenance of the R package - the GSOC student will be responsible for devising a maintainable framework that could maintain  "connections" with both the Vega-Lite schema and the ggplot2 object, even as each evolves. 
 
 ## Expected impact
 
