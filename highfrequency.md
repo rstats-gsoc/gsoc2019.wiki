@@ -18,6 +18,8 @@ aren't they good enough?
 * Support for [tibbles](https://github.com/tidyverts/tsibble), which allows purrr-like rolling-window forecasting
 * Allow external regressors, e.g. the VIX, in models that are implemented in the package, e.g. harModel
 * Support for other high-frequency providers than TAQ
+* Support for millisecond data in 'mergeTradesSameTimestamp'
+* Check whether endpoints in milliseconds data are correctly calculated
 
 ## Expected impact
 
