@@ -9,20 +9,28 @@ aren't they good enough?
 
 ## Details of your coding project
 
-* Update examples and functions where needed to be compatible with the millisecond data from TAQ.
-* Improve documentation throughout the package, possibly by using the R-package 'roxygen2'
-* Set up a test environment using the R-package 'testthat' 
-* Include a spotdrift estimation function, already in contact with the author of [DriftBurstHypothesis](https://github.com/emilsjoerup/DriftBurstHypothesis)
-* Clean-up different notations, e.g. camelCase vs. underscore vs. dot
-* Support for data.table
-* Support for [tibbles](https://github.com/tidyverts/tsibble), which allows purrr-like rolling-window forecasting
-* Allow external regressors, e.g. the VIX, in models that are implemented in the package, e.g. harModel
-* Support for millisecond data in 'mergeTradesSameTimestamp'
-* Check whether endpoints in milliseconds data are correctly calculated
-* Support for other high-frequency providers than TAQ, e.g. Tick Data
-* Support for direct loading of current oxford-man realized library data
-* Employing C++ implementations using Rcpp where current functions are slow
-* Add generic functions to models included in the package, e.g. for HEAVY models
+* Improve the basis of the package
+  * Set up a test environment using the R-package 'testthat'
+  * Clean-up different notations, e.g. camelCase vs. underscore vs. dot
+  * Improve documentation throughout the package, possibly by using the R-package 'roxygen2'
+
+* Fixing bugs
+  * Update examples and functions where needed to be compatible with the millisecond data from TAQ.
+  * Support for millisecond data in 'mergeTradesSameTimestamp'
+
+* Data 
+  * Allow other data formats than xts
+    * data.table
+    * [tibbles](https://github.com/tidyverts/tsibble), which allows purrr-like rolling-window forecasting
+  * Support for other high-frequency providers than TAQ, e.g. Tick Data
+  * Implement direct loading of the realized library of the oxford-man institute
+  
+* Features 
+  * Allow external regressors, e.g. the VIX, in models that are implemented in the package, e.g. harModel
+  * Add generic functions to models included in the package, e.g. for HEAVY models
+  * Include a spotdrift estimation function, already in contact with the author of [DriftBurstHypothesis](https://github.com/emilsjoerup/DriftBurstHypothesis)
+  * Employing C++ implementations using Rcpp where current functions are slow
+
 
 ## Expected impact
 
