@@ -17,9 +17,10 @@ aren't they good enough?
 * Support for data.table
 * Support for [tibbles](https://github.com/tidyverts/tsibble), which allows purrr-like rolling-window forecasting
 * Allow external regressors, e.g. the VIX, in models that are implemented in the package, e.g. harModel
-* Support for other high-frequency providers than TAQ
+* Support for other high-frequency providers than TAQ, e.g. Tick Data
 * Support for millisecond data in 'mergeTradesSameTimestamp'
 * Check whether endpoints in milliseconds data are correctly calculated
+* Support for direct loading of current oxford-man realized library data
 
 ## Expected impact
 
