@@ -35,8 +35,7 @@ aren't they good enough?
 
 ## Expected impact
 
-Mentors, please explain how this project will produce a useful package
-for the R community.
+The changes to the package reflect the requests of different users of the highfrequency package. Addressing those needs will thus be useful for the R community.
 
 ## Mentors
 
