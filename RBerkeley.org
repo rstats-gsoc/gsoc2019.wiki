@@ -28,6 +28,7 @@ After this GSOC project the RBerkeley package will be back on CRAN, and package 
 Students, please contact mentors below after completing at least one
 of the tests below.
 
+- Bob Rudis <bob@rud.is> is the maintainer of the last version that was on CRAN, and has agreed to mentor.
 - Jeff Ryan <jeff.a.ryan@gmail.com> is the original author and can mentor.
 - Toby Hocking <toby.hocking@r-project.org> proposed this project, and would be a user of RBerkeley if it was on CRAN.
 
