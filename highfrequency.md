@@ -4,8 +4,7 @@ The highfrequency package is the go-to package for the analysis of intraday pric
 
 ## Related work
 
-What other R packages with similar functionality already exist? Why
-aren't they good enough?
+There is the HighFreq package that provides some functionality to aggregate trades and quotes data.  
 
 ## Details of your coding project
 
