@@ -103,3 +103,16 @@ test, then we should not approve this GSOC project.
 ** Solutions of tests
 
 Students, please post a link to your test results here.
+- **Name** : Aditya Samantaray  
+
+  **Email** : b517003@iiit-bh.ac.in, aditya.samantaray1@gmail.com  
+
+  **University** : International Institute of Information Technology, Bhubaneswar  
+
+  **Course** : Computer Engineering  
+
+  **Solution to Easy Test** : [EasyTest](https://github.com/aditya-sam/iregtest/blob/master/easy_test.md)  
+
+  **Solution to Medium Test** : TODO  
+
+  **Solution to Hard Test** : TODO
