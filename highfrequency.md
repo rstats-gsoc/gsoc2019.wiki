@@ -24,7 +24,7 @@ aren't they good enough?
     * data.table
     * [tibbles](https://github.com/tidyverts/tsibble), which allows purrr-like rolling-window forecasting
   * Support for other high-frequency providers than TAQ, e.g. Tick Data
-  * Implement direct loading of the realized library of the oxford-man institute
+  * Implement direct loading of the [realized library](https://realized.oxford-man.ox.ac.uk) of the oxford-man institute. Background: Given that the current version of the realized library is in 'long‘-format it would be a nice data set for using it in vignettes that describe a data.frame/data.table/dplyr-approach to financial analysis using the highfrequency package.
   
 * Features 
   * Allow external regressors, e.g. the VIX, in models that are implemented in the package, e.g. harModel
