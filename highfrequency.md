@@ -26,7 +26,7 @@ aren't they good enough?
   * Support for other high-frequency providers than TAQ, e.g. Tick Data
   * Implement direct loading of the [realized library](https://realized.oxford-man.ox.ac.uk) of the oxford-man institute. 
     * Because the current version of the realized library is in 'long‘-format, it would be a nice data set for using it in vignettes that describe a data.frame/data.table/dplyr-approach to financial analysis using the highfrequency package.
-    * Given that realized measures are already calculated in this instance, people will first and foremost employ the models implemented in the highfrequency package, e.g. HAR, HEAVY and maybe others to be added through GSOC. However, the models that are included in the highfrequency package are among the most often employed ones on this data set. Hence, it will be of great help for researchers even though data cleaning is not necessary in this instance.
+    * Given that realized measures are already calculated in this instance, people will first and foremost employ the models implemented in the highfrequency package, e.g. HAR, HEAVY and maybe others to be added through GSOC. However, the models that are included in the highfrequency package are among the most often employed ones on this data set. Hence, it will be of great help for researchers even though data cleaning and is not necessary.
   
 * Features 
   * Allow external regressors, e.g. the VIX, in models that are implemented in the package, e.g. harModel
