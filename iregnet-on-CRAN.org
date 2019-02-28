@@ -51,8 +51,8 @@ The iregnet package was coded in GSOC2016 by @anujkhare. It is the first R packa
   supported.
 - [[https://cran.r-project.org/web/packages/interval/index.html][interval::icfit]] and [[https://stat.ethz.ch/R-manual/R-devel/library/survival/html/survreg.html][survival::survreg]] provide solvers for
   non-regularized interval regression models.
-- The [[https://github.com/tdhock/PeakSegDP][PeakSegDP]] package contains [[https://github.com/tdhock/PeakSegDP/blob/master/R/fista.R][a solver which uses the FISTA
-  algorithm]] to fit an L1 regularized model for general interval output
+- The [[https://github.com/tdhock/penaltyLearning][penaltyLearning]] package contains a solver which uses the FISTA
+  algorithm to fit an L1 regularized model for general interval output
   data. However, there are two issues: (1) it is not as fast as the
   coordinate descent algorithm implmented in glmnet, and (2) it does
   not support L2-regularization.
