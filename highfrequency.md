@@ -43,6 +43,8 @@ Kris Boudt, Dirk Eddelbuettel.
 
 ## Tests
 
+NA.
 
 ## Solutions of tests
 
+NA. 
