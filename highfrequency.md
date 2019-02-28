@@ -28,7 +28,8 @@ aren't they good enough?
   
 * Features 
   * Allow external regressors, e.g. the VIX, in models that are implemented in the package, e.g. harModel
-  * Add generic functions to models included in the package, e.g. for HEAVY models
+  * Add generic functions, e.g. predict, to models included in the package, e.g. for HEAVY models
+  * Simplify model evaluation by integrating models into [broom](https://github.com/tidymodels/broom)
   * Include a spotdrift estimation function, already in contact with the author of [DriftBurstHypothesis](https://github.com/emilsjoerup/DriftBurstHypothesis)
   * Employing C++ implementations using Rcpp where current functions are slow
 
