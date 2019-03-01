@@ -11,6 +11,7 @@ There is the HighFreq package that provides some functionality to aggregate trad
 * Improve the basis of the package
   * Set up a test environment using the R-package 'testthat'
   * Clean-up different notations, e.g. camelCase vs. underscore vs. dot
+  * Align functionality across realized covariance estimates. Some allow for multi-day calculation (like rCov) others not (like rHYCov). This is due to the merger of the two packages whereby functionality has not been made homogeneous. 
   * Improve documentation throughout the package, possibly by using the R-package 'roxygen2'
   * Add vignettes
 
