@@ -14,7 +14,7 @@ Test and post a link to your solution on the proposal's wiki page.
 | [[iregnet on CRAN]] | need students | TD Hocking, A Khare | C++|
 | [[Segmentor3IsBack]]             | need students | A Cleynen, TD Hocking | C++              |
 | [[data.table]]                   | need students | Matt Dowle            | C                |
-| [[highfrequency]]                   | Potential student | K Boudt, D Eddelbuettel, S Payseur  | C                |
+| [[highfrequency]]                   | Potential student | Kris Boudt, Dirk Eddelbuettel, Scott Payseur  | C                |
 | [[file:fuzz-testing.org][Fuzz testing]] | need students | A Groce, J Hester| C++              |
 | [[Optimal Partitioning Algorithm for changepoint detection]] | need students | TD Hocking| C++              |
 | [[COIN-OR Bridge and Solver]]    | need students | H. W. Borchers, tbd.  | C/C++, Python, Julia |
