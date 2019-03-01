@@ -41,7 +41,7 @@ The changes to the package reflect the requests of different users of the highfr
 
 ## Mentors
 
-Kris Boudt, Dirk Eddelbuettel. 
+Kris Boudt, Dirk Eddelbuettel, Scott Payseur. 
 
 ## Tests
 
