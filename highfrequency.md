@@ -21,7 +21,7 @@ There is the HighFreq package that provides some functionality to aggregate trad
 
 * Data 
   * Allow other data formats than xts
-    * data.table OR [tsibbles](https://github.com/tidyverts/tsibble)
+    * [data.table](https://github.com/Rdatatable/data.table) OR [tsibbles](https://github.com/tidyverts/tsibble)
     * data.frame-like data structures (data.table, t(s)ibble) allow columns to be lists. Hence, output from rCov or similar realized covariance estimators could be stored into a date-sensitive format instead of lists, which is probably the most common approach. Right now, frequent object-conversion is necessary when working in a data.frame-like environment: data.frame -> xts -> data.frame -> xts -> ... This is a) cumbersome and b) produces a lot of overhead that slows down the analysis
   * Support for other high-frequency providers than TAQ, e.g. Tick Data
   * Implement direct loading of the [realized library](https://realized.oxford-man.ox.ac.uk) of the oxford-man institute. 
