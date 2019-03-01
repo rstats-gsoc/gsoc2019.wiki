@@ -58,12 +58,14 @@ Solution to Easy Test : [[https://gist.github.com/divyansh997/aa736c8db8dd05f69d
 
 __________________________________________________
 
-Name : Garrett Tetrault
+Name: Garrett Tetrault
 
-Email : grt43@cornell.edu, garretttetrault@gmail.com
+Email: grt43@cornell.edu, garretttetrault@gmail.com
 
-University : Cornell University, Ithaca NY
+University: Cornell University, Ithaca NY
 
-Course : Mathematics w/ concentration in Computer Science
+Program: Mathematics w/ concentration in Computer Science
 
-Solution to Test : [[https://github.com/grt43/GSoC2019/blob/master/easy.R][Easy]]
+Solution to Tests: 
+[[https://github.com/grt43/GSoC2019/blob/master/easy.R][Easy]],
+[[https://github.com/grt43/GSoC2019/blob/master/medium.R][Medium]]
