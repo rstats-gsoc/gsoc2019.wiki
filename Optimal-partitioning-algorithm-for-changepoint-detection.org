@@ -68,4 +68,5 @@ Program: Mathematics w/ concentration in Computer Science
 
 Solution to Tests: 
 [[https://github.com/grt43/GSoC2019/blob/master/easy.R][Easy]],
-[[https://github.com/grt43/GSoC2019/blob/master/medium.R][Medium]]
+[[https://github.com/grt43/GSoC2019/blob/master/medium.R][Medium]],
+[[https://github.com/grt43/GSoC2019/blob/master/hard.R][Hard]]
