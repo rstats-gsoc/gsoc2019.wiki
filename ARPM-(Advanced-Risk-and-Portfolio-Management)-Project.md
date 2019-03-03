@@ -49,6 +49,16 @@ In addition to the test above, applicants should demonstrate that they have:
 
 Students, please post a link to your test results here.
 
+- **Student name:** Basil Singh
+
+  **Email:** basil@iitk.ac.in, b_singh3@outlook.com
+
+  **University:** Indian Institute of Technology, Kanpur
+
+  **Program:** B.S. Economics
+
+  **Solution to Test:** [Solution](https://gist.github.com/Basil-3/416fb99373570e1cf138faf2f2f23277)
+
 - **Student name:** Camden Wang
 
   **Email:** CamdenWang@pitt.edu
