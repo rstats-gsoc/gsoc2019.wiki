@@ -1,24 +1,24 @@
-** Background
+## Background
 
 Explain the motivation for your coding project. What problem would it
 solve?
 
-** Related work
+## Related work
 
 What other R packages with similar functionality already exist? Why
 aren't they good enough?
 
-** Details of your coding project
+## Details of your coding project
 
 What exactly do you want your student to code in the 3-month deadline?
 What functions? What do they do? Docs? Tests? Vignettes?
 
-** Expected impact
+## Expected impact
 
 Mentors, please explain how this project will produce a useful package
 for the R community.
 
-** Mentors
+## Mentors
 
 Students, please contact mentors below after completing at least one
 of the tests below.
@@ -27,7 +27,7 @@ MENTORS: fill in this part. each project needs 2 mentors. One should be an exper
 - Toby Hocking <toby.hocking@r-project.org> is the author of R packages X and Y.
 - Other Dev <other.dev@gmail.com> is an expert in machine learning, and has previous GSOC experience with NAME_OF_OPEN_SOURCE_ORGANIZATION in 2015-2016.
 
-** Tests
+## Tests
 
 Students, please do one or more of the following tests before
 contacting the mentors above.
@@ -39,6 +39,6 @@ Ask some hard questions that will give you insight about how the students write 
 - Medium: something a bit more complicated. You can encourage students to write a script or some functions that show their R coding abilities.
 - Hard: Can the student write a package with Rd files, tests, and vigettes? If your package interfaces with non-R code, can the student write in that other language?
 
-** Solutions of tests
+## Solutions of tests
 
 Students, please post a link to your test results here.
