@@ -60,7 +60,7 @@ Students, please post a link to your test results here.
 
   **University** : Indian Institute of Technology, Kanpur  
 
-  **Course** : Bachelor of Science (B.S.) Economic Sciences 
+  **Course** : (B.S.) Economic Sciences 
 
   **Solution to Easy Test** : [Solution](https://gist.github.com/Basil-3/07acefeac452a7d7528481e80d5872b8)  
 
