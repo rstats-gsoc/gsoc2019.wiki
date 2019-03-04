@@ -55,7 +55,7 @@ Students, please post a link to your test results here.
 
   **University:** Indian Institute of Technology, Kanpur
 
-  **Program:** B.S. Economics
+  **Program:** B.S. Economic Sciences
 
   **Solution to Test:** [Solution](https://gist.github.com/Basil-3/416fb99373570e1cf138faf2f2f23277)
 
