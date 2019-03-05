@@ -38,12 +38,13 @@ As a warm-up, install [ggplot2](https://ggplot2.tidyverse.org) and [vegawidget](
 **Hard**: Create a package that contains a function that will translate a scatterplot ggplot-object into a Vega-Lite specification (you can use Anscombe as an example). As a stretch, extend your function so that it will translate a bar-chart (you can use [this](https://ggplot2.tidyverse.org/reference/geom_bar.html#examples) as an example).  
 
 ## Solutions of tests
-*Name*: Yu Xia (Kurt), [Github](https://github.com/Kurt-Yu)
 
-*Email*: z5212108@ad.unsw.edu.au
+- **Name:** Yu Xia (Kurt), [Github](https://github.com/Kurt-Yu)
 
-*University*: Bachelor of Computer Science @ University of New South Wales
+  **Email:** z5212108@ad.unsw.edu.au
 
-*Solution to All Test*: [Observable Notebook](https://observablehq.com/@kurt/gsoc-project-test/2)
+  **University:** Bachelor of Computer Science @ UNSW
+
+  **Solution to All Tests:** [Observable Notebook](https://observablehq.com/@kurt/gsoc-project-test/2)
 
 Students, please post a link to your test results here.
