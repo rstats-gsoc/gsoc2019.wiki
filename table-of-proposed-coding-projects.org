@@ -10,14 +10,14 @@ Test and post a link to your solution on the proposal's wiki page.
 | [[Adding changes in second order structure to changepoint package.]] | need students | R Killick, J-L Chapman    | C                 |
 | [[Neural Network package validation]] | need students | P Kiener, C Dutang    |                  |
 | [[Animated interactive ggplots]] | need students | TD Hocking, F Khan    | JavaScript       |
-| [[RBerkeley]] | need students | TD Hocking    | C/C++       |
+| [[RBerkeley]] | need students | B Rudis, J Ryan, TD Hocking    | C/C++       |
 | [[iregnet on CRAN]] | need students | TD Hocking, A Khare | C++|
-| [[Segmentor3IsBack]]             | need students | A Cleynen, TD Hocking | C++              |
+| [[Segmentor3IsBack]]             | need students | TD Hocking, G Rigaill | C++              |
 | [[data.table]]                   | need students | Matt Dowle            | C                |
 | [[RcppMLPACK]]                   | need students | James Balamuta, Ryan Curtin, Dirk Eddelbuettel            | R, C++                |
 | [[highfrequency]]                   | Potential student | Kris Boudt, Dirk Eddelbuettel, Scott Payseur  | R, C++                |
 | [[file:fuzz-testing.org][Fuzz testing]] | need students | A Groce, J Hester| C++              |
-| [[Optimal Partitioning Algorithm for changepoint detection]] | need students | TD Hocking| C++              |
+| [[Optimal Partitioning Algorithm for changepoint detection]] | need students | TD Hocking, G Rigaill| C++              |
 | [[COIN-OR Bridge and Solver]]    | need students | H. W. Borchers, tbd.  | C/C++, Python, Julia |
 |[[Translator from ggplot2 to Vega Lite]] | need students | Haley Jeppson, Ian Lyttle, Heike Hofmann | JavaScript (?), Python (?)
 | [[R Code Optimizer]]             | complete | [[https://www.cs.famaf.unc.edu.ar/~nicolasw/][N. Wolovick]], [[https://github.com/yihui][Yihui Xie]] | Maybe C |
