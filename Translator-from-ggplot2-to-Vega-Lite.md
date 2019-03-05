@@ -39,8 +39,11 @@ As a warm-up, install [ggplot2](https://ggplot2.tidyverse.org) and [vegawidget](
 
 ## Solutions of tests
 *Name*: Yu Xia (Kurt), [Github](https://github.com/Kurt-Yu)
+
 *Email*: z5212108@ad.unsw.edu.au
+
 *University*: Bachelor of Computer Science @ University of New South Wales
+
 *Solution to All Test*: [Observable Notebook](https://observablehq.com/@kurt/gsoc-project-test/2)
 
 Students, please post a link to your test results here.
