@@ -41,7 +41,7 @@ Students, please contact mentors below after completing at least one of the test
 * Vijay Barve <vijay.barve@gmail.com> is the author and maintainer of _bdvis_ and a key member in bdverse development team. Vijay is a biodiversity data scientist and has been a GSoC student and mentor since 2012 with the R project organization. Vijay has contributed to several packages on CRAN.
 * Tomer Gueta <tomer.gu@gmail.com> is leading the bdverse project. He is a postdoctoral fellow at the Faculty of Civil and Environmental Engineering at the Technion, working with Prof. Yohay Carmel. His research deals with developing tools and methodologies for data-intensive biodiversity research. During the last two years, Tomer served as a GSoC mentor with the R project organization. 
 
-Join our Slack Channel for immediate clarifications: [bd-r-group.slack.com](https://bd-r-group.sl** ack.com)
+Join our Slack Channel for immediate clarifications: [bd-r-group.slack.com](https://bd-r-group.slack.com)
 
 # Tests
 
@@ -50,7 +50,7 @@ Students, please do one or more of the following tests before contacting the men
 * Medium: Build few visualizations in R with ‘_bdvis_’ that most effectively summarize the Mammals data you downloaded. Extra points for high aesthetics and creativity.
 * Medium: Write a simple shiny app with these visualizations.
 * Hard: Create a markdown report on different visualizations not covered in bdvis that can be used in biodiversity researches.
-* Hard: Choose one such visualization and create a simple shiny module for dr** awing that.
+* Hard: Choose one such visualization and create a simple shiny module for drawing that.
 
 
 # Solutions of tests
