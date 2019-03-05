@@ -15,11 +15,11 @@ More interactive visualizations such as density grid map, chronhorograms, and av
 # Details of your coding project
 
 We plan to incorporate into bdvis two state-of-the-art elements: interactive plotting and dashboards. We plan to develop and test an interface that enables graphic interactivity with ‘drilling down’ capabilities. Different tools, techniques and R packages will be evaluated. The most suitable solution will be incorporated in bdvis and relevant visualization templates will be constructed. The steps to follow will be tentatively as follows,
-1. Getting familiar with GBIF data and rgbif package.
-2. Getting familiar with biodiversity visualizations and bdvis package.
+1. Getting familiar with GBIF data and _rgbif_ package.
+2. Getting familiar with biodiversity visualizations and _bdvis_ package.
 3. Experimenting with new visualizations and R capabilities.
 4. Developing these visualizations as stable functions.
-5. Getting familiar with shiny UI development and _bdverse _package system.
+5. Getting familiar with shiny UI development and _bdverse_ package system.
 6. Developing visualizations as shiny modules and dashboards.
 7. Adding these functionalities to bdvis package and bdverse ecosystem.
 8. Being extremely experimental and creative.
