@@ -33,9 +33,13 @@ As a warm-up, install [ggplot2](https://ggplot2.tidyverse.org) and [vegawidget](
 
 **Easy**: Create an [Observable](https://beta.observablehq.com/) notebook (you may have to create an account for yourself) that implements this [interactive brushing example](https://vega.github.io/vega-lite/examples/interactive_brush.html). You may wish to use Dominik Moritz' [Hello Vega Embed](https://beta.observablehq.com/@domoritz/hello-vega-embed) notebook as a starting point for how to import vega-embed into Observable. What happens if you specify `Cylinders` to be a `"nominal"` variable, rather than an `"ordinal"` variable?
 
-**Medium**: Write a document (perhaps using R Markdown), roughly equivalent to a blog post, reviewing the approach the [Altair project has implemented](https://altair-viz.github.io/user_guide/internals.html) for automatic code-generation. Let us know some first ideas about how you might implement this using R - keeping in mind that R has interfaces to other languages including, but not limited to, Python ([reticulate](https://rstudio.github.io/reticulate)) and JavaScript ([V8](https://github.com/jeroen/V8)).
+**Medium**: Write a document (perhaps using R Markdown), roughly equivalent to a blog post, reviewing the approach the [Altair project has implemented](https://altair-viz.github.io/user_guide/internals.html) for automatic code-generation. We are particularly interested an assessment of the techniques the Altair project uses for automatic code-generation, given the Vega-Lite schema. Quoting the [Altair documentation](https://altair-viz.github.io/user_guide/internals.html#altair-s-low-level-object-structure): 
 
-**Hard**: Create a package that contains a function that will translate a scatterplot ggplot-object into a Vega-Lite specification (you can use Anscombe as an example). As a stretch, extend your function so that it will translate a bar-chart (you can use [this](https://ggplot2.tidyverse.org/reference/geom_bar.html#examples) as an example).  
+> One of the nice features of Altair is that this low-level object hierarchy is not constructed by hand, but rather programmatically generated from the Vega-Lite schema, using the `generate_schema_wrapper.py` script that you can find in [Altair’s repository](https://github.com/altair-viz/altair/blob/master/tools/generate_schema_wrapper.py).
+
+Let us know some first ideas about how you might implement this using R - keeping in mind that R has interfaces to other languages including, but not limited to, Python ([reticulate](https://rstudio.github.io/reticulate)) and JavaScript ([V8](https://github.com/jeroen/V8)).
+
+**Hard**: Create an R-package that contains a function that will translate a scatterplot ggplot-object into a Vega-Lite specification (you can use Anscombe as an example). As a stretch, extend your function so that it will translate a bar-chart (you can use [this](https://ggplot2.tidyverse.org/reference/geom_bar.html#examples) as an example). We would like to assess your first-pass at an R-package that has a translation function; please make this R-package available on GitHub.
 
 ## Solutions of tests
 
