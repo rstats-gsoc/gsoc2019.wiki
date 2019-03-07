@@ -103,10 +103,10 @@ of the tests below.
 Students, please do one or more of the following tests before
 contacting the mentors above.
 
-* **Easy**: Benchmark the **sgdnet** against **glmnet** (and similar packages
+* **Easy**: Benchmark **sgdnet** against **glmnet** (and similar packages
   for bonus points) using **microbenchmark**, **bench**, or **rbenchmark**
-  something similar. Organize your findings in a Rmarkdown or Sweave 
-  document.
+  for time and loss for the gaussian, logistic, and multinomial families.
+  Organize your findings in a Rmarkdown or Sweave document.
 * **Medium**: Use RcppEigen to write a class that defines the lasso (l1) penalty,
   which should contain both a function to evaluate the proximal operator
   (soft thresholding) and evaluate the loss.
