@@ -60,6 +60,7 @@ in a CRAN submission by the end of GSOC.
 ### Objectives
 
 * Poisson regression
+* Binomial regression
 * Cox regression
 * Move to cyclic instead of truly stochastic sampling (see
   https://arxiv.org/abs/1810.11167)
@@ -68,6 +69,7 @@ in a CRAN submission by the end of GSOC.
 
 ### Bonus objectives
 
+* Loss functions for general (left, right, interval) censoring, e.g. normal and logistic accelerated failure time (AFT) models.
 * Negative Binomial Regression
 * SCAD penalty
 * MCP penalty
