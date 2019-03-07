@@ -59,8 +59,9 @@ in a CRAN submission by the end of GSOC.
 
 ### Objectives
 
+* Incorporate feature screening rules (which are a major reason why glmnet is so fast)
 * Poisson regression
-* Binomial regression
+* Binomial regression for binary (0/1) outputs is already implemented, but it would be nice to also support generic non-negative count data (0, 1, 2, ..., N), i.e. the loss function is the negative log-likelihood of the [binomial distribution](https://en.wikipedia.org/wiki/Binomial_distribution).
 * Cox regression
 * Move to cyclic instead of truly stochastic sampling (see
   https://arxiv.org/abs/1810.11167)
