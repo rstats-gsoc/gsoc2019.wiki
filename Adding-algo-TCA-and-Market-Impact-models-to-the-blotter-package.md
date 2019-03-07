@@ -23,7 +23,7 @@ Students, please contact mentors below after completing at least one
 of the tests below.
 
 - Jasen Mackie <jaymon0703@gmail.com> is is a contributor to the blotter package and currently product owner for a team writing execution algorithms for the investment industry. Prior experience includes investment banking and trading arbitrage strategies on a proprietary trading desk.
-- Brian Peterson, author of numerous papers and R/Finance packages, industry-leading quant, program committee member of the global R/Finance and UseR! conferences and peer reviewer for several book publishers and journals in finance and technology.
+- Brian Peterson, author of numerous papers and R/Finance packages, quantitative developer and strategist, program committee member of the global R/Finance and UseR! conferences and peer reviewer for several book publishers and journals in finance and technology.
 
 # Tests
 
