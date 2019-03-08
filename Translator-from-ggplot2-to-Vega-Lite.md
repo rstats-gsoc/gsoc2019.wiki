@@ -43,7 +43,7 @@ Let us know some first ideas about how you might implement this using R - keepin
 
 ## Solutions of tests
 
-- **Name:** Yu Xia (Kurt), [Github](https://github.com/Kurt-Yu)
+- **Name:** Yu Xia (Kurt), [Github](https://github.com/Kurt-Yu/GSoCDemo/blob/master/R/main.R)
 
   **Email:** z5212108@ad.unsw.edu.au
 
