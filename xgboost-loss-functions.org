@@ -1,16 +1,26 @@
 ** Background
 
-xgboost is an extremely fast R package for learning nonlinear machine learning models using gradient boosting algorithms. It supports various different kinds of outputs via the [[https://xgboost.readthedocs.io/en/latest/parameter.html#learning-task-parameters][objective argument]]. However it is missing some 
+xgboost is an extremely fast R package for learning nonlinear machine learning models using gradient boosting algorithms. It supports various different kinds of outputs via the [[https://xgboost.readthedocs.io/en/latest/parameter.html#learning-task-parameters][objective argument]]. However it is missing 
+- For (left, right, and interval) censored outputs, AFT (https://en.wikipedia.org/wiki/Accelerated_failure_time_model) losses (Gaussian, Logistic). 
+- For count data with an upper bound, Binomial loss = negative log likelihood of the https://en.wikipedia.org/wiki/Binomial_distribution
 
 ** Related work
 
-What other R packages with similar functionality already exist? Why
-aren't they good enough?
+Other R packages such as gbm implement the Cox loss for boosting with censored output regression. However gbm supports neither AFT nor binomial losses.
+
+Other R packages such as glmnet implement the binomial loss for regularized linear models. However it is a linear model so may not be as accurate as boosting for some applications/data sets.
 
 ** Details of your coding project
 
-What exactly do you want your student to code in the 3-month deadline?
-What functions? What do they do? Docs? Tests? Vignettes?
+Figure out a method for passing these outputs to xgboost. In both cases (binomial/censored) the outputs can be represented as a 2-column matrix. Typically in R the 
+- censored outputs would be specified via Surv(lower.limit, upper.limit, type="interval2")
+- binomial/count outputs would be specified as in glmnet, "two-column matrix of counts or proportions (the second column is treated as the target class"
+
+In xgboost, implement the binomial loss for count outputs, and the Gaussian/Logistic AFT losses for censored outputs.
+
+Docs
+
+Tests
 
 ** Expected impact
 
