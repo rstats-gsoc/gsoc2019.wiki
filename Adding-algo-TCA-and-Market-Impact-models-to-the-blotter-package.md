@@ -23,15 +23,19 @@ Students, please contact mentors below after completing at least one
 of the tests below.
 
 - Jasen Mackie (<jaymon0703@gmail.com>) is a contributor to the blotter package and currently product owner for a team writing execution algorithms for the investment industry. Prior experience includes investment banking and trading arbitrage strategies on a proprietary trading desk.
-- Brian Peterson, author of numerous papers and R/Finance packages (including blotter), quantitative developer and strategist, program committee member of the global R/Finance and UseR! conferences and peer reviewer for several book publishers and journals in finance and technology.
+- Brian Peterson (<brian@braverock.com>), author of numerous papers and R/Finance packages (including blotter), quantitative developer and strategist, program committee member of the global R/Finance conference and peer reviewer for several book publishers and journals in finance and technology, and co-org-administrator for R's participation in Google Summer of Code.
 
 ## Tests
 
 Students, please do one or more of the following tests before
 contacting the mentors above.
 
-**TODO**
+- "basic": clone the repository and install the **blotter** package and its dependencies locally
+
+- "intermediate": propose a patch via a pull request for any open issue on the **blotter** package, or for a new feature you think would be useful to have in **blotter*.
+
+- "expert": implement one of the models described in the scope of the GSoC project idea here.  Most of these models are expected to take a few hours each to code the function, so a prototype should be achievable.
 
 ## Solutions of tests
 
-**TODO**
+- Students please post links here to your test submissions, as well as sending to the mentors via email.
