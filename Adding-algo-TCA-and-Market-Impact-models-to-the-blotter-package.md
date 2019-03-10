@@ -32,7 +32,7 @@ contacting the mentors above.
 
 - "basic": clone the repository and install the **blotter** package and its dependencies locally
 
-- "intermediate": propose a patch via a pull request for any open issue on the **blotter** package, or for a new feature you think would be useful to have in **blotter**.
+- "intermediate": propose a patch via a pull request for any open issue on the **blotter** package, or for a new feature you think would be useful to have in **blotter** .
 
 - "expert": implement one of the models described in the scope of the GSoC project idea here.  Most of these models are expected to take a few hours each to code the function, so a prototype should be achievable.
 
