@@ -57,3 +57,11 @@ Students, please do one or more of the following tests before contacting the men
 
 Students, please post here the github link to your test solutions in the format, 
 1. Name - Email - University - Link to solutions
+
+- **Student name:** Rahul Chauhan
+
+  **Email:** rahul.chauhan049@gmail.com
+
+  **University:** Galgotias University
+
+  **Solution to Tests (Currently Easy and medium 1):** [Test solutions](https://github.com/rahulchauhan049/Enhancing-Visualizations-for-Biodiversity-Data-TESTS/blob/master/Gsoc_Tests.md)
