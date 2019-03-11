@@ -1,44 +1,51 @@
-## Background
+### Background
 
-Explain the motivation for your coding project. What problem would it
-solve?
+[MLPACK](https://www.mlpack.org/) is a fast, flexible machine learning library, written in C++, that aims to provide fast, extensible implementations of cutting-edge machine learning algorithms. mlpack provides these algorithms as simple command-line programs, Python bindings, and C++ classes which can then be integrated into larger-scale machine learning solutions.
 
-## Related work
+### Related work
 
-What other R packages with similar functionality already exist? Why
-aren't they good enough?
+The [`RcppMLPACK1`](http://github.com/rcppmlpack/RcppMLPACK1) package embeds a copy of MLPACK version 1's source. This package is on
+[CRAN](https://cran.r-project.org/package=RcppMLPACK) but is no longer receiving updates and has fallen significantly behind recent
+advances in machine learning algorithm implementations. The reason for the lack of updates is due to the use of specific serialization 
+code that is problematic for having a package listed on CRAN.
 
-## Details of your coding project
+Meanwhile, work has begun on [`RcppMLPACK2`](https://github.com/rcppmlpack/rcppmlpack2) package, which is GitHub-only at the moment.
+This variant uses a system compiled version of the `MLPACK` binary. The package is only supported on Linux-based distributions. This is
+problematic because in order to be listed on CRAN, the package must support at least 2 of the 3 major operating systems
+(e.g. Linux, macOS, and Windows).
 
-What exactly do you want your student to code in the 3-month deadline?
-What functions? What do they do? Docs? Tests? Vignettes?
+### Details of your coding project
 
-## Expected impact
+Possible goals:
 
-Mentors, please explain how this project will produce a useful package
-for the R community.
+- Work on establishing `MLPACK` system binaries for all major systems.
+- Provide _R_ functions that interface with `MLPACK` algorithms.
 
-## Mentors
+### Expected impact
+
+Throughout both academia and industry, the notions of Machine Learning are permutating all facets of society.
+`MLPACK` is an established _high-performance_ backend with many interesting features, and the focus of ongoing research.  
+A tighter coupling to R would be very welcome.
+
+### Mentors
 
 Students, please contact mentors below after completing at least one
 of the tests below.
 
-MENTORS: fill in this part. each project needs 2 mentors. One should be an expert R programmer with previous package development experience, and the other can be a domain expert in some other field or application area (optimization, bioinformatics, machine learning, data viz, etc). Ideally one of the two mentors should have previous experience with GSOC (either as a student or mentor). Please provide contact info for each mentor, along with qualifications. Example:
-- Toby Hocking <toby.hocking@r-project.org> is the author of R packages X and Y.
-- Other Dev <other.dev@gmail.com> is an expert in machine learning, and has previous GSOC experience with NAME_OF_OPEN_SOURCE_ORGANIZATION in 2015-2016.
+- James Joseph Balamuta <balamut2@illinois.edu> is graduate student and expert in R, Rcpp, and lots of other things.
+- Ryan Curtin <ryan@ratml.org> is one of the leading developers for MLPACK.
+- Dirk Eddelbuettel <edd@debian.org> has contributed greatly to the existing MLPACK interfaces and is also part of the Rcpp Core Team.
 
-## Tests
+### Tests
 
 Students, please do one or more of the following tests before
 contacting the mentors above.
 
-MENTORS: write several tests that potential students can do to demonstrate their capabilities for this particular project.
-Ask some hard questions that will give you insight about how the students write code to solve problems. You'll see that the harder the questions that you ask, the easier it will be for you to choose between the students that apply for your project!
- Please modify the suggestions below to make them specific for your project.
-- Easy: something that any useR should be able to do, e.g. download some existing package listed in the Related Work, and run it on some example data.
-- Medium: something a bit more complicated. You can encourage students to write a script or some functions that show their R coding abilities.
-- Hard: Can the student write a package with Rd files, tests, and vigettes? If your package interfaces with non-R code, can the student write in that other language?
+- Easy: Add one or more additional examples or benchmarks to [`RcppMLPACK2`](https://github.com/rcppmlpack/rcppmlpack2).
+- Medium: Implement and document a new _R_ function that hooks into `MLPACK`.
+- Hard: Begin working on building a link to the system binaries for macOS and Windows.
 
-## Solutions of tests
+### Solutions of tests
 
 Students, please post a link to your test results here.
+
