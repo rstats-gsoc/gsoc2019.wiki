@@ -66,4 +66,6 @@ Students, please post here the github link to your test solutions in the format,
 
   **Solution to Test: (Easy and Medium 1):** [Test solutions](https://github.com/rahulchauhan049/Enhancing-Visualizations-for-Biodiversity-Data-TESTS/blob/master/Gsoc_Tests.md)
 
-  **Solution to Test: (Medium 2):** [Shiny App for data visualization (Github link)](https://github.com/rahulchauhan049/GsocShinyApp/blob/master/app.R),  [ShinyApp Url](https://rahulch.shinyapps.io/Test3_Gsoc/)
+  **Solution to Test: (Medium 2):** [Shiny App for data visualization (Github Link)](https://github.com/rahulchauhan049/GsocShinyApp/blob/master/app.R),  [ShinyApp Url](https://rahulch.shinyapps.io/Test3_Gsoc/)
+
+  **Solution to Test: (Hard 1): ** [R MarkDown FIle] (https://rmarkdownhtml.netlify.com/)  [Github Link](https://github.com/rahulchauhan049/Enhancing-Visualizations-for-Biodiversity-Data-TESTS/blob/master/report.Rmd)
