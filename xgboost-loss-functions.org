@@ -14,7 +14,7 @@ Other R packages such as glmnet implement the binomial loss for regularized line
 
 Figure out a method for passing these outputs to xgboost. In both cases (binomial/censored) the outputs can be represented as a 2-column matrix. Typically in R the 
 - censored outputs would be specified via Surv(lower.limit, upper.limit, type="interval2")
-- binomial/count outputs would be specified as in glmnet, "two-column matrix of counts or proportions (the second column is treated as the target class"
+- binomial/count outputs would be specified as in glmnet, "two-column matrix of counts or proportions (the second column is treated as the target class." The loss function in this case is the negative log likelihood of the binomial distribution. It can actually be used (inefficiently) in the current version of xgboost, by duplicating the feature matrix, then using the logistic loss with non-uniform weights. y = [n-vector of ones, n-vector of zeros], w = [n-vector of success counts, n-vector of failure counts]. However this is relatively inefficient because a data set of size 2n must be constructed. In the proposed GSOC project we should implement the loss which works on the original data set of size n.
 
 In xgboost, implement the binomial loss for count outputs, and the Gaussian/Logistic AFT losses for censored outputs.
 
@@ -44,7 +44,7 @@ Ask some hard questions that will give you insight about how the students write 
  Please modify the suggestions below to make them specific for your project.
 
 - Easy: create an Rmd file with source code that performs 5-fold cross-validation to evaluate the predictive accuracy of xgboost for a non-default objective function e.g. count:poisson. Make a figure that shows the test error for xgboost and an un-informed baseline that ignores all input features (i.e all predictions should be equal to the mean of the labels in the train data).
-- Medium: something a bit more complicated. You can encourage students to write a script or some functions that show their R coding abilities.
+- Medium: write a vignette in LaTeX or MathJax explaining how to use the logistic loss with non-uniform weights to get the binomial loss function in xgboost.
 - Hard: Can the student write a package with Rd files, tests, and vigettes? If your package interfaces with non-R code, can the student write in that other language?
 
 ** Solutions of tests
