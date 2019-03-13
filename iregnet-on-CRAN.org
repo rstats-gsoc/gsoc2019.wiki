@@ -116,3 +116,17 @@ Students, please post a link to your test results here.
   *Solution to Medium Test* : TODO  
 
   *Solution to Hard Test* : TODO
+
+- *Name* : Ao Ni 
+
+  *Email* : niao@mail2.sysu.edu.cn, neo.aoni@gmail.com 
+
+  *University* : Sun Yat-sen University  
+
+  *Course* : Applied Statistics and Computer Science  
+
+  *Solution to Easy Test* : [[https://github.com/neolovepineapple/GSoC_iregnetonCRAN/blob/master/GSoC_AoNi.md][EasyTest]]  
+
+  *Solution to Medium Test* : TODO  
+
+  *Solution to Hard Test* : TODO
