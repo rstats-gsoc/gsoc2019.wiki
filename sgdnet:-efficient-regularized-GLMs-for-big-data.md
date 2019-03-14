@@ -122,4 +122,4 @@ contacting the mentors above.
 
 Students, please post a link to your test results here.
 * qinchenglu@gmail.com
-* [Solution to All Test](https://github.com/wzzlcss/sgdtest)
+* [Solution to All Tests](https://github.com/wzzlcss/sgdtest)
