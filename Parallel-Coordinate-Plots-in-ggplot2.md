@@ -1,11 +1,3 @@
----
-title: "Parallel Coordinate Plots in ggplot2"
-output: github_document
----
-
-```{r setup, include=FALSE}
-knitr::opts_chunk$set(echo = TRUE)
-```
 ** Background
 
 Parallel coordinate plots allow a multivariate view of data by visualizing each row of a data set as a poli-line across all dimensions shown as vertical axes.
