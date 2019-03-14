@@ -44,8 +44,33 @@ Ask some hard questions that will give you insight about how the students write 
  Please modify the suggestions below to make them specific for your project.
 
 - Easy: create an Rmd file with source code that performs 5-fold cross-validation to evaluate the predictive accuracy of xgboost for a non-default objective function e.g. count:poisson. Make a figure that shows the test error for xgboost and an un-informed baseline that ignores all input features (i.e all predictions should be equal to the mean of the labels in the train data).
+- Easy: Compile XGBoost R package from the latest source using CMake:
+```
+git clone --recursive https://github.com/dmlc/xgboost
+mkdir build
+cd build
+cmake .. -DR_LIB=ON  # R_LIB option enables R package
+make -j4
+make install    # this command installs XGBoost R package
+```
+- Easy: Write a customized objective function in XGBoost-R. Consider the following function, which penalizes over-estimation but not under-estimation:
+  ```
+    my_loss(y, yhat) = (1/2)*(max(yhat - y, 0))^2
+  ```
+  The first and second partial derivate of =my_loss= with respect to the second argument are
+  ```
+    grad(y, yhat) = ifelse(yhat > y, yhat - y, 0)
+    hess(y, yhat) = ifelse(yhat > y, 1, 0)
+  ```
+  See the example of customized objective at https://github.com/dmlc/xgboost/blob/master/R-package/demo/custom_objective.R
+- Easy [WIP]: Add diagnostic logging at an arbitrary point in the C++ codebase. This is really helpful when debugging the core. 
+
 - Medium: write a vignette in LaTeX or MathJax explaining how to use the logistic loss with non-uniform weights to get the binomial loss function in xgboost.
+- Medium: Create your own loss function in C++ [WIP]
+
 - Hard: Can the student write a package with Rd files, tests, and vigettes? If your package interfaces with non-R code, can the student write in that other language?
+
+- Hard:
 
 ** Solutions of tests
 
