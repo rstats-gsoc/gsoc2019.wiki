@@ -83,10 +83,65 @@ make install    # this command installs XGBoost R package
   See the example of customized objective at [[https://github.com/dmlc/xgboost/blob/master/R-package/demo/custom_objective.R][https://github.com/dmlc/xgboost/blob/master/R-package/demo/custom_objective.R]]
 
 - Medium: write a vignette in LaTeX or MathJax explaining how to use the logistic loss with non-uniform weights to get the binomial loss function in xgboost.
-- Medium: Add diagnostic logging in the C++ codebase. This is really helpful when debugging the core. 
+- Medium: Add diagnostic logging in the C++ codebase. Diagnostic logging is helpful when understanding what the C++ code does and also debugging it. For this test, add an =std::cout== statement to print the prediction and true label, per data point, inside the gradient computation logic for the Cox regression. Hint: Look into =src/objective= directory. Tip: make sure to *re-compile* before running your R script.
 
 - Hard: Can the student write a package with Rd files, tests, and vigettes? If your package interfaces with non-R code, can the student write in that other language?
-- Hard: Create your own loss function in C++ [WIP]
+- Hard: Create your own loss function in C++. Create a new file =my_obj.cc= inside =src/objective= directory with the following content:
+  ```
+  #include <dmlc/omp.h>
+  #include <xgboost/logging.h>
+  #include <xgboost/objective.h>
+  #include <vector>
+  #include <algorithm>
+  #include <utility>
+
+  namespace xgboost {
+  namespace obj {
+
+  DMLC_REGISTRY_FILE_TAG(my_obj);
+
+  class MyLossObj : public ObjFunction {
+  public:
+    void Configure(const std::vector<std::pair<std::string, std::string> >& args) override {}
+
+    void GetGradient(const HostDeviceVector<bst_float>& preds,
+                    const MetaInfo& info,
+                    int iter,
+                    HostDeviceVector<GradientPair>* out_gpair) override {
+      /* Boilerplate */
+      CHECK_EQ(preds.Size(), info.labels_.Size());
+      const auto& yhat = preds.HostVector();
+      const auto& y = info.labels_.HostVector();
+      out_gpair->Resize(y.size());
+      std::vector<GradientPair>& gpair = out_gpair->HostVector();
+
+      // Implementation for your loss function goes here
+      // TODO: Read from yhat (predicted labels) and y (true labels) and
+      // assign first/second-order gradients to gpair, as follows:
+      //
+      //   gpair[i] = GradientPair( [first-order grad], [second-order grad] )
+
+      // ...
+    }
+    const char* DefaultEvalMetric() const override {
+      return "rmse";
+    }
+  };
+
+  // register the objective functions
+  XGBOOST_REGISTER_OBJECTIVE(MyLossObj, "my:loss")
+  .describe("My very first loss function")
+  .set_body([]() { return new MyLossObj(); });
+
+  }  // namespace obj
+  }  // namespace xgboost
+  ```
+
+  Now implement the =my_loss= function in C++. Recall that =my_loss= was defined to be
+  ```
+    my_loss(y, yhat) = max(yhat - y, 0.5 * (y - yhat))^2
+  ```
+  Hint. To test, set the =objective= parameter to =my:loss=.
 
 ** Solutions of tests
 
