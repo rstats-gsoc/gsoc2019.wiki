@@ -53,16 +53,16 @@ cmake .. -DR_LIB=ON  # R_LIB option enables R package
 make -j4
 make install    # this command installs XGBoost R package
 ```
-- Easy: Write a customized objective function in XGBoost-R. Consider the following function, which penalizes over-estimation but not under-estimation:
+- Easy: Write a customized objective function in XGBoost-R. Consider the following function, which penalizes over-estimation twice as under-estimation:
   ```
-    my_loss(y, yhat) = (1/2)*(max(yhat - y, 0))^2
+    my_loss(y, yhat) = max(yhat - y, 0.5 * (y - yhat))^2
   ```
   The first and second partial derivate of =my_loss= with respect to the second argument are
   ```
-    grad(y, yhat) = ifelse(yhat > y, yhat - y, 0)
-    hess(y, yhat) = ifelse(yhat > y, 1, 0)
+    grad(y, yhat) = ifelse(yhat > y, 0.5 * (yhat - y), -2 * (y - yhat))
+    hess(y, yhat) = ifelse(yhat > y, 0.5, 2)
   ```
-  See the example of customized objective at https://github.com/dmlc/xgboost/blob/master/R-package/demo/custom_objective.R
+  See the example of customized objective at [[https://github.com/dmlc/xgboost/blob/master/R-package/demo/custom_objective.R][https://github.com/dmlc/xgboost/blob/master/R-package/demo/custom_objective.R]]
 - Easy [WIP]: Add diagnostic logging at an arbitrary point in the C++ codebase. This is really helpful when debugging the core. 
 
 - Medium: write a vignette in LaTeX or MathJax explaining how to use the logistic loss with non-uniform weights to get the binomial loss function in xgboost.
