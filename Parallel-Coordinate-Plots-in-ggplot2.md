@@ -1,4 +1,4 @@
-** Background
+## Background
 
 Parallel coordinate plots allow a multivariate view of data by visualizing each row of a data set as a poli-line across all dimensions shown as vertical axes.
 Parallel coordinate plots are often - and for obvious reason - being critized  for being "spaghetti plots". However, they do allow insight into the presence of low-dimensional clusters and outliers.
@@ -18,7 +18,7 @@ Additionally, while `ggparcoord` implements a lot of different options for scali
 A conceptual problem of parallel coordinate plots is the way categorical variables are handled. The currently most common solution is to convert any categorical variable into a ordinal variable and then treat in the same way as numeric variables. By treating categorical variables in this way, a lot of overplotting on each axis is introduced. Simple work-arounds such as jittering would be obvious solutions but do not work 'out of the box' within the ggplot2 framework.
 
 
-** Related work
+## Related work
 
 Parallel coordinate plots have been implemented in analysis software since the mid 1980s (Inselberg 1985, Wegman 1990). Several packages in R are dedicated to visualizing parallel coordinate plots. 
 
@@ -33,13 +33,7 @@ All of these implementations have in common that they describe highly specialize
 
 
 
-** Details of your coding project
-
-
-
-What exactly do you want your student to code in the 3-month deadline?
-What functions? What do they do? Docs? Tests? Vignettes?
-
+## Details of your coding project
 
 One of the challenges in implementing parallel coordinate plots within the ggplot2 environment, is that parallel coordinate plots do not have a straightforward place in the grammar of graphics because of the underlying projective geometry and the arbitrary number of variables.
 The general solution to addressing this problem is to make parallel coordinate plots fit the framework by reshaping the original data: variables of the original data set are converted into a 'tidy' long format (Wickham 2014). Variables are then shown in form of levels along a (categorical) x axis, with their values plotted along the y axis (after some standardization).  
@@ -58,32 +52,27 @@ The outcomes of the project are:
 - A set of new tools that allows working with categorical variables in parallel coordinate plots more seamlessly.
 
 
-** Expected impact
+## Expected impact
 
 Providing a set of functions for working with parallel coordinate plots   By focussing on ggplot2 we want to reach the wider community of ggplot2 users to draw mosaic plots.
 
-
-
-Mentors, please explain how this project will produce a useful package
-for the R community.
-
-** Mentors
+## Mentors
 
 - [Heike Hofmann](https://github.com/heike) <hofmann@iastate.edu> is a Professor of Statistics at Iowa State University. Dr Hofmann is an expert in data visualization and has been a mentor for several GSOC students with R  since 2016. She is the author of various R packages including ggparallel, ggmosaic, lvplot and x3ptools.
 - [Di Cook](https://github.com/dicook) <dicook@monash.edu>  is a Professor at Monash and an authority in data visualization. She has been mentoring students in GSOC projects for years.
 
-** Tests
+## Tests
 
-- Easy: install packages GGally and ggparallel. Find or create two data sets to visualize with these packages. Choose the data such that they highlight the main purpose of `ggparcoord` (GGally) and `ggparallel`, respectively. Show the plots and describe them appropriately. Be creative (i.e. do not just use a standard example).
-- Medium: recreate your `ggparcoord` example from scratch using `ggplot2` geoms such as `geom_point` and `geom_line`. Wrap the code into a (set of) function(s). Show that your code works on other examples. Comment on the balance that your function(s) strike(s) between ease of use and flexibility.
-- Hard: expand the functionality to include jittering. Jittered points should stay on their respective axes, but should be dispersed along an appropriate range along the y axis.  Wrap your function(s) into a package. Write documentation and tests. Discuss additional functionality that you are planning to implement.
+- *Easy:* install packages GGally and ggparallel. Find or create two data sets to visualize with these packages. Choose the data such that they highlight the main purpose of `ggparcoord` (GGally) and `ggparallel`, respectively. Show the plots and describe them appropriately. Be creative (i.e. do not just use a standard example).
+- *Medium:* recreate your `ggparcoord` example from scratch using `ggplot2` geoms such as `geom_point` and `geom_line`. Wrap the code into a (set of) function(s). Show that your code works on other examples. Comment on the balance that your function(s) strike(s) between ease of use and flexibility.
+- *Hard:* expand the functionality to include jittering. Jittered points should stay on their respective axes, but should be dispersed along an appropriate range along the y axis.  Wrap your function(s) into a package. Write documentation and tests. Discuss additional functionality that you are planning to implement.
 
-** Solutions of tests
+## Solutions of tests
 
 Students, please post a link to your test results here.
 
 
-** References
+## References
 
 + Hofmann H., Vendettuoli M.: Common Angle Plots as Perception-True Visualizations of Categorical Associations, IEEE Transactions on Visualization and Computer Graphics, 19(12), 2297-2305, 2013.
 + Inselberg A., The Plane with Parallel Coordinates, The Visual Computer, 1(2), 69-91, 1985.
