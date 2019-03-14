@@ -82,7 +82,7 @@ be selected.
 
 - Students, please post a link to your test results here.
   
-  Name: Ronnie Gandhi
+ *  Name: Ronnie Gandhi
 
   Email: gronnie@cs.iitr.ac.in
 
@@ -99,5 +99,19 @@ be selected.
   Solution to Medium Test: [[https://gist.github.com/RonnieGandhi/eda09b5788a26ea490072ac7f37f680e][Medium]]
 
   Solution to Hard Test: [[https://github.com/RonnieGandhi/fuzz-testing-hard-project.git][Hard]]
+
+ *  Name: Amitava Das
+ 
+  University: National Institute of Technology , Durgapur
+
+  Pursuing B.Tech(Electronics & Communication Engineering,3rd year)
+
+  Email : [[ad.16u10343@btech.nitdgp.ac.in]]             
+
+  Github : [[https://github.com/Amitav507]]
+
+  Link to Easy test solution : [[https://bit.ly/2EYEbLU][Soln.1]]
+
+ 
 
 
