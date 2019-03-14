@@ -4,7 +4,7 @@ Parallel coordinate plots allow a multivariate view of data by visualizing each 
 Parallel coordinate plots are often - and for obvious reason - being critized  for being "spaghetti plots". However, they do allow insight into the presence of low-dimensional clusters and outliers.
 The chart below shows a parallel coordinate plot of the (in)famous Iris data. Lines are colored by species. It is immediately clear that one of the species is well separated from the other two, while there is some overlap between the other two species.
 
-![](parcord.png)
+![](https://github.com/heike/gsoc2019/raw/master/parcord.png)
 
 In 2016 [Martin Konrad provided a nice overview of the state of parallel coordinate plots in ggplot2](https://datascience.blog.wzb.eu/2016/09/27/parallel-coordinate-plots-for-discrete-and-categorical-data-in-r-a-comparison/). Konrad pointed out that the three of the ggplot2 related solutions were `ggparcoord` (GGally package, Schloerke et al, 2018) for numeric data, `ggparallel` (ggparallel package, Hofmann and Vendettuoli, 2013) for discrete data and a straight-up `ggplot2` (Wickham 2016) solution based on standard geoms.
 This situation has not changed much since.
