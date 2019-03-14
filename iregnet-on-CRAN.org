@@ -123,7 +123,7 @@ Students, please post a link to your test results here.
 
   *University* : Sun Yat-sen University  
 
-  *Course* : Applied Statistics and Computer Science  
+  *Program* : BS in Applied Statistics 
 
   *Solution to Easy Test* : [[https://github.com/neolovepineapple/GSoC_iregnetonCRAN/blob/master/GSoC_AoNi.md][EasyTest]]  
 
