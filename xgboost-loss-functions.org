@@ -64,7 +64,8 @@ make install    # this command installs XGBoost R package
   Using the principle of [[https://en.wikipedia.org/wiki/Maximum_likelihood_estimation][Maximum Likelihood Estimation]], we will choose the best =yhat_i= so as to maximize the value of =P(y_i | x_i)=, i.e. choose =yhat_i= to make the training data most probable.
   The "distance" between the prediction =yhat_i= and the true label =y_i=, is given as the negative logarithm of =P(y_i | x_i)=:
   ```
-  loss(y_i, yhat_i) = -log(P(y_i | x_i)) = -log(sigmoid(yhat_i)^(y_i) * (1 - sigmoid(yhat_i))^(1 - y_i))
+  loss(y_i, yhat_i) = -log(P(y_i | x_i))
+                    = -log(sigmoid(yhat_i)^(y_i) * (1 - sigmoid(yhat_i))^(1 - y_i))
   ```
   * *Q3.* Explain how minimizing the loss function =loss(y_i, yhat_i)= is equivalent to maximizing the probability =P(y_i | x_i)=.
   * *Q4.* Simplify the expression for =loss(y_i, yhat_i)=. Show your steps (i.e. don't just write the answer, show how you got it).
