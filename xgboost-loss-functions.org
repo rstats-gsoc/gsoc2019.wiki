@@ -32,7 +32,7 @@ Students, please contact mentors below after completing at least one
 of the tests below.
 
 - Toby Hocking <toby.hocking@r-project.org> is a machine learning researcher and R package developer.
-- TODO Other Dev <other.dev@gmail.com> is an expert in xgboost internals
+- Hyunsu Cho <chohyu01@cs.washington.edu> is an expert in XGBoost internals and the core C++ stack.
 
 ** Tests
 
