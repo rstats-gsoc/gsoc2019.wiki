@@ -53,7 +53,24 @@ cmake .. -DR_LIB=ON  # R_LIB option enables R package
 make -j4
 make install    # this command installs XGBoost R package
 ```
-- Easy: Write a customized objective function in XGBoost-R. Consider the following function, which penalizes over-estimation twice as under-estimation:
+- Easy: Derive the formula for first- and second-order partial derivatives of the loss function for binary classification. The probability for obtaining the i-th label (=y_i=) given the i-th training data point (=x_i=) is as follows: 
+  ```
+  P(y_i | x_i) = ifelse(y_i = 1, sigmoid(yhat_i), 1 - sigmoid(yhat_i))
+               = sigmoid(yhat_i)^(y_i) * (1 - sigmoid(yhat_i))^(1 - y_i)
+  ```
+  where =yhat_i= is the prediction label for =x_i=, the label =y_i= is either 0 or 1, and =sigmoid(*)= is the [[https://en.wikipedia.org/wiki/Sigmoid_function][sigmoid function]].
+  * *Q1.* Explain why the first expression is equivalent to the second expression.
+  * *Q2.* What is the permissible range of =yhat=?
+  Using the principle of [[https://en.wikipedia.org/wiki/Maximum_likelihood_estimation][Maximum Likelihood Estimation]], we will choose the best =yhat_i= so as to maximize the value of =P(y_i | x_i)=, i.e. choose =yhat_i= to make the training data most probable.
+  The "distance" between the prediction =yhat_i= and the true label =y_i=, is given as the negative logarithm of =P(y_i | x_i)=:
+  ```
+  loss(y_i, yhat_i) = -log(P(y_i | x_i)) = -log(sigmoid(yhat_i)^(y_i) * (1 - sigmoid(yhat_i))^(1 - y_i))
+  ```
+  * *Q3.* Explain how minimizing the loss function =loss(y_i, yhat_i)= is equivalent to maximizing the probability =P(y_i | x_i)=.
+  * *Q4.* Simplify the expression for =loss(y_i, yhat_i)=. Show your steps (i.e. don't just write the answer, show how you got it).
+  * *Q5.* Now compute the first and second partial derivatives of =loss(y_i, yhat_i)= with respect to the second variable =yhat_i=. Then express the two derivatives in terms of =sigmoid(yhat_i)=. Notice how simple the expressions become. Again, show your steps (i.e. don't just write the answer, show how you got it).
+  * *Q6.* In the source code =src/objective/regression_loss.h=, locate the structure that implements this loss function.
+- Easy: Write a customized objective function in XGBoost-R. Use the following function, which penalizes over-estimation twice as under-estimation:
   ```
     my_loss(y, yhat) = max(yhat - y, 0.5 * (y - yhat))^2
   ```
@@ -63,14 +80,12 @@ make install    # this command installs XGBoost R package
     hess(y, yhat) = ifelse(yhat > y, 0.5, 2)
   ```
   See the example of customized objective at [[https://github.com/dmlc/xgboost/blob/master/R-package/demo/custom_objective.R][https://github.com/dmlc/xgboost/blob/master/R-package/demo/custom_objective.R]]
-- Easy [WIP]: Add diagnostic logging at an arbitrary point in the C++ codebase. This is really helpful when debugging the core. 
 
 - Medium: write a vignette in LaTeX or MathJax explaining how to use the logistic loss with non-uniform weights to get the binomial loss function in xgboost.
-- Medium: Create your own loss function in C++ [WIP]
+- Medium: Add diagnostic logging in the C++ codebase. This is really helpful when debugging the core. 
 
 - Hard: Can the student write a package with Rd files, tests, and vigettes? If your package interfaces with non-R code, can the student write in that other language?
-
-- Hard:
+- Hard: Create your own loss function in C++ [WIP]
 
 ** Solutions of tests
 
