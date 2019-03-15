@@ -28,6 +28,8 @@ Test and post a link to your solution on the proposal's wiki page.
 | [[Developing a QA framework for the bdverse]] | need students | Tomer Gueta, Thiloshon Nagarajah, Vijay Barve | |
 | [[sgdnet: efficient regularized GLMs for big data]] | need students | Michael Weylandt, Johan Larsson | C++ |
 | [[Adding algo TCA and Market Impact models to the blotter package]] | Potential student | Jasen Mackie, Brian Peterson  | |
+| [[https://github.com/rstats-gsoc/gsoc2019/wiki/Geometric-sampling,-volume-and-optimization][Geometric sampling,-volume and optimization]] | Potential students | Vissarion Fysikopoulos, Elias Tsigaridas, Zafeirakis Zafeirakopoulos  | C++ |
+
 
 Project ideas have a 'Status' column which describes the current
 status of mentor and student interest.  Project ideas where no student
