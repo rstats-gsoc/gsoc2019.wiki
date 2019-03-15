@@ -125,7 +125,7 @@ Students, please post a link to your test results here.
 
   *Program* : BS in Applied Statistics 
 
-  *Solution to Easy Test* : [[https://github.com/neolovepineapple/GSoC_iregnetonCRAN/blob/master/GSoC_AoNi.md][Easy Test]]  
+  *Solution to Easy Test* : [[https://github.com/neolovepineapple/GSoC_iregnetonCRAN/blob/master/Easy_Test.md][Easy Test]]  
 
   *Solution to Medium Test* : [[https://github.com/neolovepineapple/GSoC_iregnetonCRAN/blob/master/Medium_Test.md][Medium Test]] 
 
