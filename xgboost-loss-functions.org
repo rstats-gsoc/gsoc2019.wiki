@@ -57,7 +57,7 @@ make install    # this command installs XGBoost R package
   ```
     my_loss(y, yhat) = max(yhat - y, 0.5 * (y - yhat))^2
   ```
-  The first and second partial derivate of =my_loss= with respect to the second argument are
+  The first and second partial derivatives of =my_loss= with respect to the second argument are
   ```
     grad(y, yhat) = ifelse(yhat > y, 0.5 * (yhat - y), -2 * (y - yhat))
     hess(y, yhat) = ifelse(yhat > y, 0.5, 2)
