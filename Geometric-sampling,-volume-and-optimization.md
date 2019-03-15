@@ -9,7 +9,7 @@ available in R. Qhull can compute volumes of convex polytopes but scales only to
 
 ## Details of your coding project
 
-VolEsti (https://github.com/GeomScale/volume_approximation/tree/develop) is a C++ package with an R interface that performs efficient high dimensional sampling and volume computation. It supports a variety of convex polytope representations and scales to high (i.e., a few hundred) dimensions. 
+VolEsti (https://github.com/GeomScale/volume_approximation) is a C++ package with an R interface that performs efficient high dimensional sampling and volume computation. It supports a variety of convex polytope representations and scales to high (i.e., a few hundred) dimensions. 
 To our knowledge it is the only software that combines the above features. 
 
 The main purpose of this year’s projects is to extent VolEsti’s functionality and as a consequence to provide state-of-the-art algorithms for sampling and volume computations to the R-project. We propose the following projects:
