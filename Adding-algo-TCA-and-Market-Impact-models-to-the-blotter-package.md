@@ -42,7 +42,11 @@ contacting the mentors above.
 
 
 basic: https://github.com/anshul96go/blotter_anshul
+
 Anshul Goel
+
 Interest: Time Series & Options Pricing
+
 Department of Economic Sciences 
+
 IIT Kanpur, India
