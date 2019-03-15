@@ -39,3 +39,8 @@ contacting the mentors above.
 ## Solutions of tests
 
 - Students please post links here to your test submissions, as well as sending to the mentors via email.
+basic: https://github.com/anshul96go/blotter_anshul
+Anshul Goel
+Interest: Time Series & Options Pricing
+Department of Economic Sciences 
+IIT Kanpur, India
