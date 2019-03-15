@@ -58,7 +58,11 @@ make install    # this command installs XGBoost R package
   P(y_i | x_i) = ifelse(y_i = 1, sigmoid(yhat_i), 1 - sigmoid(yhat_i))
                = sigmoid(yhat_i)^(y_i) * (1 - sigmoid(yhat_i))^(1 - y_i)
   ```
-  where =yhat_i= is a prediction score (range between -inf to inf) for =x_i= produced by our model, the label =y_i= is either 0 or 1, and =sigmoid(*)= is the [[https://en.wikipedia.org/wiki/Sigmoid_function][sigmoid function]].
+  where
+  * =yhat_i= is a prediction score (range between -inf to inf) for =x_i= produced by our model
+  * the label =y_i= is either 0 or 1
+  * =sigmoid(*)= is the [[https://en.wikipedia.org/wiki/Sigmoid_function][sigmoid function]].
+  Note that the sigmoid function converts any real number into a probability value between 0 and 1.
   * *Q1.* Explain why the first expression is equivalent to the second expression.
   Using the principle of [[https://en.wikipedia.org/wiki/Maximum_likelihood_estimation][Maximum Likelihood Estimation]], we will choose the best =yhat_i= so as to maximize the value of =P(y_i | x_i)=, i.e. choose =yhat_i= to make the training data most probable.
   The "distance" between the prediction =yhat_i= and the true label =y_i=, is given as the negative logarithm of =P(y_i | x_i)=:
