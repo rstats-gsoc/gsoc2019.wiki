@@ -53,7 +53,20 @@ cmake .. -DR_LIB=ON  # R_LIB option enables R package
 make -j4
 make install    # this command installs XGBoost R package
 ```
-- Easy: Derive the formula for first- and second-order partial derivatives of the loss function for binary classification. The probability for obtaining the i-th label (=y_i=) given the i-th training data point (=x_i=) is as follows: 
+- Easy: Write a customized objective function in XGBoost-R. Use the following function, which penalizes over-estimation twice as under-estimation:
+  ```
+    my_loss(y, yhat) = max(yhat - y, 0.5 * (y - yhat))^2
+  ```
+  The first and second partial derivate of =my_loss= with respect to the second argument are
+  ```
+    grad(y, yhat) = ifelse(yhat > y, 0.5 * (yhat - y), -2 * (y - yhat))
+    hess(y, yhat) = ifelse(yhat > y, 0.5, 2)
+  ```
+  See the example of customized objective at [[https://github.com/dmlc/xgboost/blob/master/R-package/demo/custom_objective.R][https://github.com/dmlc/xgboost/blob/master/R-package/demo/custom_objective.R]]
+
+- Medium: write a vignette in LaTeX or MathJax explaining how to use the logistic loss with non-uniform weights to get the binomial loss function in xgboost.
+- Medium: Add diagnostic logging in the C++ codebase. Diagnostic logging is helpful when understanding what the C++ code does and also debugging it. For this test, add an =std::cout= statement to print the prediction and true label, per data point, inside the gradient computation logic for the Cox regression. Hint: Look into =src/objective= directory. Tip: make sure to *re-compile* before running your R script.
+- Medium: Derive the formula for first- and second-order partial derivatives of the loss function for binary classification. The probability for obtaining the i-th label (=y_i=) given the i-th training data point (=x_i=) is as follows: 
   ```
   P(y_i | x_i) = ifelse(y_i = 1, sigmoid(yhat_i), 1 - sigmoid(yhat_i))
                = sigmoid(yhat_i)^(y_i) * (1 - sigmoid(yhat_i))^(1 - y_i)
@@ -74,19 +87,6 @@ make install    # this command installs XGBoost R package
   * *Q3.* Simplify the expression for =loss(y_i, yhat_i)=. Show your steps (i.e. don't just write the answer, show how you got it).
   * *Q4.* Now compute the first and second partial derivatives of =loss(y_i, yhat_i)= with respect to the second variable =yhat_i=. Then express the two derivatives in terms of =sigmoid(yhat_i)=. Notice how simple the expressions become. Again, show your steps (i.e. don't just write the answer, show how you got it).
   * *Q5.* In the source code =src/objective/regression_loss.h=, locate the structure that implements this loss function.
-- Easy: Write a customized objective function in XGBoost-R. Use the following function, which penalizes over-estimation twice as under-estimation:
-  ```
-    my_loss(y, yhat) = max(yhat - y, 0.5 * (y - yhat))^2
-  ```
-  The first and second partial derivate of =my_loss= with respect to the second argument are
-  ```
-    grad(y, yhat) = ifelse(yhat > y, 0.5 * (yhat - y), -2 * (y - yhat))
-    hess(y, yhat) = ifelse(yhat > y, 0.5, 2)
-  ```
-  See the example of customized objective at [[https://github.com/dmlc/xgboost/blob/master/R-package/demo/custom_objective.R][https://github.com/dmlc/xgboost/blob/master/R-package/demo/custom_objective.R]]
-
-- Medium: write a vignette in LaTeX or MathJax explaining how to use the logistic loss with non-uniform weights to get the binomial loss function in xgboost.
-- Medium: Add diagnostic logging in the C++ codebase. Diagnostic logging is helpful when understanding what the C++ code does and also debugging it. For this test, add an =std::cout= statement to print the prediction and true label, per data point, inside the gradient computation logic for the Cox regression. Hint: Look into =src/objective= directory. Tip: make sure to *re-compile* before running your R script.
 
 - Hard: Create your own loss function in C++. Create a new file =my_obj.cc= inside =src/objective= directory with the following content:
   ```
