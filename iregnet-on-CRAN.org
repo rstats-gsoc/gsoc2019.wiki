@@ -129,4 +129,4 @@ Students, please post a link to your test results here.
 
   *Solution to Medium Test* : [[https://github.com/neolovepineapple/GSoC_iregnetonCRAN/blob/master/Medium_Test.md][Medium Test]] 
 
-  *Solution to Hard Test* : TODO
+  *Solution to Hard Test* : [[https://github.com/neolovepineapple/GSoC_iregnetonCRAN/blob/master/Hard_Test.md][Hard Test]]
