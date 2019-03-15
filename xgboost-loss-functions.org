@@ -85,7 +85,6 @@ make install    # this command installs XGBoost R package
 - Medium: write a vignette in LaTeX or MathJax explaining how to use the logistic loss with non-uniform weights to get the binomial loss function in xgboost.
 - Medium: Add diagnostic logging in the C++ codebase. Diagnostic logging is helpful when understanding what the C++ code does and also debugging it. For this test, add an =std::cout== statement to print the prediction and true label, per data point, inside the gradient computation logic for the Cox regression. Hint: Look into =src/objective= directory. Tip: make sure to *re-compile* before running your R script.
 
-- Hard: Can the student write a package with Rd files, tests, and vigettes? If your package interfaces with non-R code, can the student write in that other language?
 - Hard: Create your own loss function in C++. Create a new file =my_obj.cc= inside =src/objective= directory with the following content:
   ```
   #include <dmlc/omp.h>
