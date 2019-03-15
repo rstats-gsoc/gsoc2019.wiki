@@ -58,19 +58,18 @@ make install    # this command installs XGBoost R package
   P(y_i | x_i) = ifelse(y_i = 1, sigmoid(yhat_i), 1 - sigmoid(yhat_i))
                = sigmoid(yhat_i)^(y_i) * (1 - sigmoid(yhat_i))^(1 - y_i)
   ```
-  where =yhat_i= is the prediction label for =x_i=, the label =y_i= is either 0 or 1, and =sigmoid(*)= is the [[https://en.wikipedia.org/wiki/Sigmoid_function][sigmoid function]].
+  where =yhat_i= is a prediction score (range between -inf to inf) for =x_i= produced by our model, the label =y_i= is either 0 or 1, and =sigmoid(*)= is the [[https://en.wikipedia.org/wiki/Sigmoid_function][sigmoid function]].
   * *Q1.* Explain why the first expression is equivalent to the second expression.
-  * *Q2.* What is the permissible range of =yhat=?
   Using the principle of [[https://en.wikipedia.org/wiki/Maximum_likelihood_estimation][Maximum Likelihood Estimation]], we will choose the best =yhat_i= so as to maximize the value of =P(y_i | x_i)=, i.e. choose =yhat_i= to make the training data most probable.
   The "distance" between the prediction =yhat_i= and the true label =y_i=, is given as the negative logarithm of =P(y_i | x_i)=:
   ```
   loss(y_i, yhat_i) = -log(P(y_i | x_i))
                     = -log(sigmoid(yhat_i)^(y_i) * (1 - sigmoid(yhat_i))^(1 - y_i))
   ```
-  * *Q3.* Explain how minimizing the loss function =loss(y_i, yhat_i)= is equivalent to maximizing the probability =P(y_i | x_i)=.
-  * *Q4.* Simplify the expression for =loss(y_i, yhat_i)=. Show your steps (i.e. don't just write the answer, show how you got it).
-  * *Q5.* Now compute the first and second partial derivatives of =loss(y_i, yhat_i)= with respect to the second variable =yhat_i=. Then express the two derivatives in terms of =sigmoid(yhat_i)=. Notice how simple the expressions become. Again, show your steps (i.e. don't just write the answer, show how you got it).
-  * *Q6.* In the source code =src/objective/regression_loss.h=, locate the structure that implements this loss function.
+  * *Q2.* Explain how minimizing the loss function =loss(y_i, yhat_i)= is equivalent to maximizing the probability =P(y_i | x_i)=.
+  * *Q3.* Simplify the expression for =loss(y_i, yhat_i)=. Show your steps (i.e. don't just write the answer, show how you got it).
+  * *Q4.* Now compute the first and second partial derivatives of =loss(y_i, yhat_i)= with respect to the second variable =yhat_i=. Then express the two derivatives in terms of =sigmoid(yhat_i)=. Notice how simple the expressions become. Again, show your steps (i.e. don't just write the answer, show how you got it).
+  * *Q5.* In the source code =src/objective/regression_loss.h=, locate the structure that implements this loss function.
 - Easy: Write a customized objective function in XGBoost-R. Use the following function, which penalizes over-estimation twice as under-estimation:
   ```
     my_loss(y, yhat) = max(yhat - y, 0.5 * (y - yhat))^2
