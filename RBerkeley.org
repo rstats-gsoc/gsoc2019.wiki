@@ -52,3 +52,13 @@ College: Manipal Institute of Technology
 Degree: B.Tech in Information Technology
 
 Link: [[https://github.com/anshabhi/gsoc-2019][Easy]]
+
+-------------------------------------------------------
+
+Name: Ahshil Shah
+
+University: San Francisco State University
+
+Degree: B.S. in Computer Science
+
+Link: [[https://github.com/ahshilshah/gsoc][Easy]]
