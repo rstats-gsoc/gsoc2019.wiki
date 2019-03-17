@@ -111,7 +111,8 @@ Students, please post a link to your test results here.
 
   *Course* : Computer Engineering  
 
-  *Solution to Easy Test* : [[https://github.com/aditya-sam/iregtest/blob/master/easy_test.md][EasyTest]]  
+  *Solution to Easy Test* : [[https://github.com/theadityasam/iregtest/blob/master/easy_test.md][NewEasyTest]] 
+                 [[https://github.com/aditya-sam/iregtest/blob/master/easy_test.md][OldEasyTest]]  
 
   *Solution to Medium Test* : [[https://github.com/theadityasam/iregtest/blob/master/medium_test.md][MediumTest]]
 
