@@ -115,7 +115,7 @@ Students, please post a link to your test results here.
 
   *Solution to Medium Test* : [[https://github.com/theadityasam/iregtest/blob/master/medium_test.md][MediumTest]]
 
-  *Solution to Hard Test* : TODO
+  *Solution to Hard Test* : [[https://github.com/theadityasam/iregtest/blob/master/hard_test.md][HardTest]]
 
 - *Name* : Ao Ni 
 
