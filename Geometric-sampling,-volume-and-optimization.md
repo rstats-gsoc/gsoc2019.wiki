@@ -76,7 +76,7 @@ Students, please do one or more of the following tests before contacting the men
 - Medium: implement the Dikin walk http://citeseerx.ist.psu.edu/viewdoc/download?doi=10.1.1.153.7868&rep=rep1&type=pdf 
 Extent hit-and-run to sample from the boundary of the polytope.
 - Hard: add support to VolEsti to compute volumes for lower dimensional polytopes, e.g., a segment in the 3-dimensional space (for projects 1,2)
-Implement the3 optimization algorithm from www.optimization-online.org/DB_FILE/2008/12/2161.pdf (for project 3)
+Implement the optimization algorithm from www.optimization-online.org/DB_FILE/2008/12/2161.pdf (for project 3)
 
 
 ## Solutions of tests
