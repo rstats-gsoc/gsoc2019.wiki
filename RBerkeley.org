@@ -46,7 +46,15 @@ contacting the mentors above.
 Students, please post a link to your test results here.
 
 
-**Name: ** Basil Singh
+**Name: Basil Singh
+
+**University: Indian Institute of Technology Kanpur (India)
+
+**Degree: B.S. Economic Sciences
+
+**Solution for easy test: [[https://gist.github.com/Basil-3/1cf86f0bb985004ebcb9d12f2cc05d26][Solution]][[https://gist.github.com/Basil-3/a818131564be1dba353720df44da7e68][Corresponding HtmL page]]
+
+---------------------------------------------------------------
 
 Name: Abhinav Agarwal
 
