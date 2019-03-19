@@ -112,6 +112,8 @@ be selected.
 
   Link to Easy test solution : [[https://bit.ly/2EYEbLU][Soln.1]]
 
+  Link to Medium test solution : [[https://gist.github.com/Amitav507/8ee62458ac4ab25b368cc0fd3ff0e7d9.js][Soln.2]]
+
  
 
 
