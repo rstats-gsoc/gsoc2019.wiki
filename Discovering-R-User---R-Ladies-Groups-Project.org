@@ -1,0 +1,31 @@
+** Background
+
+The R language has gained prominence is recent times for data science and statistical analysis. It has been reported severally about the welcoming nature around the R community and how it is influencing the adoption of R across several lines.
+
+One of the most important metric to monitor the growth of the R community is the number of R User Groups (RUGs)spread across the world.
+Most of these groups use meetup.com to arrange their events. Meetup.com can keep track of the groups' number of members and meetings over time and also provides an API to interact with its data.
+
+The R Consortium has identified the importance of RUGs as an important way to grow and maintain the R community, and has setup a RUG support program to fund these groups at several levels. They have also identified the need to diversify the user-base of the R community to cut across under-represented groups and have funded the R-Ladies project, FORWARDS project and the R Community Diversity Initiative-Working Group (RCDI-WG) to further advance the adoption of R across several spheres.
+
+Currently, the RUGS program and R-Ladies project are two out of three top-level (high priority) projects supported by the R Consortium.
+
+** The Need
+
+There appears a need to be able to search for R user / R-ladies groups by country and city, find a URL linking to their page online, etc.
+
+There also appears a need to always see those regions where R user / R-ladies groups remain under-represented now and in the future.
+
+
+** Significance
+
+It is now quite important to keep track of these groups and monitor their growth by using a data-driven approach to determine their geographical diversity around the world over time.
+A region may be under-represented now, and may not remain that way in the future. Thus, having a way to monitor this is quite significant.
+
+It is important to know those cities where there are more R user groups. This could help companies or individuals
+targeting areas where they can find many R users or locations where R flourishes the most.
+
+** Related Work
+
+Jumping Rivers maintains a [[list of RUGs and R-Ladies groups on GitHub][https://jumpingrivers.github.io/meetingsR/r-user-groups.html]]. But this list is not complete.
+The RUGS program provides a [[list of groups][https://www.meetup.com/pro/r-user-groups]] that have been funded by the R Consortium, but they are few compared to the actual size of R user groups.
+The R-Ladies project provides a [[dashboard][https://gqueiroz.shinyapps.io/rshinylady/]] showing summaries and stats around their chapters. This depends on Shiny. Can't find a search functionality for this too.
