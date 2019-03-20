@@ -37,7 +37,7 @@ The R-Ladies project provides a [[https://gqueiroz.shinyapps.io/rshinylady/][das
 
 ** Details of Coding Project
 
-The project primarily proposes to use the `meetupr` R package developed by the R-Ladies org to query the API of meetup.com and
+The project primarily proposes to use the [[https://github.com/rladies/meetupr][meetupr]] R package developed by the R-Ladies org to query the API of meetup.com and
 retrieve data for R user / R-Ladies groups and display summaries via a static dashboard.
 
 Highlights:
@@ -46,7 +46,7 @@ Highlights:
 
 2. Create R script that uses `meetupr` package to retrieve data for only R-Ladies groups on meetup.com
 
-3. With code, arrange these data in a particular format and save them in two .csv files
+3. With code, arrange these data in a particular format and save them in CSV files
 
 4. Create two static dashboards that can be hosted via GitHub pages to show summaries for these data.
    Summaries include total number of user groups and total number of members for all R user groups and R-Ladies groups, 
@@ -55,6 +55,8 @@ Highlights:
 5. Dashboards will include DataTables of group data which can be searched and sorted interactively.
 
 6. Dashboards are proposed to contain interactive charts and map of group counts across countries.
+
+7. Deploy dashboard pages via GitHub Pages
    
 ** Expected Impact
 
