@@ -48,11 +48,11 @@ Highlights:
 
 3. With code, arrange these data in a particular format and save them in CSV files
 
-4. Create two static dashboards that can be hosted via GitHub pages to show summaries for these data.
+4. Create two static dashboards using HTML / CSS / JavaScript that can be hosted via GitHub pages to show summaries for these data by writing JS scripts to read and analyze the CSV files.
    Summaries include total number of user groups and total number of members for all R user groups and R-Ladies groups, 
    number of cities, countries and/or regions, etc
 
-5. Dashboards will include DataTables of group data which can be searched and sorted interactively.
+5. Dashboards will include DataTables of user group data which can be searched and sorted interactively.
 
 6. Dashboards are proposed to contain interactive charts and map of group counts across countries.
 
