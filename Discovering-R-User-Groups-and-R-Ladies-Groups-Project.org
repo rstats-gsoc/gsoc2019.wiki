@@ -26,13 +26,13 @@ targeting areas where they can find many R users or locations where R flourishes
 
 ** Related Work
 
-Jumping Rivers maintains a [[list of RUGs and R-Ladies groups on GitHub][https://jumpingrivers.github.io/meetingsR/r-user-groups.html]]. But this list is not complete.
+Jumping Rivers maintains a [[https://jumpingrivers.github.io/meetingsR/r-user-groups.html][list of RUGs and R-Ladies groups on GitHub]]. But this list is not complete.
 
-The RUGS program provides a [[list of groups][https://www.meetup.com/pro/r-user-groups]] that have been funded by the R Consortium, but they are few compared to the actual size of R user groups.
+The RUGS program provides a [[https://www.meetup.com/pro/r-user-groups][list of groups]] that have been funded by the R Consortium, but they are few compared to the actual size of R user groups.
 
-The R-Ladies project provides a [[dashboard][https://gqueiroz.shinyapps.io/rshinylady/]] showing summaries and stats around their chapters. This depends on Shiny. Can't find a search functionality for this too.
+The R-Ladies project provides a [[https://gqueiroz.shinyapps.io/rshinylady/][dashboard]] showing summaries and stats around their chapters. This depends on Shiny. Can't find a search functionality for this too.
 
-Details of Coding Project
+** Details of Coding Project
 
 The project primarily proposes to use the `meetupr` R package developed by the R-Ladies org to query the API of meetup.com and
 retrieve data for R user / R-Ladies groups and display summaries via a static dashboard.
@@ -43,7 +43,7 @@ Highlights:
 
 2. Create R script that uses `meetupr` package to retrieve data for only R-Ladies groups on meetup.com
 
-3. Programmatically arrange these data in a particular format and save them in two .csv files
+3. With code, arrange these data in a particular format and save them in two .csv files
 
 4. Create two static dashboards that can be hosted via GitHub pages to show summaries for these data.
    Summaries include total number of user groups and total number of members for all R user groups and R-Ladies groups, 
@@ -64,6 +64,6 @@ Highlights:
 
 4. Could provide a way for the R-Foundation to estimate number of R users worldwide and plan diversity scholarships for useR! conferences.
 
-5. The output of this project could help provide better insights on how to develop an infrastructure to automatically track R events on a calendar (a need pointed out by the [[R Consortium here][https://www.r-consortium.org/announcement/2018/09/25/fall-2018-isc-call-for-proposals]].)
+5. The output of this project could help provide better insights on how to develop an infrastructure to automatically track R events on a calendar (a need pointed out by the [[https://www.r-consortium.org/announcement/2018/09/25/fall-2018-isc-call-for-proposals][R Consortium here]].)
 
 
