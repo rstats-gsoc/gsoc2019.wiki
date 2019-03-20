@@ -15,6 +15,7 @@ There appears a need to be able to search for R user / R-ladies groups by countr
 
 There also appears a need to always see those regions where R user / R-ladies groups remain under-represented now and in the future.
 
+To know the number of R users on meetup.com and track this over time and possibly by region.
 
 ** Significance
 
