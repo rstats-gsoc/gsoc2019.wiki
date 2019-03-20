@@ -53,7 +53,7 @@ Highlights:
 
 6. Dashboards are proposed to contain interactive charts and map of group counts across countries.
    
-** Benefits
+** Expected Impact
 
 1. Help new users easily locate user groups or links on how to get help to start one. 
 
@@ -66,4 +66,9 @@ Highlights:
 
 5. The output of this project could help provide better insights on how to develop an infrastructure to automatically track R events on a calendar (a need pointed out by the [[https://www.r-consortium.org/announcement/2018/09/25/fall-2018-isc-call-for-proposals][R Consortium here]].)
 
+** Mentors
+
+- [[https://www.linkedin.com/in/claudiavitolo/][Claudia Vitolo]] <claudia@rladies.org> is a member of R-Ladies Global Leadership team. She is a voting member of R Consortium's Infrastructure Steering Committee (ISC). She is a co-author of the `meetupr` package.
+
+- [[https://github.com/RickPack/][Rick Pack]] <rickeyp@gmail.com> is a contributor and strong user of the `meetupr` package.
 
