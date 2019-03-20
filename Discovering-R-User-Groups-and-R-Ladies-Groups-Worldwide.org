@@ -48,9 +48,10 @@ Highlights:
 
 3. With code, arrange these data in a particular format and save them in CSV files
 
-4. Create two static dashboards using HTML / CSS / JavaScript that can be hosted via GitHub pages to show summaries for these data by writing JS scripts to read and analyze the CSV files.
-   Summaries include total number of user groups and total number of members for all R user groups and R-Ladies groups, 
-   number of cities, countries and/or regions, etc
+4. Create two static dashboards using HTML / CSS / JavaScript that can be hosted via GitHub pages to show summaries for these data by writing JS scripts to read and analyze the CSV files. Summaries include:
+ - total number of user groups
+ - total number of group members for all R user groups and R-Ladies groups, 
+ - number of cities, countries and/or regions with R user group presence, etc
 
 5. Dashboards will include DataTables of user group data which can be searched and sorted interactively.
 
@@ -65,11 +66,13 @@ Highlights:
 2. Displaying count of groups over an interactive world map could help in the identification of areas where groups 
    are under-represented.
 
-3. Could help R Consoritum's RCDI-WG, R-Ladies, and RUGS projects monitor trends around user-group expansion worldwide.
+3. Could help R Consortium's RCDI-WG, R-Ladies, and RUGS projects monitor trends around user-group expansion worldwide.
 
-4. Could provide a way for the R-Foundation to estimate number of R users worldwide and plan diversity scholarships for useR! conferences.
+4. Could provide a way for the R-Foundation to estimate number of R users worldwide and plan diversity scholarships or other similar packages for useR! conferences.
 
 5. The output of this project could help provide better insights on how to develop an infrastructure to automatically track R events on a calendar (a need pointed out by the [[https://www.r-consortium.org/announcement/2018/09/25/fall-2018-isc-call-for-proposals][R Consortium here]].)
+
+6. This work will add further validation for the `meetupr` package and possibly contribute to its vignette.
 
 ** Mentors
 
