@@ -27,5 +27,43 @@ targeting areas where they can find many R users or locations where R flourishes
 ** Related Work
 
 Jumping Rivers maintains a [[list of RUGs and R-Ladies groups on GitHub][https://jumpingrivers.github.io/meetingsR/r-user-groups.html]]. But this list is not complete.
+
 The RUGS program provides a [[list of groups][https://www.meetup.com/pro/r-user-groups]] that have been funded by the R Consortium, but they are few compared to the actual size of R user groups.
+
 The R-Ladies project provides a [[dashboard][https://gqueiroz.shinyapps.io/rshinylady/]] showing summaries and stats around their chapters. This depends on Shiny. Can't find a search functionality for this too.
+
+Details of Coding Project
+
+The project primarily proposes to use the `meetupr` R package developed by the R-Ladies org to query the API of meetup.com and
+retrieve data for R user / R-Ladies groups and display summaries via a static dashboard.
+
+Highlights:
+
+1. Create R script that uses `meetupr` package to retrieve data for all R user groups on meetup.com
+
+2. Create R script that uses `meetupr` package to retrieve data for only R-Ladies groups on meetup.com
+
+3. Programmatically arrange these data in a particular format and save them in two .csv files
+
+4. Create two static dashboards that can be hosted via GitHub pages to show summaries for these data.
+   Summaries include total number of user groups and total number of members for all R user groups and R-Ladies groups, 
+   number of cities, countries and/or regions, etc
+
+5. Dashboards will include DataTables of group data which can be searched and sorted interactively.
+
+6. Dashboards are proposed to contain interactive charts and map of group counts across countries.
+   
+** Benefits
+
+1. Help new users easily locate user groups or links on how to get help to start one. 
+
+2. Displaying count of groups over an interactive world map could help in the identification of areas where groups 
+   are under-represented.
+
+3. Could help R Consoritum's RCDI-WG, R-Ladies, and RUGS projects monitor trends around user-group expansion worldwide.
+
+4. Could provide a way for the R-Foundation to estimate number of R users worldwide and plan diversity scholarships for useR! conferences.
+
+5. The output of this project could help provide better insights on how to develop an infrastructure to automatically track R events on a calendar (a need pointed out by the [[R Consortium here][https://www.r-consortium.org/announcement/2018/09/25/fall-2018-isc-call-for-proposals]].)
+
+
