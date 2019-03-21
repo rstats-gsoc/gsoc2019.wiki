@@ -12,6 +12,7 @@ i) Data science for finance
 ii) Quantitative risk management
 iii) Quantitative portfolio management across asset management, insurance, and banking.
 
+As part of this project, students will execute a copyright assignment granting copyright to ARPM.
 
 ## Related work
 
