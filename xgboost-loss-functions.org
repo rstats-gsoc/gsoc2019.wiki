@@ -157,6 +157,12 @@ University : Indian Institute of Technology, Kanpur
 
 Course : Integrated B.S. & M.S. in Economics (Majorly Econometrics)
 
+Solution to Easy Test 1: [[https://github.com/divyansh997/R_GSoC_xgboost/blob/master/easy1.pdf][Solution]] , [[https://github.com/divyansh997/R_GSoC_xgboost/blob/master/easy1.rmd][rmd File]]
+
+Solution to Easy Test 2: [[https://imgur.com/a/6cmX6Rt][Solution]]
+
+Solution to Easy Test 3: [[https://github.com/divyansh997/R_GSoC_xgboost/blob/master/easy3.pdf][Solution]] , [[https://github.com/divyansh997/R_GSoC_xgboost/blob/master/easy3.rmd][rmd File]]
+
 Solution to Medium Test 1: [[https://github.com/divyansh997/R_GSoC_xgboost/blob/master/Medium_Test_1.pdf][Solution]] , [[https://github.com/divyansh997/R_GSoC_xgboost/blob/master/Medium_Test_1.tex][TeX File]]
 
 Solution to Medium Test 3: [[https://github.com/divyansh997/R_GSoC_xgboost/blob/master/Medium_Test_3.pdf][Solution]] , [[https://github.com/divyansh997/R_GSoC_xgboost/blob/master/Medium_Test_3.tex][TeX File]]
