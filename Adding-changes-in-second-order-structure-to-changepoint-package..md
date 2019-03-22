@@ -89,7 +89,7 @@ Students, please post a link to your test results here.
 
   **Course** : Computer Engineering  
 
-  **Solution to Easy Test** : [EasyTest](https://gist.github.com/aditya-sam/fc46f81e493fe3afc0fd548f667d663f)  
+  **Solution to Easy Test** : [EasyTest](https://gist.github.com/theadityasam/fc46f81e493fe3afc0fd548f667d663f)  
 
   **Solution to Medium Test** : TODO  
 
