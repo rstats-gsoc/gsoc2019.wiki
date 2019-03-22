@@ -149,6 +149,30 @@ make install    # this command installs XGBoost R package
 
 Students, please post a link to your test results here.
 
+- *Name* : Aditya Samantaray  
+
+  *Email* : b517003@iiit-bh.ac.in, aditya.samantaray1@gmail.com  
+
+  *University* : International Institute of Information Technology, Bhubaneswar  
+
+  *Course* : Computer Engineering  
+
+  *Solution to Easy Test 1* : [[https://theadityasam.github.io/xgboosttest/easytest1.html][EasyTest1]] 
+                 [[https://github.com/theadityasam/xgboosttest/blob/gh-pages/easytest1.Rmd][RmdFile]]  
+
+  *Solution to Easy Test 2* : [[https://github.com/theadityasam/xgboosttest/blob/gh-pages/easytest2.md][EasyTest2]]
+  
+  *Solution to Easy Test 3* : [[https://theadityasam.github.io/xgboosttest/easytest3.html][EasyTest3]] 
+                 [[https://github.com/theadityasam/xgboosttest/blob/gh-pages/easytest3.Rmd][RmdFile]]   
+  
+  *Solution to Medium Test 1* : [[https://github.com/theadityasam/xgboosttest/blob/gh-pages/mediumtest1.pdf][MediumTest1]] [[https://github.com/theadityasam/xgboosttest/blob/gh-pages/mediumtest1.tex][Tex]]
+
+  *Solution to Medium Test 2* : [[https://github.com/theadityasam/xgboosttest/blob/gh-pages/mediumtest2.md][MediumTest2]]
+
+  *Solution to Medium Test 3* : [[https://github.com/theadityasam/xgboosttest/blob/gh-pages/mediumtest3.pdf][MediumTest3]] [[https://github.com/theadityasam/xgboosttest/blob/gh-pages/mediumtest3.tex][Tex]]
+
+  *Solution to Hard Test* : TODO
+
 Name : Divyansh Chawla
 
 Email : chdivy@iitk.ac.in, code.divyansh@gmail.com
