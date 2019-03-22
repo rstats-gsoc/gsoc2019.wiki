@@ -90,8 +90,8 @@ Students, please post here the github link to your test solutions in the format,
   **Solutions To Tests=========================================**
 
 
-  **Solution To Test: (Easy and Medium 1):** [Test solutions](http://rpubs.com/heisenberg0820/enhancingvisualizationstests)
+  **Solution To Test: (Easy and Medium 1):** [Solutions](http://rpubs.com/heisenberg0820/enhancingvisualizationstests)
 
-  **Solution to Test: (Medium 2):** [ShinyApp](https://rahulsinghania.shinyapps.io/Biodiversity-Data-Visuals/)
+  **Solution to Test: (Medium 2):** [Shiny Application](https://rahulsinghania.shinyapps.io/Biodiversity-Data-Visuals/)
 
-  **Solution to Test: (Hard 1):** [R MarkDown FIle](http://rpubs.com/heisenberg0820/biodiversity-data-visuals)
+  **Solution to Test: (Hard 1):** [R MarkDown File](http://rpubs.com/heisenberg0820/biodiversity-data-visuals)
