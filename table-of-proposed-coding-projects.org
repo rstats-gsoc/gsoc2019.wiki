@@ -31,6 +31,7 @@ Test and post a link to your solution on the proposal's wiki page.
 | [[https://github.com/rstats-gsoc/gsoc2019/wiki/Geometric-sampling,-volume-and-optimization][Geometric sampling,-volume and optimization]] | Potential students | Vissarion Fysikopoulos, Elias Tsigaridas, Zafeirakis Zafeirakopoulos  | C++ |
 | [[https://github.com/rstats-gsoc/gsoc2019/wiki/Dynamic-Visualization-and-Fast-Computation-for-Convex-Clustering][clustRviz: Dynamic Visualization and Fast Computation for Convex Clustering]] | Students needed | Michael Weylandt, Genevera Allen | RcppEigen / Plotly (JS) |
 | [[Discovering R User Groups and R Ladies Groups Worldwide]] | Potential student | Claudia Vitolo, Rick Pack | HTML, Javascript |
+| [[gravitas: exploring probability distributions for bivariate temporal granularities, in large spatiotemporal sensor data]] | Potential student | Di Cook, Antony Unwin | R |
 
 
 Project ideas have a 'Status' column which describes the current
