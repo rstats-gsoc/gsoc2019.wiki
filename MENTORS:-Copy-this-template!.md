@@ -1,7 +1,10 @@
-** Background
+Aster models for life history analysis are generalized generalized linear models (G^2LM).  They also generalize discrete-time survival analysis, life table analysis, zero-inflated Poisson regression, and are a special case of graphical models.  CRAN packages aster and aster2 provide statistical inference for these models.  This project only works with R package aster.  The basic papers are cited on the help page for R generic function aster in R package aster.  There is also a web site for a special topics course on aster models http://users.stat.umn.edu/geyer/8931aster/.  Slide decks one and two of the course slides provide sufficient background for this project.
 
-Explain the motivation for your coding project. What problem would it
-solve?
+Aster models have not become popular with statisticians despite their possible applications in many areas.  The are widely used by biologists.
+
+This work is about the aster model subsampling problem, which is important because many biologists do their experiments with subsampling.
+
+No other R packages (except the aforementioned aster2) have aster functionality.
 
 ** Related work
 
