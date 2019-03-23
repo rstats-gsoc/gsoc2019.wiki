@@ -145,10 +145,7 @@ specific structure of their data and allow for truly Modern Multivariate Analysi
 
 Potential applicants should:
 
-1. Implement the SFPCA algorithm [21, Algorithm 1] for a rank-one
-   approximation in `C++` for the special case of L1 ("lasso")
-   penalization on both the left and right singular vectors and user
-   defined smoothing matrices; (see [40] for details of the algorithm)
+1. Implement greedy BIC scheme for PCA;
 2. Wrap their implementation using `Rcpp`;
 3. Test their implementation using `testthat`;
 4. Package their implementation and pass `R CMD check` on at least two
@@ -171,31 +168,27 @@ up package infrastructure on GitHub.
 
 #### Phase I
 
-Weeks 1 - 2:
+Weeks 1:
 
-- Core `MoMA` Algorithm: Sparsity (L1+SCAD+MCP), Group Sparsity, Smoothing
+- PCA, PLS wrappers
 
-Week 3:
+Week 2:
 
-- Core `MoMA` Algorithm: Orthogonalization, Non-Negativity
+- CCA, LDA wrappers
 
-Weeks 4 - 5:
+Weeks 3-5
 
-- Core `MoMA` Algorithm: Fusion Penalties
+- Parameter selection via BIC
 
 #### Phase II
 
-Weeks 6 - 7:
+Weeks 6-7:
 
-- PCA, PLS, CCA, LDA wrappers
+- PCA and CCA visualization
 
-Weeks 8:
+Weeks 8-10:
 
-- Parameter Selection by EBIC for all methods & by Cross-Validation for PCA
-
-Weeks 9 - 10:
-
-- Parameter Selction by Cross-Validation for PLS, CCA, LDA
+- LDA and PLS visulization
 
 #### Phase III
 
