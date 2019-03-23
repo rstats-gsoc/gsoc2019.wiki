@@ -159,7 +159,7 @@ specific structure of their data and allow for truly Modern Multivariate Analysi
 ## Required Skills
 
 - Convex Optimization
-- Coding with `R`, `C++`, and `Rcpp`
+- Coding with `R`, `C++`, `Rcpp` and `RShiny`.
 
 ## Tests
 
@@ -176,20 +176,8 @@ Potential applicants should:
 
 ## Solutions of Tests
 
-Students, please add a link to your solutions below. You are
-encouraged to check the output of your implementation against the
-Matlab version [39]. Mentors will check that the package passes `R CMD
+Students, please add a link to your solutions below. Mentors will check that the package passes `R CMD
 check` without any `WARNING(s)` or `ERROR(s)`.
-
-[Solution](https://github.com/ChamanAgrawal/Sparse-and-Functional-PCA) - [Chaman Agrawal](https://github.com/ChamanAgrawal)
-
-[Solution](https://github.com/alexpghayes/gsoc_moma_application/) - [Alex Hayes](https://github.com/alexpghayes/)
-
-[Solution](https://github.com/Banana1530/MoMA/blob/master/SFPCS.pdf) - Luofeng Liao
-
-[Solution](https://github.com/Rongpeng/SFPCA) - [Rongpeng Li](https://github.com/Rongpeng)
-
-[Solution](https://github.com/lruijin/SFPCA) - Ruijin Lu
 
 ## Coding Milestones
 
