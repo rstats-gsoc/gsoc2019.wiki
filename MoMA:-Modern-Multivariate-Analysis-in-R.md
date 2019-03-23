@@ -65,7 +65,7 @@ and structure, as well as supporting more forms of multivariate analysis.
 
 The project `MoMA` has started since last summer and we are about halfway through the project. So far we have implemented the core algorithm of `MoMA`. Specifically, in addition to the options discussed in [21], the package includes a generalized algorithm with options for:
 
-- - L1 ("Lasso") [26], SCAD [27], and MCP [28] sparsity-inducing penalization
+  - L1 ("Lasso") [26], SCAD [27], and MCP [28] sparsity-inducing penalization
   - Group sparsity [29]
   - Ordered fusion using the "fused lasso" [30]
   - Unordered fusion using a convex clustering penalty [31,32]
