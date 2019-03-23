@@ -72,7 +72,7 @@ The project `MoMA` has started since last summer and we are about halfway throug
   - Non-Negativity constraints
   - SLOPE (sorted L1  norm) [44]
 
-In this summer, we will focus on the last element of the project: parameter selection. First, we provide greedy BIC selection scheme for PCA, PLS, CCA and LDA. We also expose a low level regularized rank-1 SVD function that takes a grid of parameters and returns the estimated eigenvectors for each of those values, which enables users to build their own problem-specific CV scheme. For UX consideration, we provide higher level wrappers for all these functionality. Second, we build visualization platforms using `Rshiny`. Although the automation of parameter selection is crucial, especially in our multi-parameter model, we also emphasize human intervention in such process. Visualizing how the level of penalization affects the estimators helps scientists gain more insights about the data. Last but not the least, we supplement `MoMA` with detailed and thorough documentations.
+In this summer, we will focus on the last element of `MoMA`: parameter selection. First, we provide greedy BIC selection scheme for PCA, PLS, CCA and LDA. We also expose a low level regularized rank-1 SVD function that takes a grid of parameters and returns the estimated eigenvectors for each of those values, which enables users to build their own problem-specific CV scheme. For UX consideration, we provide higher level wrappers for all these functionality. Second, we build visualization platforms using `Rshiny`. Although the automation of parameter selection is crucial, especially in our multi-parameter model, we also emphasize human intervention in such process. Visualizing how the level of penalization affects the estimators helps scientists gain more insights about the data. Last but not the least, we supplement `MoMA` with detailed and thorough documentations.
 
 ## Related work
 
@@ -93,41 +93,20 @@ but does not implement the full `MoMA` algorithm.
 
 ## Coding Project Details
 
-- **Core Algorithm** (Estimated time: 5 Weeks)
+- **User Interface and Tuning Parameter Selection**   (Estimated time: 5 Weeks)
 
-     The iterative `MoMA` algorithm forms the core of the package and 
-     will be implemented in `C++` using `Rcpp` and `RcppArmadillo` for speed
-     [22, 23, 24]. The algorithm is based on repeated application of the
-     ISTA/FISTA (proximal gradient) scheme of Beck and Teboulle [25]. In addition
-     to the options discussed in [21], the package will include a generalized
-     algorithm with options for:
+    Wrapper functions for PCA, PLS, CCA, and LDA will be implemented. Helper functions to select regularization parameters (either via cross-validation, BIC, or extended BIC [33]) will be provided.
 
-     - L1 ("Lasso") [26], SCAD [27], and MCP [28] sparsity-inducing penalization
-     - Group sparsity [29]
-     - Ordered fusion using the "fused lasso" [30]
-     - Unordered fusion using a convex clustering penalty [31,32]
-     - Non-Negativity constraints
+- **Visualization**  (Estimated time: 5 weeks)
 
-    Each of these options may be applied to the left singular vectors, the
-    right singular vectors, or both.
+    We will implement some basic all-purpose visualizations.
 
-- **User Interface and Tuning Parameter Selection** (Estimated time: 5 Weeks)
+- **Documentation and Case Study** (Estimated time: 3 Week)
 
-    Once the `MoMA` algorithm is implemented, wrapper functions
-    for PCA, PLS, CCA, and LDA will be implemented. Additionally, helper functions
-    to select regularization parameters (either via cross-validation, BIC, or
-    extended BIC [33]) will be provided.
-
-- **Visualization and Documentation** (Estimated time: 3 Weeks)
-
-    Finally, the package requires extensive documentation and visualization tools
-    to be helpful. We will implement some basic all-purpose visualizations and
-    write two vignettes: one with a detailed example application to neuroscience,
-    loosely based on Section 6 of [21] and one describing the implementation details
-    of the package.
+    Finally, the package requires extensive documentation and write two vignettes: one with a detailed example application to neuroscience, loosely based on Section 6 of [21] and one describing the implementation details of the package. At the end of the summer, time will be dedicated to preparing `clustRviz` for its initial CRAN release.
 
 
-Future development (not in scope for GSoC-2018) may incorporate the Generalized
+Future development (not in scope for GSoC-2019) may incorporate the Generalized
 PCA algorithm, with natural extensions to PLS and CCA [41], Multi-Way CCA, 
 missing value support (including imputation), or more general loss functions 
 such as those described in [43]. Tensor (higher-order array) support is of
