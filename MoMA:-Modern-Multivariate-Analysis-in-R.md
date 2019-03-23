@@ -103,7 +103,7 @@ but does not implement the full `MoMA` algorithm.
 
 - **Documentation and Case Study** (Estimated time: 3 Week)
 
-    Finally, the package requires extensive documentation and write two vignettes: one with a detailed example application to neuroscience, loosely based on Section 6 of [21] and one describing the implementation details of the package. At the end of the summer, time will be dedicated to preparing `clustRviz` for its initial CRAN release.
+    Finally, the package requires extensive documentation and write two vignettes: one with a detailed example application to neuroscience, loosely based on Section 6 of [21] and one describing the implementation details of the package. At the end of the summer, time will be dedicated to preparing `MoMA` for its initial CRAN release.
 
 
 Future development (not in scope for GSoC-2019) may incorporate the Generalized
