@@ -49,4 +49,12 @@ Hard: Create a R code to populate two additional numeric vectors in your data de
 
 ** Solutions of tests
 
+**Name:** Sayani Gupta 
+
+**Email:** Sayani.Gupta@monash.edu 
+
+**Link to all solutions:** [gravitas](https://sayani.netlify.com/slides/gsoc2019_tests.html)
+
+
 Students, please post a link to your test results here.
+
