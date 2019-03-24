@@ -95,3 +95,5 @@ Students, please post here the github link to your test solutions in the format,
   **Solution to Test: (Medium 2):** [Shiny Application](https://rahulsinghania.shinyapps.io/Biodiversity-Data-Visuals/)
 
   **Solution to Test: (Hard 1):** [R MarkDown File](http://rpubs.com/heisenberg0820/biodiversity-data-visuals)
+
+   **Solution to Test: (Hard 2):** [Module](https://github.com/s3xycake/Enhancing-Visualizations-for-Biodiversity-Data-TESTS/blob/master/Biodiversity-Data-Visualizations/wordcloud.R)
