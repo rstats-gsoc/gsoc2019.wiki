@@ -171,7 +171,7 @@ Students, please post a link to your test results here.
 
   *Solution to Medium Test 3* : [[https://github.com/theadityasam/xgboosttest/blob/gh-pages/mediumtest3.pdf][MediumTest3]] [[https://github.com/theadityasam/xgboosttest/blob/gh-pages/mediumtest3.tex][Tex]]
 
-  *Solution to Hard Test* : TODO
+  *Solution to Hard Test* : [[https://github.com/theadityasam/xgboosttest/blob/gh-pages/hardtest.md][HardTest]]
 
 Name : Divyansh Chawla
 
