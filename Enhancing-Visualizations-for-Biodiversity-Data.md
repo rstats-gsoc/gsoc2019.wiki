@@ -76,7 +76,7 @@ Students, please post here the github link to your test solutions in the format,
 
   **Solution to Test: (Hard 1):** [R MarkDown FIle](https://rmarkdownhtml.netlify.com/),   [Github Link](https://github.com/rahulchauhan049/Enhancing-Visualizations-for-Biodiversity-Data-TESTS/blob/master/report.Rmd)
 
-  **Solution to Test: (Hard 2):** [Shiny App](https://rahulch.shinyapps.io/finalTest/), [Github Link](https://github.com/rahulchauhan049/Enhancing-Visualizations-for-Biodiversity-Data-TESTS/blob/master/app.R)
+  **Solution to Test: (Hard 2):** [Shiny App](https://rahulch.shinyapps.io/finalTest/), [Shiny App Github](https://github.com/rahulchauhan049/Enhancing-Visualizations-for-Biodiversity-Data-TESTS/blob/master/app.R), [Shiny Module](https://github.com/rahulchauhan049/Enhancing-Visualizations-for-Biodiversity-Data-TESTS/blob/master/module.R)
 
 - **Student name:** Rahul Singhania
 
