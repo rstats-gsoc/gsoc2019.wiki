@@ -219,4 +219,5 @@ Solution to Medium Test 3: [[https://github.com/divyansh997/R_GSoC_xgboost/blob/
   *Solution to Medium Test 3* : [[https://github.com/avinashbarnwal/gsoc/blob/master/Medium3.pdf][MediumTest3]] [[https://github.com/avinashbarnwal/gsoc/blob/master/Medium3.tex][Tex]]
 
   *Solution to Hard Test* : [[http://rpubs.com/avinashbarnwal/hardtest][HardTest]]
-[[https://github.com/avinashbarnwal/gsoc/blob/master/Hard.md][Rmd]]
+[[https://github.com/avinashbarnwal/gsoc/blob/master/Hard.Rmd][RmdFile]]
+[[https://github.com/avinashbarnwal/gsoc/blob/master/Hard.md][Change]]
