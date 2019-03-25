@@ -191,7 +191,7 @@ Solution to Medium Test 1: [[https://github.com/divyansh997/R_GSoC_xgboost/blob/
 
 Solution to Medium Test 3: [[https://github.com/divyansh997/R_GSoC_xgboost/blob/master/Medium_Test_3.pdf][Solution]] , [[https://github.com/divyansh997/R_GSoC_xgboost/blob/master/Medium_Test_3.tex][TeX File]]
 
-- *Name *: Avinash Barnwal  
+  *Name*: Avinash Barnwal  
 
   *Email* : barnwal.avinash@stonybrook.edu, avinashbarnwal123@gmail.com  
 
