@@ -53,7 +53,7 @@ Name: Sayani Gupta
 
 Email: Sayani.Gupta@monash.edu 
 
-Link to all solutions: [gravitas](https://sayani.netlify.com/slides/gsoc2019_tests.html)
+Link to all solutions: https://sayani.netlify.com/slides/gsoc2019_tests.html
 
 
 Students, please post a link to your test results here.
