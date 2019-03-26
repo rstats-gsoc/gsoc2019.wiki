@@ -7,6 +7,7 @@ Test and post a link to your solution on the proposal's wiki page.
 | Proposal                     | Status        | Mentors               | Non-R languages? |
 |------------------------------+---------------+-----------------------+------------------|
 | [[MENTORS: Copy this template!]] |               |                       |                  |
+| [[https://github.com/rstats-gsoc/gsoc2019/wiki/sentometrics][sentometrics]] | Potential student | S. Borms, D. Ardia, K. Bluteau| C++ |
 | [[Adding changes in second order structure to changepoint package.]] | need students | R Killick, J-L Chapman    | C                 |
 | [[Neural Network package validation]] | need students | P Kiener, C Dutang    |                  |
 | [[Animated interactive ggplots]] | need students | TD Hocking, F Khan    | JavaScript       |
