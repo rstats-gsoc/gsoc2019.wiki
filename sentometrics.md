@@ -36,7 +36,7 @@ The R package **sentometrics**, as initiated during Google Summer of Code 2017, 
 [Samuel Borms](https://github.com/sborms), PhD Researcher,
 University of Neuchâtel and Vrije Universiteit Brussel
 
-[Ardia David](https://github.com/ArdiaD), Assistant Professor of Finance, 
+[David Ardia](https://github.com/ArdiaD), Assistant Professor of Finance, 
 University of Neuchâtel and HEC Montreal
 
 [Keven Bluteau](https://github.com/keblu), PhD Researcher,
