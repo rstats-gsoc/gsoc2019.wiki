@@ -16,7 +16,7 @@ PerformanceAnalytics provides more than 30 charting functions for visualizing fi
 support more charting engines in a rational and extensible
 way.  e.g. , [dygraphs](https://rstudio.github.io/dygraphs/), [plotly](https://plot.ly/r/), [googleVis](https://github.com/mages/googleVis), [ggplot2](https://ggplot2.tidyverse.org/) , [matplotlib](https://matplotlib.org/) via [reticulate](https://rstudio.github.io/reticulate/)
 
-The current [chart.Timeseries](https://github.com/braverock/PerformanceAnalytics/blob/master/R/chart.TimeSeries.R) integration has it backwards.  We should have the
+The current [chart.Timeseries](https://github.com/braverock/PerformanceAnalytics/blob/master/R/chart.TimeSeries.R)  `dygraphs` integration has it backwards.  We should have the
 'base' function, with no extension or possibly as an inner function
 with a .base extension, generate an object (which will be returned via
 `invisible()` ) that contains all necessary plotting data in a list
