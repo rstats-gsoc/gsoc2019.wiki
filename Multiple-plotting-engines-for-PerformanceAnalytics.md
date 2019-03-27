@@ -14,7 +14,7 @@ PerformanceAnalytics provides more than 30 charting functions for visualizing fi
 
 ### More Plotting Libraries
 support more charting engines in a rational and extensible
-way.  e.g. , [dygraphs](https://rstudio.github.io/dygraphs/), [plotly](https://plot.ly/r/), [ggplot2](https://ggplot2.tidyverse.org/) , [matplotlib](https://matplotlib.org/) via [reticulate](https://rstudio.github.io/reticulate/)
+way.  e.g. , [dygraphs](https://rstudio.github.io/dygraphs/), [plotly](https://plot.ly/r/), [googleVis](https://github.com/mages/googleVis), [ggplot2](https://ggplot2.tidyverse.org/) , [matplotlib](https://matplotlib.org/) via [reticulate](https://rstudio.github.io/reticulate/)
 
 The current [chart.Timeseries](https://github.com/braverock/PerformanceAnalytics/blob/master/R/chart.TimeSeries.R) integration has it backwards.  We should have the
 'base' function, with no extension or possibly as an inner function
@@ -23,10 +23,32 @@ with a .base extension, generate an object (which will be returned via
 object.  Then if you choose an engine, which would default as now to
 base R plot.xts graphics, we would pass to a sub-function that had an
 extension which matched the engine someone wanted.
- 
-### Data via `invisible`
 
-All charting functions should return a well-formatted list that contains all the transformed data.
+Basically, a proposed project plan should rely on first getting the 
+structure correct, with a core implementation that organizes the data
+to be plotted and calls out to an appropriate sub-function to actually
+generate the plot object/output.  Much of this is done with chart.TimeSeries.base
+now, with frames and other layering done later.  A prototype for each 
+engine should be achievable in a few hours for a single plotting engine. 
+
+Much of the complexity in planning for this project will come from 
+understanding how the existing plots use the infrastructure, or 
+implement things independently.  Detailed outlines and a plan for 
+tackling the structural issue inherent in the project will be key 
+to a successful application and project.
+ 
+### return Data via `invisible`
+
+All charting functions should return a well-formatted list that contains 
+all the transformed data.
+
+Each charting function engages in one or more calculations to plot
+data.  In many cases, this is simply calling existing 
+`PerformanceAnalytics` functions.  In some cases, calculations are
+done inside a chart function that should be considered for export
+to a stand-alone function.  In all cases, the transformed data series 
+necessary for charting should be formatted in a `list` and appropriately 
+classed.  The resulting classed `list` should be returned via `invisible()`. 
 
 ## Expected impact
 
