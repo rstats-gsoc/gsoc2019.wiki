@@ -8,7 +8,7 @@ PerformanceAnalytics uses [xts](https://github.com/joshuaulrich/xts/) and R base
 
 PerformanceAnalytics is considered a 'core' project for financial analysis in R.  This project seeks to extend the functionality and make it more useful to more people and for more output targets.
 
-## Details of your coding project
+## Details
 
 PerformanceAnalytics provides more than 30 charting functions for visualizing financial data and the results of analysis on that data.  In order to make the charts more useful, this project seeks to do two things.  First, it should support multiple plotting libraries.  Second, it should always return well structured data using the `invisible` function so that a user could use the data for additional analysis or to pass to some unsupported plotting library.
 
