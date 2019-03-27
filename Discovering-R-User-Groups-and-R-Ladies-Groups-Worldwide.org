@@ -1,6 +1,6 @@
 ** Background
 
-The R language has gained prominence in recent times for data science and statistical analysis. It has been reported severally about the welcoming nature around the R community and how it is influencing the adoption of R across several lines.
+The R language has gained prominence in recent times for data science and statistical analysis. The adoption of R across industries and educational spaces has been widely reported as facilitated by the the welcoming nature of the R community.
 
 One of the most important metrics to monitor the growth of the R community is the number of R User Groups (RUGs) spread across the world.
 Most of these groups use meetup.com to arrange their events. Meetup.com can keep track of the groups' number of members and meetings over time and also provides an API to interact with its data.
@@ -58,7 +58,9 @@ Highlights:
 
 6. Dashboards are proposed to contain interactive charts and map of group counts across countries.
 
-7. Deploy dashboard pages via GitHub Pages
+7. Leaderboards to highlight most active groups, recognize most active organizers, etc.
+
+8. Deploy dashboard pages via GitHub Pages
    
 ** Expected Impact
 
@@ -81,3 +83,7 @@ Highlights:
 
 - [[https://www.linkedin.com/in/rick-pack-mappstat-5320387][Rick Pack]] <rickeyp@gmail.com> is a data scientist at LabCorp, a contributor and strong user of the `meetupr` package. He is an Analytics>Forward event organizer and R package author.
 
+** Tests
+
+
+** Solutions to tests
