@@ -6,8 +6,10 @@ One of the most important metrics to monitor the growth of the R community is th
 Most of these groups use meetup.com to arrange their events. Meetup.com can keep track of the groups' number of members and meetings over time and also provides an API to interact with its data.
 
 The R Consortium has identified the importance of RUGs as an important way to grow and maintain the R community, and has setup a RUG support program to fund these groups at several levels. They have also identified the need to diversify the user-base of the R community to cut across under-represented groups and have funded the R-Ladies project, FORWARDS project and the R Community Diversity Initiative-Working Group (RCDI-WG) to further advance the adoption of R across several spheres.
-
 Currently, the RUGS program and R-Ladies project are two out of three top-level (high priority) projects supported by the R Consortium.
+
+With a whooping 185 projects over 11 years, the [[http://summerofcode.withgoogle.com/][Google Summer of Code program]]  (GSoC) has been a great platform for getting students attracted to the R and open source communities, and also getting a lot of work done.
+Providing an infrastructure to track these projects over time, discovering and recognizing the efforts of mentors in a data-driven manner is usually important for future program management and expansion.
 
 ** The Need
 
@@ -17,6 +19,8 @@ There also appears to be a need to always see those regions where R user / R-lad
 
 To know the number of R users on meetup.com and track this over time and possibly by region.
 
+To discover and recognize those mentors that have spent the most time mentoring students via GSoC and to keep track of several numbers around students, projects, etc
+
 ** Significance
 
 It is now quite important to keep track of these groups and monitor their growth by using a data-driven approach to determine their geographical diversity around the world over time.
@@ -24,6 +28,8 @@ A region may be under-represented now, and may not remain that way in the future
 
 It is important to know those cities where there are more R user groups. This could help companies or individuals
 targeting areas where they can find many R users or locations where R flourishes the most.
+
+When R-GSoC projects, students and mentors are discovered and disseminated effectively, it has the potential to attract more participants to the program over time and making it more sustainable. When more participants (especially mentors) are attracted, it relieves over-labored mentors, making them more willing to participate in future.
 
 Having all these summaries in a dashboard provides an aggregated but broad overview.
 
