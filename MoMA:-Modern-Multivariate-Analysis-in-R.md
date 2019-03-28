@@ -88,9 +88,6 @@ importantly, it does not implement the smoothing options,
 orthogonalization, or unordered fusion (clustering) penalties that the
 `MoMA` algorithm provides.  
 
-A Matlab implementation of the basic SFPCA algorithm is available online [39] 
-but does not implement the full `MoMA` algorithm. 
-
 ## Coding Project Details
 
 - **User Interface and Tuning Parameter Selection**   (Estimated time: 5 Weeks)
