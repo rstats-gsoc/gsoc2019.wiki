@@ -83,7 +83,7 @@ Highlights:
 
 - [[https://www.linkedin.com/in/rick-pack-mappstat-5320387][Rick Pack]] <rickeyp@gmail.com> is a data scientist at LabCorp, a contributor and strong user of the `meetupr` package. He is an Analytics>Forward event organizer and R package author.
 
-- Hans W. Borchers <hwborchers@gmail.com> is the maintainer of the "Optimization and Mathematical Programming" CRAN Task View. He has severally mentored R-GSoC projects and has a list of R-GSoC projects [[https://github.com/hwborchers/gsoc-r][here.]]
+- [[https://github.com/hwborchers][Hans W. Borchers]] <hwborchers@gmail.com> is the maintainer of the "Optimization and Mathematical Programming" CRAN Task View. He has severally mentored R-GSoC projects and has a list of R-GSoC projects [[https://github.com/hwborchers/gsoc-r][here.]]
 ** Tests
 
 
