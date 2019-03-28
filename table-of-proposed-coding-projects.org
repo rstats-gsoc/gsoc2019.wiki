@@ -37,6 +37,8 @@ Test and post a link to your solution on the proposal's wiki page.
 | [[gravitas: exploring probability distributions for bivariate temporal granularities, in large spatiotemporal sensor data]] | Potential student | [[https://github.com/dicook][Di Cook]], Antony Unwin | R |
 | [[Implementing biodiversity data checks for the bdchecks package]] | need students | Tomer Gueta, Thiloshon Nagarajah, Vijay Barve | 
 | [[Add Subsampling to Aster Models]] | needs students | Charles J. Geyer and Ruth G. Shaw | C |
+| [[MoMA: Modern Multivariate Analysis in R]] | Potential student | Michael Weylandt, Genevera Allen | Rcpp / Shiny |
+
 
 
 Project ideas have a 'Status' column which describes the current
