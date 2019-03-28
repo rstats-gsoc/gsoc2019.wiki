@@ -98,7 +98,7 @@ orthogonalization, or unordered fusion (clustering) penalties that the
 
     We will implement some basic all-purpose visualizations.
 
-- **Documentation and Case Study** (Estimated time: 3 Week)
+- **Documentation and Case Study** (Estimated time: 3 Weeks)
 
     Finally, the package requires extensive documentation and write two vignettes: one with a detailed example application to neuroscience, loosely based on Section 6 of [21] and one describing the implementation details of the package. At the end of the summer, time will be dedicated to preparing `MoMA` for its initial CRAN release.
 
