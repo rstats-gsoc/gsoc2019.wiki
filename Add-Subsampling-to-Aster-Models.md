@@ -51,10 +51,10 @@ derivatives two ways:
  * use the theory of regular full exponential families:
 
     - the first derivative of the log likelihood is "observed minus expected"
-      *y* - *E*(*Y*) where *y* is the canonical statistic, and
+      *y* &minus; *E*(*Y*) where *y* is the canonical statistic, and
 
     - the second derivative of the log likelihood is "minus observed Fisher
-      information" - var(*Y*)
+      information" &minus; var(*Y*)
 
 All of the code in the current version uses the second method, which is much
 simpler.
@@ -66,7 +66,7 @@ are given in Theorems 1, 3, and 6 in [q.pdf](http://users.stat.umn.edu/~geyer/q.
 
 So the log likelihood and its first and second derivatives will have to be
 recoded to do subsampling right.  We also need observed and expected Fisher
-information done right (Section 2.20 of q.pdf).  That is the main job.
+information done right (Section 2.20 of [q.pdf](http://users.stat.umn.edu/~geyer/q.pdf)).  That is the main job.
 
 We also need a new "family".  See the R help page `families` in R package `aster`.  This will
 be `fam.sample()` or perhaps `fam.sample(p)` which will tell us which arrows
@@ -105,7 +105,7 @@ Charles J. Geyer (charlie@stat.umn.edu)
 
  * statistical computing teacher
 
-Ruth G. Shaw (shawx016@.umn.edu)
+Ruth G. Shaw (shawx016@umn.edu)
 
  * scientific originator of aster models
 
@@ -120,23 +120,29 @@ contacting the mentors above.
    the help page for R function `aster`.
  
  * Medium: write an R implementation of the log likelihood for the aster
-   model specified by (4) in `q.pdf` where y5 and y6 are conditionally
-   poisson given their predecessors and where y1 and y4 are conditionally
-   bernoulli given its predecessor.  So this graph has 4 unknown parameters per
+   model specified by (4) in [q.pdf](http://users.stat.umn.edu/~geyer/q.pdf),
+   where y5 and y6 are conditionally
+   Poisson given their predecessors, where y1 and y4 are conditionally
+   Bernoulli given their predecessors, and where (as indicated in the graph in the PDF)
+   y2 and y3 are subsampling arrows.  So this graph has 4 unknown parameters per
    individual (one for each non-subsampling arrow).  Assume individuals are
-   independent so there are only 4 unknown parameters no matter how many
-   individuals there are.  Write a test that your function calculates correctly
+   independent and identically distributed so there are only 4 unknown parameters no matter how many
+   individuals there are.  Write a test that shows your function calculates the log likelihood correctly
    (for this particular graph).  Write R functions that calculate the gradient
    vector and hessian matrix of the log likelihood.  Test them using your
-   log likelihood function and R package `numDeriv`.
+   log likelihood function and R package `numDeriv`.  You will have to make up some data
+   to test your function.
 
  * Hard: figure out the "call graph" of R function `mlogl`.
    How does it do its job?  It calls multiple C functions but also calls
    a non-public R function `mloglhelper` that does most of the work.
-   But what C functions does that function call.  And then what do they
-   call and so forth.
+   But what C functions does that function call?  And then what do they
+   call and so forth?
 
-   Which of these functions seem to need to change the most to implement
-   subsampling?
+   It may be that you find the current C code is almost useless
+   (since it does derivatives without calculus but rather with probability as explained
+   above).  In that case go to the bottom and figure out how families are implemented
+   in this package.  And so figure out how the existing family functions can be used to
+   implement the formulas in [q.pdf](http://users.stat.umn.edu/~geyer/q.pdf).  
 
 Students, please post a link to your test results here.
