@@ -13,7 +13,7 @@ components of the response vector
 
 CRAN packages `aster` and `aster2` provide statistical
 inference for these models.  This project only works on R package `aster`.
-There is no public git repo for this package.  To look at it current state
+There is no public git repo for this package.  To look at its current state
 download the tarball from https://cran.r-project.org/package=aster and unpack.
 The student accepted to work on this project will get commit access to
 the github.com private repo.
