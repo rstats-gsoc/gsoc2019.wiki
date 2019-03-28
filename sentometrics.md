@@ -25,7 +25,7 @@ The task of the student is to improve the R package **sentometrics** doing at le
 9. Integrate either explicitly a topic modelling functionality into the _add_features()_ function, or make it simpler to convert topic model output from for instance the **stm** package into corpus features.
 10. Write a _sentocorpus_summarize()_ function (or use the _summary()_ generic) that provides easily interpretable and plottable information regarding the number of documents spread out over time, over features, average feature statistics, and so on.
 11. Add relevant econometric tools which integrate textual sentiment time series as variables. This includes: non-sparse linear and logistic models (using the _lm()_ and _glm()_ functions, or faster **Rcpp** counterparts; possibly adding a 'do.sparse' argument in the _ctr_model()_ control function), principal component analysis (PCA) on sentiment objects or sentiment measures outputs, and prediction based on ensemble machine learning algorithms, such as support vector machines or random forest. At the same time, the _sento_model()_ function needs to be reconsidered to accommodate for the modelling alternatives added.
-12. In addition to the programmatic implementations, the documentation of the package needs to evolve accordingly. A nice bonus would be to prepare a package tutorial on DataCamp (see https://www.datacamp.com/community/tutorials).
+12. In addition to the programmatic implementations, the documentation and unit tests of the package need to evolve accordingly. A nice bonus would be to prepare a package tutorial on DataCamp (see https://www.datacamp.com/community/tutorials).
 
 All implementations should account for proper parallelization and memory management, and be as fast as possible.
 
