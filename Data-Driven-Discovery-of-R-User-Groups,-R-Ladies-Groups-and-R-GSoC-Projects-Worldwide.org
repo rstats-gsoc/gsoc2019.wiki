@@ -19,7 +19,8 @@ There also appears to be a need to always see those regions where R user / R-lad
 
 To know the number of R users on meetup.com and track this over time and possibly by region.
 
-To discover R-GSoC projects in a data-driven manner and recognize those mentors that have spent the most time mentoring students via GSoC and to keep track of several numbers around students, projects, etc.
+There is no infrastructure like a dashboard to track yearly count of projects, mentors, and type (work-product) of projects. Projects have also not been classified to the public based on work-product (e.g. new package, infrastructure, documentation, etc).
+Thus there is a need to discover R-GSoC projects in a data-driven manner and recognize those mentors that have spent the most time mentoring students via GSoC and to keep track of several numbers around students, projects, etc.
 
 ** Significance
 
@@ -41,6 +42,9 @@ Jumping Rivers maintains a [[https://jumpingrivers.github.io/meetingsR/r-user-gr
 The RUGS program provides a [[https://www.meetup.com/pro/r-user-groups][list of groups]] that have been funded by the R Consortium, but they are few compared to the actual size of R user groups.
 
 The R-Ladies project provides a [[https://gqueiroz.shinyapps.io/rshinylady/][dashboard]] showing summaries and stats around their chapters. This is a Shiny app that depends on Shiny Server (with its associated costs that could be eliminated by hosting the static site on GitHub for free) and it lacks the search functionality that this project will offer.
+
+Hans W Borchers provides a list of R-GSoC Projects from 2008-2014 [[https://github.com/hwborchers/gsoc-r][here.]]  
+R-GSoC Org admins provide another list in CSV format [[https://github.com/rstats-gsoc/gsoc2017/blob/master/projects.csv][here.]]
 
 ** Details of Coding Project
 
