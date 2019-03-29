@@ -19,7 +19,7 @@ There also appears to be a need to always see those regions where R user / R-lad
 
 To know the number of R users on meetup.com and track this over time and possibly by region.
 
-To discover and recognize those mentors that have spent the most time mentoring students via GSoC and to keep track of several numbers around students, projects, etc
+To discover R-GSoC projects in a data-driven manner and recognize those mentors that have spent the most time mentoring students via GSoC and to keep track of several numbers around students, projects, etc.
 
 ** Significance
 
@@ -49,6 +49,8 @@ retrieve data for R user / R-Ladies groups and display summaries via a static da
 
 Highlights:
 
+**** R User / R-Ladies Groups
+
 1. Create R script that uses `meetupr` package to retrieve data for all R user groups on meetup.com
 
 2. Create R script that uses `meetupr` package to retrieve data for only R-Ladies groups on meetup.com
@@ -65,6 +67,8 @@ Highlights:
 6. Dashboards are proposed to contain interactive charts and map of group counts across countries.
 
 7. Leaderboards to highlight most active groups, recognize most active organizers, etc.
+
+**** R-GSoC Projects
 
 8. Work Product classification for all past 185 GSoC projects + this year's projects 
 
