@@ -68,7 +68,7 @@ Highlights:
 
 8. Work Product classification for all past 185 GSoC projects + this year's projects 
 
-9. Mentor names should be appropriately written to be consistent (some are not full names or differ along the current list but google user names)
+9. Mentor names should be appropriately written to be consistent (some are not full names or differ along the list or are just user names)
 
 10. Show count of unique mentors till date. 
 
@@ -117,5 +117,14 @@ Highlights:
 
 ** Tests
 
+1. Show proof of work using the *meetupr* package to query the Meetup.com API
+
+2. Show proof of work using d3.js and pure JavaScript to read CSV data, group it using the nest() function, and log data on the console.
+
+3. Show proof of work using JavaScript to display CSV data on a DataTable
+
+4. Show proof of work using echarts.js to visualize JSON data.
+
+5. Display knowledge of using any open-source HTML Dashboard Bootstrap template.
 
 ** Solutions to tests
