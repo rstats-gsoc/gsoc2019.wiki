@@ -74,3 +74,9 @@ contacting the mentors above.
 ## Solutions of tests
 
 Students, please post a link to your test results here.
+
+**Student name:** Paritosh Singh   
+**Email:** paritoshsingh908@gmail.com  
+**University:** Chandigarh College of Engineering and Technology(Government Institute Under UT Administration | Affilated to Punjab University, Chandigarh)
+**Program:** BE in Computer Science and Engineering
+**Solution:** [“Basic” Test]( https://github.com/co17344-Paritosh/GSoC-PerformanceAnalytics)
