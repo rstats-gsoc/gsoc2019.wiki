@@ -2,22 +2,21 @@
 
 <!-- Explain the motivation for your coding project. What problem would it solve? -->
 
-Election is one of the main pillars of an accumulation of people's will, General Election as well as a democratic procedure for choosing leaders.
+An election is one of the main pillars of an accumulation of people's will, General Election as well as a democratic procedure for choosing leaders.
 
-In Indonesia, elections are a matter of great waiting because it is a party of democracy for all people to choose leaders of their choice.Professor Dianne Cook from Monash Business School’s Department of Econometrics and Business Statistics said R makes data analysis accessible to everyone, and Of course can solve various problems. 
+In Indonesia, elections are a matter of great waiting because it is a party of democracy for all people to choose leaders of their choice. R is a language and environment for statistical computing and graphics and R provides a wide variety of statistical (linear and nonlinear modeling, classical statistical tests, time-series analysis, classification, clustering, …) and graphical techniques, and is highly extensible. R makes data analysis accessible to everyone and Of course, can solve various problems. 
 
-In R software, there is a package called Eechidna (Exploring Election and Census Highly Informative Data Nationally for Australia), eechidna  is an R package that makes it easy to look at the data from the 2011 Australian Census, and the 2013 Federal Election. This package made by Professor Dianne Cook and team.
-Functions in the package can be used to pull the most recent election and Census data, and future changes.
+In R software, there is a package called Eechidna (Exploring Election and Census Highly Informative Data Nationally for Australia), eechidna is an R package that makes it easy to look at the data from the 2011 Australian Census, and the 2013 Federal Election.Functions in the package can be used to pull the most recent election and Census data, and future changes.
  \[1\].
 
-The main goal of this project is to explore the elections and census data  from the The Indonesian Central Bureau of Statistics (BPS) that occurred between 2004, 2009, and 2014. The data includes voting results for each polling booth and electoral division (electorate) and shows a few typical methods to explore in the data.
+The main goal of this project is to explore the elections and census data from The Indonesian Central Bureau of Statistics (BPS). For information, the presidential and vice presidential elections in Indonesia are carried out 4 years and the data that will be used in this project is data on the results of the presidential and vice-presidential elections in Indonesia in 2004, 2009 and 2014 and demograpic data for Indonesia as well. The data includes voting results for each polling booth and electoral division (electorate) and shows a few typical methods to explore in the data.
 
 ## Related work
 
 <!-- What other R packages with similar functionality already exist? Why aren't they good enough? -->
 
-The another package that provided in R software related about election is the [`elections`
-library](https://cran.r-project.org/web/packages/elections/index.html).this package is also good because it analyzes the presidential election and as well as possible predictors. but for the results of analysis, this package is not very complete. if use the Eechidna package for results the analysis can be more complete and detailed such as election result, census data such as aging population, mapping electoral division, and modeling election result.
+Another package that provided in R software related to the election is the [`elections`
+library](https://cran.r-project.org/web/packages/elections/index.html).this package is also good because it analyzes the presidential election and as well as possible predictors. but for the results of the analysis, this package is not very complete. if use the Eechidna package for results the analysis can be more complete and detailed such as election result, census data such as aging population, mapping electoral division, and modeling election result.
 
 some common Eechidna strategies analysis:
 
@@ -40,7 +39,7 @@ will be:
 
 <!-- Mentors, please explain how this project will produce a useful package for the R community. -->
 
-  - The most ambitious impact of this project would be to success generate the dataset by the `Eechidna` package. Even more, and get the enough information about analysis the election data and can be the recommend information for the government for the future.
+  - The most ambitious impact of this project would be to successfully generate the dataset by the `Eechidna` package. Even more, and get enough information about analysis of the election data and can be the recommended information for the government for the future.
 
 ## Mentors
 
@@ -48,7 +47,7 @@ will be:
 
 1.  [Prof.Ben Marwick ](http://faculty.washington.edu/bmarwick/) -
     is an Associate Professor of Archaeology in University of Washington and he is also Affiliate faculty in [the Center for Statistics and Social Science](http://www.csss.washington.edu/) and the original developer and maintainer Eechidna Package.
-2.  [Mr. Jeremy Forbes](https://acems.org.au/our-people/jeremy-forbes) - has greatly expanded the Eechidna package recently, and he is Honours student in Econometrics and Business Statistics at Monash University.
+2.  [Mr. Jeremy Forbes](https://acems.org.au/our-people/jeremy-forbes) - has greatly expanded the Eechidna package recently, and he is an Honours student in Econometrics and Business Statistics at Monash University.
 
 ## Student
 
