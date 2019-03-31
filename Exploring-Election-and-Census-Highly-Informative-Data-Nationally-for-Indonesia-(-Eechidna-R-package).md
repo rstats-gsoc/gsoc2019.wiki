@@ -113,3 +113,15 @@ will be:
 
 <div id="ref-gillespie2016efficient">
 
+\[9\] Badan Pusat Statistik, Persentase Hasil Perhitungan Suara Sah Pemilu Presiden/Wakil Presiden Tahun 2014 Menurut Provinsi, 2017. <https://www.bps.go.id/statictable/2009/03/04/1574/hasil-perhitungan-suara-sah-pemilu-presiden-wakil-presiden-putaran-pertama-tahun-2004-2009-2014.html>.
+
+</div>
+
+<div id="ref-gillespie2016efficient">
+
+\[10\] BKKBN, Demographic data for Indonesia, 2019. <http://aplikasi.bkkbn.go.id/mdk/MDKReports/Default_Anonymous.aspx>.
+
+</div>
+
+<div id="ref-gillespie2016efficient">
+
