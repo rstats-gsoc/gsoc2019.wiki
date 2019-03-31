@@ -58,7 +58,7 @@ IIT Kanpur, India
 
 **Student name**: _Vito Lestingi_
 
-**Course and affiliation**: MSc. Finance and Insurance, _Sapienza -- University of Rome_
+**Course and affiliation**: MSc. Finance and Insurance, _Sapienza - University of Rome_, Italy
 
 **Test submissions**:
 * intermediate: pull requests [#80](https://github.com/braverock/blotter/pull/80) and [#82](https://github.com/braverock/blotter/pull/82);
