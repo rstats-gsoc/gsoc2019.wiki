@@ -82,3 +82,13 @@ Students, please post a link to your test results here.
 **Solution:** [“Basic” Test]( https://github.com/co17344-Paritosh/GSoC-PerformanceAnalytics)
 
 **University:** Chandigarh College of Engineering and Technology(Government Institute Under UT Administration | Affilated to Punjab University, Chandigarh)
+
+**Name** : Divyansh Chawla
+
+**Email** : chdivy@iitk.ac.in, code.divyansh@gmail.com
+
+**University** : Indian Institute of Technology, Kanpur
+
+**Course** : Integrated B.S. & M.S. in Economics (Majorly Econometrics)
+
+**Intermediate Test Solution** : [Intermediate](https://github.com/braverock/PerformanceAnalytics/pull/116)
