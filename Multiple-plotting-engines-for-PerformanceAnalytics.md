@@ -91,4 +91,6 @@ Students, please post a link to your test results here.
 
 **Course** : Integrated B.S. & M.S. in Economics (Majorly Econometrics)
 
+**Easy Test Solution** : [Easy](https://github.com/divyansh997/R_GSoC_PerformanceAnalytics/blob/master/easy_solution.md)
+
 **Intermediate Test Solution** : [Intermediate](https://github.com/braverock/PerformanceAnalytics/pull/116)
