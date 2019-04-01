@@ -71,7 +71,7 @@ the TODO list]]:
 - New [[https://github.com/tdhock/animint/issues/117][hoverSelects]] aesthetic which updates the selection just by
   hovering the mouse over an element, [[https://github.com/ropensci/RSelenium/issues/59][including tests that simulate
   mouseover/mouseout events]].
-- Last year Faizan implemented updating of axes/legends after changing
+- Previously Faizan implemented updating of axes/legends after changing
   the currently displayed data subset. Currently the computations are
   done in the compiler but there are some limitations, so it would be
   preferable to move the computations to the renderer.
