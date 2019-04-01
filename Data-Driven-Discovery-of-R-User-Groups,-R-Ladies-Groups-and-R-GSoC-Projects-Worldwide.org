@@ -137,12 +137,12 @@ Highlights:
 
 ** Solutions to tests
 
-1. https://github.com/benubah/gsoc-test/blob/master/meetupr.R
+1. [[https://github.com/benubah/gsoc-test/blob/master/meetupr.R][Solution]]
 
-2. https://github.com/benubah/rcentral/blob/master/js/echarts/customdata.js
+2. [[https://github.com/benubah/rcentral/blob/master/js/echarts/customdata.js][Solution]]
 
-3. https://benubah.github.io/rcentral/gsoc.html
+3. [[https://benubah.github.io/rcentral/gsoc.html][Solution]]
 
-4. https://github.com/benubah/rcentral/blob/master/js/echarts/customdata.js
+4. [[https://github.com/benubah/rcentral/blob/master/js/echarts/customdata.js][Solution]]
 
-5. https://benubah.github.io/rcentral/rugs.html
+5. [[https://benubah.github.io/rcentral/rugs.html][Solution]]
