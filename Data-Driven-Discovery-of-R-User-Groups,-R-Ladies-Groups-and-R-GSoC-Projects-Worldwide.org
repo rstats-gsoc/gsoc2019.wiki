@@ -131,8 +131,18 @@ Highlights:
 
 3. Show proof of work using JavaScript to display CSV data on a DataTable
 
-4. Show proof of work using echarts.js to visualize JSON data.
+4. Show proof of work using echarts.js to visualize JSON or JavaScript array data.
 
 5. Display knowledge of using any open-source HTML Dashboard Bootstrap template.
 
 ** Solutions to tests
+
+1. https://github.com/benubah/gsoc-test/blob/master/meetupr.R
+
+2. https://github.com/benubah/rcentral/blob/master/js/echarts/customdata.js
+
+3. https://benubah.github.io/rcentral/gsoc.html
+
+4. https://github.com/benubah/rcentral/blob/master/js/echarts/customdata.js
+
+5. https://benubah.github.io/rcentral/rugs.html
