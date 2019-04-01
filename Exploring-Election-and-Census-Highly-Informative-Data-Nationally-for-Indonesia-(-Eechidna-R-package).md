@@ -121,3 +121,15 @@ I plan to produce a package like the eechidna package, but for Indonesia. It wil
 
 <div id="ref-gillespie2016efficient">
 
+\[11\] Pemilu Data, 2019. <https://github.com/pemiluAPI/pemilu-data/tree/master/dapil/shapefiles>.
+
+</div>
+
+<div id="ref-gillespie2016efficient">
+
+\[12\] Pilpres, 2014. <https://www.arcgis.com/home/webmap/viewer.html?webmap=3165337a57c94ecebc45d1c84ef6262b>.
+
+</div>
+
+<div id="ref-gillespie2016efficient">
+
