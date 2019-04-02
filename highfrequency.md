@@ -31,7 +31,7 @@ There is the HighFreq package that provides some functionality to aggregate trad
 * Features 
   * Allow external regressors, e.g. the VIX, in models that are implemented in the package, e.g. harModel
   * Add generic functions, e.g. predict, to models included in the package, e.g. for HEAVY models
-  * Simplify model evaluation by integrating models into [broom](https://github.com/tidymodels/broom)
+  * _Optional:_ Simplify model evaluation by integrating models into [broom](https://github.com/tidymodels/broom)
   * _Optional:_ Include a spot drift estimation function, already in contact with the author of [DriftBurstHypothesis](https://github.com/emilsjoerup/DriftBurstHypothesis)
   * _Optional:_ Include a [spot covariation estimator](https://homepage.univie.ac.at/nikolaus.hautsch/media/files/Spot_Corr%20_PM071014.pdf)
   * Employing C++ implementations using Rcpp where current functions are slow
