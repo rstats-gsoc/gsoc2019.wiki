@@ -146,3 +146,8 @@ contacting the mentors above.
    implement the formulas in [q.pdf](http://users.stat.umn.edu/~geyer/q.pdf).  
 
 Students, please post a link to your test results here.
+<br/>
+ * Name: Dominic Mills-Howell   
+<br/> Email: dominic.millshowell@uwimona.edu.jm <br/>
+<br/> University: Univeristy of the West Indies, Mona Campus <br/>
+<br/> Link to solutions: [Easy](https://github.com/DMills27/aster/blob/master/easy-test.r), Medium - coming soon <br/>
