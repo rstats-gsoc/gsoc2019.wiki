@@ -36,6 +36,8 @@ contacting the mentors above.
 
 - "expert": implement one of the models described in the scope of the GSoC project idea here.  Most of these models are expected to take a few hours each to code the function, so a prototype should be achievable.
 
+_For the intermediate or expert tests, please disclose which issue/feature/model you are working on, for transparency and to avoid conflicting pull requests_
+
 ## Solutions of tests
 
 - Students please post links here to your test submissions, as well as sending to the mentors via email.
