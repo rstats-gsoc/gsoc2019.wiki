@@ -163,25 +163,25 @@ This part is not needed since the project is deployed on TravisCI already. Howev
 
 #### Phase I
 
-Weeks 1:
-
-- PCA, PLS wrappers
-
-Week 2:
-
-- CCA, LDA wrappers
-
-Weeks 3-5
+Weeks 1-2:
 
 - Parameter selection via BIC
 
+Weeks 3-5
+
+- PCA, LDA, CCA wrappers
+
 #### Phase II
 
-Weeks 6-7:
+Week 6
+
+- PLS wrappers
+
+Weeks 7-8:
 
 - PCA and CCA visualization
 
-Weeks 8-10:
+Weeks 9-10:
 
 - LDA and PLS visulization
 
