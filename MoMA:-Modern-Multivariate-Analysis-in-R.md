@@ -157,9 +157,7 @@ check` without any `WARNING(s)` or `ERROR(s)`.
 
 ### Community Bonding Period
 
-Student will become familiar with GitHub workflow (including use of
-TravisCI and CodeCov) as well as the `MoMA` algorithm. Mentors will set
-up package infrastructure on GitHub.
+This part is not needed since the project is deployed on TravisCI already. However, deploying `MoMA` on `codecov` is of interest.
 
 ### Coding Period
 
