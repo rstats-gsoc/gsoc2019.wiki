@@ -169,13 +169,13 @@ Weeks 1-2:
 
 Weeks 3-5
 
-- PCA, LDA, CCA wrappers
+- PCA and LDA wrappers
 
 #### Phase II
 
 Week 6
 
-- PLS wrappers
+- CCA and PLS wrappers
 
 Weeks 7-8:
 
