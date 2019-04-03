@@ -136,7 +136,7 @@ specific structure of their data and allow for truly Modern Multivariate Analysi
 ## Required Skills
 
 - Convex Optimization
-- Coding with `R`, `C++`, `Rcpp` and `RShiny`.
+- Coding with `R`, `C++`, `Rcpp` and `Shiny`.
 
 ## Tests
 
@@ -356,4 +356,4 @@ Analysis." (*In Preparation*)
 Foundations and Trends in Machine Learning 9(1), p.1-118, 2016. 
 <https://doi.org/10.1561/2200000055>
 
-[44] Bogdan, Małgorzata, et al. "SLOPE—adaptive variable selection via convex optimization." *The annals of applied statistics* 9.3 (2015): 1103.
+[44] M. Bogdan, Ewout van den Berg, C. Sabatti, W. Su, E.J. Candès. "SLOPE—adaptive variable selection via convex optimization." *The annals of applied statistics* 9.3, p.1103, 2015. <https://doi.org/10.1214/15-aoas842>
