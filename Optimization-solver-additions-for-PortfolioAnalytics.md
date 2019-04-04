@@ -78,7 +78,7 @@ Students, please post a link to your test results here.
 
 - Students, please post a link to your test results here.
   
- *  Name: Ronnie Gandhi
+ *Name: Ronnie Gandhi
 
   Email: gronnie@cs.iitr.ac.in
 
@@ -90,7 +90,7 @@ Students, please post a link to your test results here.
 
   Course: Computer Science and Engineering (B.tech)
 
-  Solution to Easy Test:[[https://drive.google.com/drive/folders/1VF9WrdYtGJea0r_ojh_LhRIfsHKQurPf?usp=sharing][Easy(screenshots of git cloned repo and installed package with dependencies)]]
+  Solution to Easy Test:[[https://drive.google.com/drive/folders/1VF9WrdYtGJea0r_ojh_LhRIfsHKQurPf?usp=sharing][Easy]] (screenshots of git cloned repo and installed package with dependencies)
   
   Solution to Medium Test: 
 
