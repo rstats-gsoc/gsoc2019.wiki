@@ -72,7 +72,7 @@ The project `MoMA` has started since last summer and we are about halfway throug
   - Non-Negativity constraints
   - SLOPE (sorted L1  norm) [44]
 
-In this summer, we will focus on the last element of `MoMA`: parameter selection. First, we provide greedy BIC selection scheme for PCA, PLS, CCA and LDA. We also expose a low level regularized rank-1 SVD function that takes a grid of parameters and returns the estimated eigenvectors for each of those values, which enables users to build their own problem-specific CV scheme. For UX consideration, we provide higher level wrappers for all these functionality. Second, we build visualization platforms using `Rshiny`. Although the automation of parameter selection is crucial, especially in our multi-parameter model, we also emphasize human intervention in such process. Visualizing how the level of penalization affects the estimators helps scientists gain more insights about the data. Last but not the least, we supplement `MoMA` with detailed and thorough documentations.
+In this summer, we will focus on the last element of `MoMA`: parameter selection. First, we provide greedy BIC selection scheme for PCA, PLS, CCA and LDA. We also expose a low level regularized rank-1 SVD function that takes a grid of parameters and returns the estimated eigenvectors for each of those values, which enables users to build their own problem-specific CV scheme. For UX consideration, we provide higher level wrappers for all these functionality. Second, we build visualization platforms using `Shiny`. Although the automation of parameter selection is crucial, especially in our multi-parameter model, we also emphasize human intervention in such process. Visualizing how the level of penalization affects the estimators helps scientists gain more insights about the data. Last but not the least, we supplement `MoMA` with detailed and thorough documentations.
 
 ## Related work
 
@@ -354,4 +354,4 @@ Analysis." (*In Preparation*)
 Foundations and Trends in Machine Learning 9(1), p.1-118, 2016. 
 <https://doi.org/10.1561/2200000055>
 
-[44] M. Bogdan, Ewout van den Berg, C. Sabatti, W. Su, E.J. Candès. "SLOPE—adaptive variable selection via convex optimization." *The annals of applied statistics* 9.3, p.1103, 2015. <https://doi.org/10.1214/15-aoas842>
+[44] M. Bogdan, Ewout van den Berg, C. Sabatti, W. Su, E.J. Candès. "SLOPE—adaptive variable selection via convex optimization." *The annals of applied statistics* 9.3, pp.1103-1140, 2015. <https://doi.org/10.1214/15-aoas842>
