@@ -43,10 +43,12 @@ _For the intermediate or expert tests, please disclose which issue/feature/model
 - Students please post links here to your test submissions, as well as sending to the mentors via email.
 
 
-basic: https://github.com/anshul96go/blotter_anshul
+* basic: https://github.com/anshul96go/blotter_anshul
 
-intermediate:https://github.com/braverock/blotter/pull/77
+* intermediate:https://github.com/braverock/blotter/pull/77
   (Issue with documentation of chart.ME: Resolved)
+
+* expert: https://github.com/anshul96go/blotter/blob/TradingPP/R/TradingPP.R
 
 Anshul Goel
 
