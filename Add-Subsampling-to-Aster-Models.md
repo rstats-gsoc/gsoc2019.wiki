@@ -35,7 +35,8 @@ functionality.
 
 # Details of this GSOC Coding Project
 
-This work is about the aster model subsampling problem, which is important because many biologists do their experiments with subsampling.  The subsampling problem is thoroughly discussed in the PDF file http://users.stat.umn.edu/~geyer/q.pdf.
+This work is about the aster model subsampling problem, which is important because many biologists do their experiments with subsampling.  The subsampling problem is thoroughly discussed in the PDF file http://users.stat.umn.edu/~geyer/q.pdf.  This file was edited
+2019-04-04 at 7:30 CDT to correct a bad off-by-one error in the derivative formulas.
 
 This project will create no new R functions.  The task is to fix R package
 `aster` so that it does subsampling as described in above mentioned PDF file
