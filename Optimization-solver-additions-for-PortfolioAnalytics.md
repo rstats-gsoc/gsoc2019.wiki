@@ -82,15 +82,15 @@ Students, please post a link to your test results here.
 
   Email: gronnie@cs.iitr.ac.in
 
-  Website: [[https://gronnie6.wixsite.com/ronniegandhi3][RonnieGandhi]]
+  Website: [RonnieGandhi](https://gronnie6.wixsite.com/ronniegandhi3)
 
-  Github: [[https://github.com/RonnieGandhi][github.io]]
+  Github: [github.io](https://github.com/RonnieGandhi)
 
   University: Indian Institute of Technology, Roorkee
 
-  Course: Computer Science and Engineering (B.tech)
-
-  Solution to Easy Test:[[https://drive.google.com/drive/folders/1VF9WrdYtGJea0r_ojh_LhRIfsHKQurPf?usp=sharing][Easy]] (screenshots of git cloned repo and installed package with dependencies)
+  Course: Computer Science and Engineering (B.tech) 
+(Sophomore)
+  Solution to Easy Test:[Easy](https://drive.google.com/drive/folders/1VF9WrdYtGJea0r_ojh_LhRIfsHKQurPf?usp=sharing)
   
-  Solution to Medium Test: 
+  Solution to Medium Test:
 
