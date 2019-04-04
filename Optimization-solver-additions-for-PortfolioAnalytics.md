@@ -78,7 +78,7 @@ Students, please post a link to your test results here.
 
 - Students, please post a link to your test results here.
   
- *Name: Ronnie Gandhi
+  Name: Ronnie Gandhi
 
   Email: gronnie@cs.iitr.ac.in
 
