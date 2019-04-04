@@ -48,7 +48,7 @@ _For the intermediate or expert tests, please disclose which issue/feature/model
 * intermediate:https://github.com/braverock/blotter/pull/77
   (Issue with documentation of chart.ME: Resolved)
 
-* expert: https://github.com/anshul96go/blotter/blob/TradingPP/R/TradingPP.R
+* expert: https://github.com/braverock/blotter/pull/85
 
 Anshul Goel
 
