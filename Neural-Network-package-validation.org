@@ -28,7 +28,7 @@ We expect two students with a sound knowledge in nonlinear regression algorithms
 
 - Student 1 will work on 35 packages from letter A to L, i.e. from package /AMORE/ to package /LilRhino/, publish the results on a website (Rpubs or similar) and write the task view.
 
-- Student 2 will work on 34 packages from letter Z to M, i.e. from package /validann/ to package /monlp/ and write the article to be published in the R Journal.
+- Student 2 will work on 34 packages from letter Z to M, i.e. from package /validann/ to package /monlp/ and write the article to be published in the R-Journal.
 
 The students will work independently, i.e. develop their own code to evaluate each package, prepare the task view, the website and the R-Journal article but will publish the results in a coordinated way. We expect a table with the 69 packages listed with cells filled with marks like (+/-) (good/not good) (1/2/3/4/5 stars) on several aspects: algorithm name, algorithm convergence, external/internal normalization, availability of a predict function, type of the input (data.frame, matrix, vector, formula), ease of use, score, comments.
 
@@ -75,4 +75,4 @@ The selected students were announced on April 4th, 2019. They are:
 - Student 1: Mr. Akshaj Verma, B.Sc. 4th year,  from Bengalore, India
 - Student 2: Ms. Salsabila Mahdi, B. Sc. 2nd year, from Aceh, Indonesia
 
-
+Congratulations to them.
