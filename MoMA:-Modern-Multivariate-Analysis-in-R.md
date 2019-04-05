@@ -157,7 +157,7 @@ check` without any `WARNING(s)` or `ERROR(s)`.
 
 ### Community Bonding Period
 
-This part is not needed since the project is deployed on TravisCI already. However, deploying `MoMA` on `codecov` is of interest.
+This part is not needed since the project is deployed on TravisCI already. However, deploying `MoMA` on `codecov` is of interest. We should also use a `clang-format` file for `C++` code and the  `styler` package for `R` code formatting.
 
 ### Coding Period
 
