@@ -68,6 +68,8 @@ Providing a set of functions for working with parallel coordinate plots   By foc
 
 Students, please post a link to your test results here.
 
+- Aurora González Vidal: <aurora.gonzalez2@um.es>. [Link to the solution](http://gauss.inf.um.es/aurora/Test.html)
+
 
 ## References
 
