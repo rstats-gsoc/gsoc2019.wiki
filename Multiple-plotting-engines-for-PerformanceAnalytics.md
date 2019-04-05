@@ -94,3 +94,5 @@ Students, please post a link to your test results here.
 **Easy Test Solution** : [Easy](https://github.com/divyansh997/R_GSoC_PerformanceAnalytics/blob/master/easy_solution.md)
 
 **Intermediate Test Solution** : [Intermediate](https://github.com/braverock/PerformanceAnalytics/pull/116)
+
+**Hard Test Solution** : [Hard](https://github.com/divyansh997/R_GSoC_PerformanceAnalytics/blob/master/Hard%20Test%20Submission.R)
