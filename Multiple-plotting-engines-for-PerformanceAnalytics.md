@@ -98,7 +98,7 @@ Students, please post a link to your test results here.
 **Hard Test Solution** : [Hard](https://github.com/divyansh997/R_GSoC_PerformanceAnalytics/blob/master/Hard%20Test%20Submission.R)
 
 
-**Name:** Daniel Itonyo   
+### Daniel Itonyo   
 **Email:** danielitonyo@gmail.com; ditonyo@mail.roosevelt.edu    
 **Program:** Major in Economics, Minors in Finance and Computer Science  
 **University:** Roosevelt University, Chicago, IL, U.S.A  
