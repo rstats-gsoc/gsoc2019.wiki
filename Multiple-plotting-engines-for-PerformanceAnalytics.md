@@ -97,12 +97,11 @@ Students, please post a link to your test results here.
 
 **Hard Test Solution** : [Hard](https://github.com/divyansh997/R_GSoC_PerformanceAnalytics/blob/master/Hard%20Test%20Submission.R)
 
-**Student name:** Daniel Itonyo 
- 
+
+**Name:** Daniel Itonyo 
 **Email:** danielitonyo@gmail.com; ditonyo@mail.roosevelt.edu  
-
 **Program:** Major in Economics, Minors in Finance and Computer Science
+**University:** Roosevelt University, Chicago, IL, U.S.A
 
-**Test Solution:** [“Basic Test"]( https://github.com/ItonyoD/GSoC-Multiple-Plotting-Engines-PerformanceAnalytics)
+**Test Solution 1:** [“Basic Test"]( https://github.com/ItonyoD/GSoC-Multiple-Plotting-Engines-PerformanceAnalytics)
 
-**University:** Roosevelt University, Chicago, IL, U.S.A)
