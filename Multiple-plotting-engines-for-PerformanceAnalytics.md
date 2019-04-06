@@ -102,6 +102,5 @@ Students, please post a link to your test results here.
 **Email:** danielitonyo@gmail.com; ditonyo@mail.roosevelt.edu    
 **Program:** Major in Economics, Minors in Finance and Computer Science  
 **University:** Roosevelt University, Chicago, IL, U.S.A  
-
 **Test Solution 1:** [“Basic Test"]( https://github.com/ItonyoD/GSoC-Multiple-Plotting-Engines-PerformanceAnalytics)
 
