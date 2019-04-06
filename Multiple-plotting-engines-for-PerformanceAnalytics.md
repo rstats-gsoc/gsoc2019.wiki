@@ -58,7 +58,7 @@ Today, many people create replicas of PerformanceAnalytics charts using other en
 
 - Peter Carl 
 - [Brian Peterson](brian@braverock.com) [https://github.com/braverock/](https://github.com/braverock/)
-- [Justin M. Shea https://github.com/JustinMShe](https://github.com/JustinMShea)
+- [Justin M. Shea https://github.com/JustinMShea](https://github.com/JustinMShea)
 
 ## Tests
 
