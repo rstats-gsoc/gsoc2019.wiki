@@ -103,6 +103,6 @@ Students, please post a link to your test results here.
 
 **Program:** Major in Economics, Minors in Finance and Computer Science
 
-**Test Solution:** [“Basic” Test]( https://github.com/ItonyoD/GSoC-Multiple-Plotting-Engines-PerformanceAnalytics)
+**Test Solution:** [“Basic Test"]( https://github.com/ItonyoD/GSoC-Multiple-Plotting-Engines-PerformanceAnalytics)
 
 **University:** Roosevelt University, Chicago, IL, U.S.A)
