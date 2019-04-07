@@ -91,9 +91,9 @@ Students, please post a link to your test results here.
   Course: Computer Science and Engineering (B.tech) 
 (Sophomore)
 
-  Solution to Easy Test:[Easy](https://drive.google.com/drive/folders/1VF9WrdYtGJea0r_ojh_LhRIfsHKQurPf?usp=sharing) (Screenshots of git cloned repo and installed package with dependencies)
+  Solution to BASIC:[Easy](https://drive.google.com/drive/folders/1VF9WrdYtGJea0r_ojh_LhRIfsHKQurPf?usp=sharing) (Screenshots of git cloned repo and installed package with dependencies)
   
-  Solution to Medium Test:
+  Solution to EXPERT:
 
 
 
