@@ -37,7 +37,7 @@ The package would facilitate a tidy workflow for exploring probability distribut
 ** Mentors
 
 - Dianne Cook <dicook@monash.edu> 
-- Antony Unwin 
+- Antony Unwin <au50au@me.com>
   
 ** Tests
 
@@ -57,4 +57,3 @@ Link to all solutions: https://sayani.netlify.com/slides/gsoc2019_tests.html
 
 
 Students, please post a link to your test results here.
-
