@@ -27,7 +27,7 @@ Test and post a link to your solution on the proposal's wiki page.
 | [[ARPM (Advanced Risk and Portfolio Management) Project]]                   | Potential student | [[https://github.com/erolbicero][Erol Biceroglu]]            | Python, Matlab                |
 | [[Enhancing Visualizations for Biodiversity Data]] | need students | Thiloshon Nagarajah, Vijay Barve, Tomer Gueta | JavaScript |
 | [[Developing a QA framework for the bdverse]] | need students | Tomer Gueta, Thiloshon Nagarajah, Vijay Barve | |
-| [[sgdnet: efficient regularized GLMs for big data]] | need students | Michael Weylandt, Johan Larsson | C++ |
+| [[sgdnet: efficient regularized GLMs for big data]] | potential student | Michael Weylandt, Johan Larsson | C++ |
 | [[Adding algo TCA and Market Impact models to the blotter package]] | multiple interested students | Jasen Mackie, Brian Peterson  | |
 | [[Multiple plotting engines for PerformanceAnalytics]] | needs students | Peter Carl, Brian Peterson, Justin Shea  | |
 | [[Optimization solver additions for PortfolioAnalytics]] | needs students | Brian Peterson, Peter Carl, Ross Bennett  | |
