@@ -29,8 +29,8 @@ Deep learning has been widely implemented in Python framework, however, still ha
 
 # Mentors
 
-Jun Chen  Chen.Jun2@mayo.edu is a faculty member at Mayo Clinic. His research concerns the development and application of powerful and robust statistical methods for high-dimensional "omics" data, arising from modern high-throughput technologies such as microarray and next-generation sequencing.
-Li Chen lzc0061@auburn.edu  is an assistant professor at Auburn University. His research focuses on developing statistical and informatics methods for analyzing of large-scale omics and population-based epidemiological data.
+* Jun Chen  Chen.Jun2@mayo.edu is a faculty member at Mayo Clinic. His research concerns the development and application of powerful and robust statistical methods for high-dimensional "omics" data, arising from modern high-throughput technologies such as microarray and next-generation sequencing.
+* Li Chen lzc0061@auburn.edu  is an assistant professor at Auburn University. His research focuses on developing statistical and informatics methods for analyzing of large-scale omics and population-based epidemiological data.
 
 # Tests for potential students
 
