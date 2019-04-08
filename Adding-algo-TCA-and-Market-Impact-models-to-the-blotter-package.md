@@ -41,18 +41,19 @@ _For the intermediate or expert tests, please disclose which issue/feature/model
 ## Solutions of tests
 
 - Students please post links here to your test submissions, as well as sending to the mentors via email.
-
+** Tests **
 * minor edit: https://github.com/braverock/blotter/pull/89
 * basic: https://github.com/anshul96go/blotter_anshul
 * intermediate:https://github.com/braverock/blotter/pull/77
   (Issue with documentation of chart.ME: Resolved)
 * expert: https://github.com/braverock/blotter/pull/90
 
-* Anshul Goel
-* BS-MS in Economics 
-* Interest: Time Series & Options Pricing
-* Department of Economic Sciences 
-* IIT Kanpur, India
+
+Anshul Goel
+BS-MS in Economics 
+Interest: Time Series & Options Pricing
+Department of Economic Sciences 
+IIT Kanpur, India
 
 ---
 
