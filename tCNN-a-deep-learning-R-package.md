@@ -7,7 +7,7 @@ With the development of artificial intelligence, convolutional neural networks (
 
 # Related work
 
-glmnet, one R package that implements sparse regression model such as Lasso and Elastic Net do not consider the correlated microbiome in the tree and has strong assumption of sparsity[4]. glmgraph[5], one R package for microbiome-based prediction method based on correlated microbiome in the phylogenetic tree, has been developed. However, glmgraph faces the challenges of dramatically increased computational time when the dimension of microbiome species increase and convergence issue when the outcome is binary. randomForest, another R package, that are used for microbiome-based prediction do not consider the tree structure neither.
+glmnet, one R package that implements sparse regression model such as Lasso and Elastic Net do not consider the correlated microbiome in the tree and has strong assumption of sparsity[4]. glmgraph[5], one R package for microbiome-based prediction method based on correlated microbiome in the phylogenetic tree, has been developed and previously supported by Google Summer Of Code 2014 R-projects. However, glmgraph faces the challenges of dramatically increased computational time when the dimension of microbiome species increase and convergence issue when the outcome is binary. randomForest, another R package, that are used for microbiome-based prediction do not consider the tree structure neither.
 
 Though R has interfaces for Keras[6] to implement CNN productively using the high-level Keras and Estimator APIs, there are limitations for these APIs for fine operations. In contrast, Tensorflow[7] is in a lower-level, more basic approach, which is more flexible in designing a CNN for a specific research problem. In this task, we develop an R package ‘tCNN’ based on Tensorflow by incorporating the tree structure without the sparsity assumption in the prediction task. Our developed R package ‘tCNN’ aims to outperform existing methods in both prediction accuracy and computational time than existing methods in both simulated datasets and real datasets.
 
@@ -29,8 +29,8 @@ Deep learning has been widely implemented in Python framework, however, still ha
 
 # Mentors
 
-* Jun Chen  Chen.Jun2@mayo.edu is a faculty member at Mayo Clinic. His research concerns the development and application of powerful and robust statistical methods for high-dimensional "omics" data, arising from modern high-throughput technologies such as microarray and next-generation sequencing.
-* Li Chen lzc0061@auburn.edu  is an assistant professor at Auburn University. His research focuses on developing statistical and informatics methods for analyzing of large-scale omics and population-based epidemiological data.
+* Jun Chen  Chen.Jun2@mayo.edu is a faculty member at Mayo Clinic. His research concerns the development and application of powerful and robust statistical methods for high-dimensional "omics" data, arising from modern high-throughput technologies such as microarray and next-generation sequencing. He has successfully mentored students in Google Summer of Code.
+* Li Chen lzc0061@auburn.edu  is an assistant professor at Auburn University. His research focuses on developing statistical and informatics methods for analyzing of large-scale omics and population-based epidemiological data. He has successfully participated in Google Summer of Code.
 
 # Tests for potential students
 
