@@ -51,10 +51,12 @@ _For the intermediate or expert tests, please disclose which issue/feature/model
 
 
 Anshul Goel
+
 BS-MS in Economics 
+
 Interest: Time Series & Options Pricing
-Department of Economic Sciences 
-IIT Kanpur, India
+
+Department of Economic Sciences, IIT Kanpur, India
 
 ---
 
