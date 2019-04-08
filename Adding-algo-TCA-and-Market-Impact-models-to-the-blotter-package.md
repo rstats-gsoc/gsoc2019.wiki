@@ -48,11 +48,11 @@ _For the intermediate or expert tests, please disclose which issue/feature/model
   (Issue with documentation of chart.ME: Resolved)
 * expert: https://github.com/braverock/blotter/pull/90
 
-*Anshul Goel
+* Anshul Goel
 * BS-MS in Economics 
-*Interest: Time Series & Options Pricing
-*Department of Economic Sciences 
-*IIT Kanpur, India
+* Interest: Time Series & Options Pricing
+* Department of Economic Sciences 
+* IIT Kanpur, India
 
 ---
 
