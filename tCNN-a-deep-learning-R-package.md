@@ -65,7 +65,7 @@ Students, please post a link to your test results here.
 1. Tibshirani, R. (1996). Regression shrinkage and selection via the lasso. Journal of the Royal Statistical Society: Series B (Methodological), 58, 267-288.
 2. Zou, H., Hastie, T. (2005). Regularization and variable selection via the elastic net. Journal of the royal statistical society: series B (statistical methodology), 67, 301-320.
 3. Ho, T. K. (1995). Random decision forests. In Proceedings of 3rd international conference on document analysis and recognition 1 278-282.
-4. Hastie, T. and Qian, J., (2014). Glmnet vignette. Retrieve from http://www. web. stanford. edu/~ hastie/Papers/Glmnet_Vignette. pdf. Accessed September, 20, 2016.
+4. Hastie, T. and Qian, J., (2014). Glmnet vignette. Retrieve from http://www.web.stanford.edu/~ hastie/Papers/Glmnet_Vignette. pdf. Accessed September, 20, 2016.
 5. Chen, L., Liu, H., Kocher, J.P.A., Li, H. and Chen, J., (2015). glmgraph: an R package for variable selection and predictive modeling of structured genomic data. Bioinformatics, 31, 3991-3993.
 6. Chollet, Francois et al. Keras. 2015 https://keras.io
 7. Abadi, M., Barham, P., Chen, J., Chen, Z., Davis, A., Dean, J., ..., Kudlur, M.(2016). Tensorflow: A system for large-scale machine learning. In 12th USENIX Symposium on Operating Systems Design and Implementation 265-283
