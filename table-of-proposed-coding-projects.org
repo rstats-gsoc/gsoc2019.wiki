@@ -39,6 +39,9 @@ Test and post a link to your solution on the proposal's wiki page.
 | [[Add Subsampling to Aster Models]] | needs students | Charles J. Geyer and Ruth G. Shaw | C |
 | [[MoMA: Modern Multivariate Analysis in R]] | Potential student | Michael Weylandt, Genevera Allen | Rcpp / Shiny |
 | [[Parallel Coordinate Plots in ggplot2]] | needs student | Heike Hofmann, [[https://github.com/dicook][Di Cook]] |  |
+| [[tCNN a deep learning R package]] | needs students | Jun Chen and Li Chen | python & R |
+
+
 
 
 
