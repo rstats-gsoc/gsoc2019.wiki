@@ -29,8 +29,8 @@ Deep learning has been widely implemented in Python framework, however, still ha
 
 # Mentors
 
-* Jun Chen  Chen.Jun2@mayo.edu (https://www.mayo.edu/research/faculty/chen-jun-ph-d/bio-20126134) is an Associate Professor in Division of Biomedical Statistics and Informatics at Mayo Clinic. His research concerns the development and application of powerful and robust statistical methods for high-dimensional "omics" data, arising from modern high-throughput technologies such as microarray and next-generation sequencing. He has successfully mentored students in previous Google Summer of Code.
-* Li Chen lzc0061@auburn.edu  (https://lichen-lab.github.io/) is an Assistant Professor in Pharmacy and Computer Science at Auburn University. His research focuses on developing statistical and informatics methods for analyzing of large-scale omics and population-based epidemiological data. He has successfully participated in previous Google Summer of Code.
+* Jun Chen  Chen.Jun2@mayo.edu (https://www.mayo.edu/research/faculty/chen-jun-ph-d/bio-20126134) is an Associate Professor in Division of Biomedical Statistics and Informatics at Mayo Clinic. His research concerns the development and application of powerful and robust statistical methods for high-dimensional "omics" data, arising from modern high-throughput technologies such as microarray and next-generation sequencing. He has successfully mentored students in previous Google Summer of Code. He developed CRAN R package such as CpGFilter, glmgraph, structFDR, GUniFrac, SmartSVA, etc.
+* Li Chen lzc0061@auburn.edu  (https://lichen-lab.github.io/) is an Assistant Professor in Pharmacy and Computer Science at Auburn University. His research focuses on developing statistical and informatics methods for analyzing of large-scale omics and population-based epidemiological data. He has successfully participated in previous Google Summer of Code. He developed CRAN R package such as glmgraph and R-BioConductor packages such as ChIPComp and traseR.
 
 # Tests for potential students
 
