@@ -104,3 +104,9 @@ Students, please post a link to your test results here.
 **University:** Roosevelt University, Chicago, IL, U.S.A  
 **Test Solution 1:** [“Basic Test"]( https://github.com/ItonyoD/GSoC-Multiple-Plotting-Engines-PerformanceAnalytics)
 
+### Cyril de Lavergne
+**Email:** cdldl@connect.ust.hk
+**Program:** Msc in Big Data Technology
+**University:** The Hong Kong University of Science and Technology  
+**Test Solution 1:** Basic Test https://github.com/cdldl/GSOC2019
+**Suggestion Solution 2:** Sent by mail 
