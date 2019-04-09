@@ -27,3 +27,24 @@ Goals:
 2. Allow for manual labeling of a time series so that researchers can label time points based on the patterns they see in the data, or prior knowledge. 
 3. Use labelling (and max-min labelling) to learn “optimal” penalty levels and provide consistent changepoint/model specification.
 4. Extend 1 to work with multiple time series.
+
+### Milestone 1 (Goals 1-2): 
+* Extend the visualisation methods included for outputs of the changepoint R package. Take the output object of this package as an input and produce visualisations across the solution path. This should implement visualisation of the segmented series (and mean/variance estimates) at individual points on the penalty-changepoint solution curve. 
+* Enable a user to select a range of points on the solution path to visualise overlays of multiple segmentations. Can either be implemented via plotly or Rshiny.
+* Develop interactive visualisation for specification of labelled changepoints, generically these will be of the interval type, however, they may be intervals of size one, i.e. the changepoint is required to be exactly at a given time-point. This should also allow labelling of periods in which no changepoints occur. The labelling process should be interactive in that a user can drag labels to be overlaid on the raw-data stream. This can be enabled via development of a Shiny App. It will also allow for the user to save the labels once applied for future reference.
+* Create documentation set (roxygen)
+* Create an R markdown script demonstrating the above functionality
+* The above functionality should be packaged as an R package cpViz which will form the basis for the project outputs.
+
+### Milestone 2 (Goal 3):
+* Using the solution path provided by the changepoint package, we will allow a user to visualise the performance of segmentations when judged against the user labelled sequences.
+* A penalty threshold, as specified via the changepoint package will automatically be recommended to the user based on the empirical performance with respect to the labelling
+* Finally, we will use the penaltyLearning package to attempt to learn a penalty function and perform supervised segmentation on the same data. This can be contrasted with the unsupervised (but tuned) segmentation in steps 2.a, 2.b.
+* The documentation and R-markdown vignette should be appropriately extended and above steps included in the package.
+
+### Milestone 3 (Goal 4):
+* While there are packages for performing multivariate changepoint segmentation (i.e. ecp, inspect, and changepoint.mv) this project aims to focus on the applying relatively fast univariate segmentation to multivariate sequences and enabling the user to make their own judgement on grouped changepoints via visual inspection of the solutions. This will extend the work in milestone 1.a. 1.b to the multivariate setting.
+* An alternative way to visusalise high-dimensional (multivariate) data is to project it onto a 2-dimensional subspace. This enables one to intuitively follow the dynamics of the process and can aid interpretation and storytelling via state characterisation. 
+* Package the multivariate visualisation tools and extend documentation and vignette.
+* Submit release version of the package and documentation to CRAN for general usage. Note: This may be initially limited to features developed in Milestones 1 and 2.
+
