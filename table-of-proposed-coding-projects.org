@@ -41,7 +41,7 @@ Test and post a link to your solution on the proposal's wiki page.
 | [[Parallel Coordinate Plots in ggplot2]] | needs student | Heike Hofmann, [[https://github.com/dicook][Di Cook]] |  |
 | [[tCNN a deep learning R package]] | potential students | Jun Chen and Li Chen | python & R |
 | [[mlr3viz: Visualization Extension for machine learning package mlr3]] | potential students | Bernd Bischl and Lars Kotthoff | |
-| [[ cpVis: Interactive visualization for change point exploration and labeling]] | Oliver Ford | Alex Gibberd and Benjamin Bach | |
+| [[ cpVis: Interactive visualization for change point exploration and labeling]] | Oliver Ford | Alex Gibberd and Benjamin Bach | JavaScript/D3|
 
 
 
