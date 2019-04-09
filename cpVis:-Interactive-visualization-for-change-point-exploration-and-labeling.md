@@ -59,9 +59,9 @@ In future, we plan to extend the capabilities of cpVis, especially with respect 
 
 ## Mentors
 
-**Alex Gibberd** (_a.gibberd@lancaster.ac.uk_). Lecturer in Statistics at Lancaster University with expertise in changepoint and dynamic network analysis methodology. Teaches R via the MSc Data-Science masters programme.
-**Benjamin Bach** (_bbach@inf.ed.ac.uk_). Lecturer in Design Informatics at the University of Edinburgh. Expertise in data visualization and human computer interaction, visual analytics, as well as visualization of temporal and relational data.
-**Dan Grosse**
+* **Alex Gibberd** (_a.gibberd@lancaster.ac.uk_). Lecturer in Statistics at Lancaster University with expertise in changepoint and dynamic network analysis methodology. Teaches R via the MSc Data-Science masters programme.
+* **Benjamin Bach** (_bbach@inf.ed.ac.uk_). Lecturer in Design Informatics at the University of Edinburgh. Expertise in data visualization and human computer interaction, visual analytics, as well as visualization of temporal and relational data.
+* **Dan Grose** (_dan.grose@lancaster.ac.uk_). Research Software Engineer at Lancaster University. Maintainer for RcppEigenAD, IndepTest, anomaly, and changepoint.mv R packages.
 
 
 ## References (if not already in the text)
