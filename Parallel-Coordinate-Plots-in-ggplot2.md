@@ -70,6 +70,7 @@ Students, please post a link to your test results here.
 
 - Aurora González Vidal: <aurora.gonzalez2@um.es>. [Link to the html solution](http://gauss.inf.um.es/aurora/Test.html) and [Link to package (hard)](https://github.com/auroragonzalez/pcplots)
 - Yawei Ge: <yaweige@iastate.edu>. [Link to the solution ](https://github.com/yaweige/yaweitest)
+- Yue He: <yh64@rice.edu>.[Link to the solution](https://github.com/YueHeeeee/Parallel-Coordinate-Plots-in-ggplot2)
 
 
 ## References
