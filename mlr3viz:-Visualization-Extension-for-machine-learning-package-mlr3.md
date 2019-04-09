@@ -24,7 +24,7 @@ Machine learning is very popular both in academic area and in the R community. A
 
 ## Mentors
 
-- Bernd Bischl <bernd.bischl@stat.uni-muenchen.de> is a Professor at the Ludwig-Maximilians-University Munich. He is an expert in machine learning, and the author and maintainer of mlr package.
-- Lars Kotthoff <larsko@uwyo.edu> is an Assistant Professor in University of Wyoming. He is an expert in machine learning, and the author of mlr package.
+- Bernd Bischl <bernd.bischl@stat.uni-muenchen.de> is a Professor at the Ludwig-Maximilians-University Munich. He is an expert in machine learning, the author and maintainer of mlr package.
+- Lars Kotthoff <larsko@uwyo.edu> is an Assistant Professor in University of Wyoming. He is an expert in machine learning, the author of mlr package.
 
 - Michel Lang <lang@statistik.tu-dortmund.de> is the author and maintainer of mlr3 package. He doesn't have enough time to be a mentor. But will provide support and help in the mentoring.
