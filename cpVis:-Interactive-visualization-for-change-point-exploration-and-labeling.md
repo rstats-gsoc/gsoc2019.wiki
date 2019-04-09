@@ -48,3 +48,30 @@ Goals:
 * Package the multivariate visualisation tools and extend documentation and vignette.
 * Submit release version of the package and documentation to CRAN for general usage. Note: This may be initially limited to features developed in Milestones 1 and 2.
 
+
+## Expected impact
+
+The envisaged package cpViz will enable the enhanced visualisation of solutions from the changepoint package as well as dynamic and interactive labelling and investigation of changepoint solutions. It will allow for quick comparison of unsupervised and supervised changepoint estimation methods. This should drastically cut the time required for end users to perform model tuning saving the valuable time of domain experts and increasing accessibility and useability of changepoint methods. 
+
+The project will give the student a chance to develop a coherent piece of packaged software with the goal of submitting the package to CRAN at the end of the project. This will enhance their overall software development capabilities, and give them experience of working within a group via the project mentors. Beyond developing the skills required to create advanced visualisations within R (RShiny, JS), the student will also gain enhanced understanding of changepoint methods, and the general optimisation tools used for implementing these methods. 
+
+In future, we plan to extend the capabilities of cpVis, especially with respect to multiple time series. Another application case we are currently planning is the analysis of dynamic networks, e.g., to detect and explore a variety of networks from social networks to brain connectivity networks. This summer project will help us building the necessary collaboration skills to apply for independent funding for further development at the interface of visualisation and exploratory statistical analysis.
+
+## Mentors
+
+**Alex Gibberd** (_a.gibberd@lancaster.ac.uk_). Lecturer in Statistics at Lancaster University with expertise in changepoint and dynamic network analysis methodology. Teaches R via the MSc Data-Science masters programme.
+**Benjamin Bach** (_bbach@inf.ed.ac.uk_). Lecturer in Design Informatics at the University of Edinburgh. Expertise in data visualization and human computer interaction, visual analytics, as well as visualization of temporal and relational data.
+**Dan Grosse**
+
+
+## References (if not already in the text)
+
+[1] Li, Tianyi, Gregorio Convertino, Wenbo Wang, Haley Most, Tristan Zajonc, and Yi-Hsun Tsai. "HyperTuner: Visual Analytics for Hyperparameter Tuning by Professionals."
+
+[2] Bach, Benjamin, Nathalie Henry‐Riche, Tim Dwyer, Tara Madhyastha, J‐D. Fekete, and Thomas Grabowski. "Small MultiPiles: Piling time to explore temporal patterns in dynamic networks." In Computer Graphics Forum, vol. 34, no. 3, pp. 31-40. 2015.
+
+[3] Vogogias, Athanasios, Jessie Kennedy, Daniel Archambault, Benjamin Bach, V. Anne Smith, and Hannah Currant. "BayesPiles: Visualisation Support for Bayesian Network Structure Learning." ACM Transactions on Intelligent Systems and Technology (TIST) 10, no. 1 (2018): 5.
+
+[4] Bach, Benjamin, Conglei Shi, Nicolas Heulot, Tara Madhyastha, Tom Grabowski, and Pierre Dragicevic. "Time curves: Folding time to visualize patterns of temporal evolution in data." IEEE transactions on visualization and computer graphics 22, no. 1 (2016): 559-568.
+
+
