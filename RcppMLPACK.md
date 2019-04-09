@@ -57,10 +57,10 @@ Students, please post a link to your test results here.
 
   *Course* : Computer Engineering  
 
-  *Solution to Easy Test* : [[https://github.com/theadityasam/rcppmlpacktest/blob/master/easytest.pdf][EasyTest]] 
-                 [[https://github.com/theadityasam/rcppmlpacktest/blob/master/easytest.Rmd][Rmd]]  
+  *Solution to Easy Test* : [EasyTest](https://github.com/theadityasam/rcppmlpacktest/blob/master/easytest.pdf)
+                 [Rmd](https://github.com/theadityasam/rcppmlpacktest/blob/master/easytest.Rmd) 
 
-  *Solution to Medium Test* : [[https://github.com/theadityasam/rcppmlpacktest/blob/master/mediumtest.md][MediumTest]]
+  *Solution to Medium Test* : [MediumTest](https://github.com/theadityasam/rcppmlpacktest/blob/master/mediumtest.md)
 
   *Solution to Hard Test* : On it!
 
