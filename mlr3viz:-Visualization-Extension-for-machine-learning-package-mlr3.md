@@ -20,12 +20,11 @@ mlr package included a lot of visualization features. They will be integrated in
 
 ## Expected impact
 
-Machine learning is very popular both in academic area and in the R community. As one of the most important and comprehensive machine learning package in R, mlr3 needs a visualization package to support its extensive usage in different area. The goal of mlr3viz package is providing user friendly visualization features for machine learning analysis results from mlr3. So that the users can focus on more important aspects of their project and don’t need to worry about data and result visualization from machine learning analysis.
+Machine learning is very popular both in academic area and in the R community. As one of the most important and comprehensive machine learning package in R, mlr3 needs a visualization package to support its extensive usage in different area. The goal of mlr3viz package is providing user friendly visualization features for machine learning analysis results from mlr3. So that the users can focus on more important aspects of their projects and don’t need to worry about data and result visualization from machine learning analysis.
 
 ## Mentors
 
 - Bernd Bischl <bernd.bischl@stat.uni-muenchen.de> is a Professor at the Ludwig-Maximilians-University Munich. He is an expert in machine learning, and the author and maintainer of mlr package.
-- Quanhu Sheng <quanhu.sheng.1@vanderbilt.edu> is an Assistant Professor in Vanderbilt University. He is an expert in bioinformatics, and the author of R package DupChecker.
 - Lars Kotthoff <larsko@uwyo.edu> is an Assistant Professor in University of Wyoming. He is an expert in machine learning, and the author of mlr package.
 
-- Michel Lang <lang@statistik.tu-dortmund.de> is the author of mlr3 package. He doesn't have enough time to be a mentor. But will provide support and help in the mentoring.
+- Michel Lang <lang@statistik.tu-dortmund.de> is the author and maintainer of mlr3 package. He doesn't have enough time to be a mentor. But will provide support and help in the mentoring.
