@@ -153,8 +153,7 @@ Students, please post a link to your test results here.
 <br/> University: Univeristy of the West Indies, Mona Campus <br/>
 <br/> Link to solutions: [Easy](https://github.com/DMills27/aster/blob/master/easy-test.r), Medium - coming soon <br/>
 
-<br/>
  * Shannon Sequeira (sequeira@umn.edu)   
-<br/> University of Minnesota <br/>
-<br/> [Easy solution](https://gist.github.com/ssequeira/8dccb8369981e9f0c03001f44bae92df) <br/>
+University of Minnesota <br/>
+[Easy solution](https://gist.github.com/ssequeira/8dccb8369981e9f0c03001f44bae92df)
 
