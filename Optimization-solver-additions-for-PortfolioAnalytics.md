@@ -110,4 +110,17 @@ Students, please post a link to your test results here.
                         - Financial Engineering (in the Master's degree course)
 
   Solution for "basic": [image files](https://drive.google.com/open?id=1n6d4iZqAw6BWv8NydTGOBWOJvr9Ek00Q)
+----------------------------------------------------------------------------------------------------------------
+
+
+- Name: Xiaokang Feng
+
+  Email: Shawnfeng92@gmail.com, xf10@illinois.edu
+
+  University: the University of Illinois at Urbana-Champaign
+
+  Program: the Master of Science in Financial Engineer, Second Semester
+
+  Solution to all tests: [data, code and result](github.com/Shawnfeng92/GSoC)
+
 
