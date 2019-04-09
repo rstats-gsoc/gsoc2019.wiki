@@ -49,6 +49,21 @@ contacting the mentors above.
 
 Students, please post a link to your test results here.
 
+- *Name* : Aditya Samantaray  
+
+  *Email* : b517003@iiit-bh.ac.in, aditya.samantaray1@gmail.com  
+
+  *University* : International Institute of Information Technology, Bhubaneswar  
+
+  *Course* : Computer Engineering  
+
+  *Solution to Easy Test* : [[https://github.com/theadityasam/rcppmlpacktest/blob/master/easytest.pdf][EasyTest]] 
+                 [[https://github.com/theadityasam/rcppmlpacktest/blob/master/easytest.Rmd][Rmd]]  
+
+  *Solution to Medium Test* : [[https://github.com/theadityasam/rcppmlpacktest/blob/master/mediumtest.md][MediumTest]]
+
+  *Solution to Hard Test* : On it!
+
 **Student name:** Anurag Singh   
 **Email:** singhanurag024@gmail.com  
 **University:** Nitte Meenakshi Institute of Technology, Bangalore, India  
