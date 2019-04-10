@@ -121,6 +121,6 @@ Students, please post a link to your test results here.
 
   Program: the Master of Science in Financial Engineer, Second Semester
 
-  Solution to all tests: [data, code and result](github.com/Shawnfeng92/GSoC)
+  Solution to all tests: [data, code and result](https://github.com/Shawnfeng92/GSoC)
 
 
