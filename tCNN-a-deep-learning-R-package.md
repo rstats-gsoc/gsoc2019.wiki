@@ -60,6 +60,10 @@ Deep learning has been widely implemented in Python framework, however, still ha
 # Solutions of tests
 Students, please post a link to your test results here.
 
+# Students
+
+Ye Wang, 4th year PhD student in Computer Science at Department of Computer Science and Software Engineering, Auburn University, AL, USA.
+
 
 # Reference 
 1. Tibshirani, R. (1996). Regression shrinkage and selection via the lasso. Journal of the Royal Statistical Society: Series B (Methodological), 58, 267-288.
