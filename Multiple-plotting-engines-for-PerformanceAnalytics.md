@@ -95,7 +95,7 @@ Students, please post a link to your test results here.
 
 **Intermediate Test Solution** : [Intermediate](https://github.com/braverock/PerformanceAnalytics/pull/116)
 
-**Hard Test Solution** : [Hard](https://github.com/divyansh997/R_GSoC_PerformanceAnalytics/blob/master/Hard%20Test%20Submission.R)
+**Hard Test Solution** : [Hard(Updated)](https://github.com/divyansh997/R_GSoC_PerformanceAnalytics/blob/master/plotly_timeseries.R) , [Plot Creation File](https://github.com/divyansh997/R_GSoC_PerformanceAnalytics/blob/master/hard_test.pdf) , [Plot 1](https://plot.ly/~divyansh997/21/) , [Plot 2](https://plot.ly/~divyansh997/23/)
 
 **Draft proposal submitted to SummerOfCode website.**
 
