@@ -39,9 +39,9 @@ Test and post a link to your solution on the proposal's wiki page.
 | [[Add Subsampling to Aster Models]] | needs students | Charles J. Geyer and Ruth G. Shaw | C |
 | [[MoMA: Modern Multivariate Analysis in R]] | Potential student | Michael Weylandt, Genevera Allen | Rcpp / Shiny |
 | [[Parallel Coordinate Plots in ggplot2]] | needs student | Heike Hofmann, [[https://github.com/dicook][Di Cook]] |  |
-| [[tCNN a deep learning R package]] | students found | Jun Chen and Li Chen | python & R |
+| [[tCNN a deep learning R package]] | potential students found | Jun Chen and Li Chen | python & R |
 | [[mlr3viz: Visualization Extension for machine learning package mlr3]] | potential students | Bernd Bischl and Lars Kotthoff | |
-| [[ cpVis: Interactive visualization for change point exploration and labeling]] | Student found | Alex Gibberd and Benjamin Bach | JavaScript/D3|
+| [[ cpVis: Interactive visualization for change point exploration and labeling]] | potential Student found | Alex Gibberd and Benjamin Bach | JavaScript/D3|
 
 
 
