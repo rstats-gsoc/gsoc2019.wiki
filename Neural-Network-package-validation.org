@@ -18,7 +18,7 @@ Such a benchmark has never been conducted on R packages so far. This work is ack
 
 ** Details of your coding project
 
-We expect two students with a sound knowledge in nonlinear regression algorithms (BFGS, Levenberg-Marquardt). The purpose of this work is to (1) benchmark the 69 packages (35 packages per student) with 3 to 5 simple datasets; (2) write a comprehensive report on the performance of each package; (3) publish the report in various formats: task view, website, article in the R-Journal. 
+We hope to attract two students with a sound knowledge in nonlinear regression algorithms (BFGS, Levenberg-Marquardt). The purpose of this work is to (1) benchmark the 69 packages (35 packages per student) with 3 to 5 simple datasets; (2) write a comprehensive report on the performance of each package; (3) publish the report in various formats: task view, website, article in the R-Journal. 
 
 (1) A simple code to call each package, test them against the datasets and collect the results is to be written. This can lead to a meta-package to ease the benchmark procedure as well as to perform other benchmarks in the future. 
 
@@ -26,9 +26,9 @@ We expect two students with a sound knowledge in nonlinear regression algorithms
 
 (3) Extend the report to other communication formats: task view, website.
 
-- Student 1 will work on 35 packages from letter A to L, i.e. from package /AMORE/ to package /LilRhino/, publish the results on a website (Rpubs or similar) and write the task view.
+- Project 1 will ideally work on 35 packages from letter A to L, i.e. from package /AMORE/ to package /LilRhino/, publish the results on a website (Rpubs or similar) and write the task view.
 
-- Student 2 will work on 34 packages from letter Z to M, i.e. from package /validann/ to package /monlp/ and write the article to be published in the R-Journal.
+- Project 2 will ideally work on 34 packages from letter Z to M, i.e. from package /validann/ to package /monlp/ and write the article to be published in the R-Journal.
 
 The students will work independently, i.e. develop their own code to evaluate each package, prepare the task view, the website and the R-Journal article but will publish the results in a coordinated way. We expect a table with the 69 packages listed with cells filled with marks like (+/-) (good/not good) (1/2/3/4/5 stars) on several aspects: algorithm name, algorithm convergence, external/internal normalization, availability of a predict function, type of the input (data.frame, matrix, vector, formula), ease of use, score, comments.
 
@@ -75,6 +75,9 @@ Students can apply from February 26, 2019 to April 9, 2019, 18:00 UTC as per the
 
 Interested students:
 
-- Student 1: Mr. Akshaj Verma, B.Sc. 4th year, from Mumbai + Manipal, India
-- Student 2: Ms. Salsabila Mahdi, B. Sc. 2nd year, from Aceh, Indonesia
+- Project 1: 
+  - Mr. Akshaj Verma, B.Sc. 4th year, from Mumbai + Manipal, India
+
+- Project 2: 
+  - Ms. Salsabila Mahdi, B. Sc. 2nd year, from Aceh, Indonesia
 
