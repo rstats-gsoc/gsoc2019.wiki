@@ -2,6 +2,8 @@
 
 A broad class of sparse learning approaches can be formulated as high dimensional Linear Programming (LP) problems. More specifically, many sparse learning methods can be written as a linear program in the following LP problem:
 
+min_x ||x||_1 s.t. ||Ax-b||_inf<= lambda,
+
 where lambda is the tuning parameter. Examples include the Dantzig selector (for linear regression) [2], sparse quantile regression [8], sparse support vector machines [3]. These methods have been widely used in machine learning for high dimensional data analysis[8, 9, 10]. Despite of their popularity, however, their software implementations in R are quite limited. 
 
 This GSOC project aims to develop a new R package -- PaRametric sImplex Method for spArse Learning (PRIMAL) with three key features: 1) It provides a highly efficient optimization engine that solves (1) based on the parametric simplex method, which can efficiently solve large scale sparse learning problems; 2) It also has user interface for a large collection of the LP based sparse learning methods; 3) Besides the estimation procedures, it provides additional functional modules such as data-dependent model selection and model visualization.
