@@ -49,6 +49,19 @@ contacting the mentors above.
 
 Students, please post a link to your test results here.
 
+- **Student name:** Anurag Singh   
+
+  **Email:** singhanurag024@gmail.com
+  
+  **University:** Nitte Meenakshi Institute of Technology, Bangalore, India  
+
+  **Program:** Bachelor of Engineering in Information Science  
+
+  **Solution To Easy Test:** [Easy Test](https://github.com/ashleymavericks/RcppMLPACK2_anurag)
+
+  **Solution To Hard Test:** [Hard Test](https://github.com/ashleymavericks/RcppMLPACK2_anurag/tree/master/Hard%20Test)
+
+
 - *Name* : Aditya Samantaray  
 
   *Email* : b517003@iiit-bh.ac.in, aditya.samantaray1@gmail.com  
@@ -64,10 +77,7 @@ Students, please post a link to your test results here.
 
   *Solution to Hard Test* : On it!
 
-**Student name:** Anurag Singh   
-**Email:** singhanurag024@gmail.com  
-**University:** Nitte Meenakshi Institute of Technology, Bangalore, India  
-**Program:** BE in Information Science  
-**Solution:** [Easy Test](https://github.com/ashleymavericks/RcppMLPACK2_anurag)
+
+
 
 
