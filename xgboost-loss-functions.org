@@ -218,8 +218,8 @@ Solution to Hard Test: [[https://github.com/divyansh997/R_GSoC_xgboost/tree/mast
   *Solution to Medium Test 2* : [[http://rpubs.com/avinashbarnwal/mediumtest2][MediumTest2]]
 [[https://github.com/avinashbarnwal/gsoc/blob/master/answers/Medium2.Rmd][RmdFile]] [[https://github.com/avinashbarnwal/gsoc/blob/master/images/Medium2.png][Change]] 
 
-  *Solution to Medium Test 3* : [[https://github.com/avinashbarnwal/gsoc/blob/master/answers/Medium3.pdf][MediumTest3]] [[https://github.com/avinashbarnwal/gsoc/blob/master/Medium3.tex][Tex]]
+  *Solution to Medium Test 3* : [[https://github.com/avinashbarnwal/gsoc/blob/master/answers/Medium3.pdf][MediumTest3]] [[https://github.com/avinashbarnwal/gsoc/blob/master/answers/Medium3.tex][Tex]]
 
   *Solution to Hard Test* : [[http://rpubs.com/avinashbarnwal/hardtest][HardTest]]
-[[https://github.com/avinashbarnwal/gsoc/blob/master/Hard.Rmd][RmdFile]]
-[[https://github.com/avinashbarnwal/gsoc/blob/master/Hard.md][Change]]
+[[https://github.com/avinashbarnwal/gsoc/blob/master/answers/Hard.Rmd][RmdFile]]
+[[https://github.com/avinashbarnwal/gsoc/blob/master/answers/Hard.md][Change]]
