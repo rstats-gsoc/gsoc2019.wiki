@@ -213,12 +213,12 @@ Solution to Hard Test: [[https://github.com/divyansh997/R_GSoC_xgboost/tree/mast
   *Solution to Easy Test 3* : [[http://rpubs.com/avinashbarnwal/easytest3][EasyTest3]] 
                  [[https://github.com/avinashbarnwal/gsoc/blob/master/easy3.Rmd][RmdFile]]   
   
-  *Solution to Medium Test 1* : [[https://github.com/avinashbarnwal/gsoc/blob/master/Medium1.pdf][MediumTest1]] [[https://github.com/avinashbarnwal/gsoc/blob/master/Medium1.tex][Tex]]
+  *Solution to Medium Test 1* : [[https://github.com/avinashbarnwal/gsoc/blob/master/answers/Medium1.pdf][MediumTest1]] [[https://github.com/avinashbarnwal/gsoc/blob/master/Medium1.tex][Tex]]
 
   *Solution to Medium Test 2* : [[http://rpubs.com/avinashbarnwal/mediumtest2][MediumTest2]]
 [[https://github.com/avinashbarnwal/gsoc/blob/master/Medium2.Rmd][RmdFile]] [[https://github.com/avinashbarnwal/gsoc/blob/master/images/Medium2.png][Change]] 
 
-  *Solution to Medium Test 3* : [[https://github.com/avinashbarnwal/gsoc/blob/master/Medium3.pdf][MediumTest3]] [[https://github.com/avinashbarnwal/gsoc/blob/master/Medium3.tex][Tex]]
+  *Solution to Medium Test 3* : [[https://github.com/avinashbarnwal/gsoc/blob/master/answers/Medium3.pdf][MediumTest3]] [[https://github.com/avinashbarnwal/gsoc/blob/master/Medium3.tex][Tex]]
 
   *Solution to Hard Test* : [[http://rpubs.com/avinashbarnwal/hardtest][HardTest]]
 [[https://github.com/avinashbarnwal/gsoc/blob/master/Hard.Rmd][RmdFile]]
