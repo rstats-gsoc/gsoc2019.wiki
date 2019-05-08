@@ -81,6 +81,8 @@ Interested students:
 - Project 2: 
   - Ms. Salsabila Mahdi, B. Sc. 2nd year, from Aceh, Indonesia
 
+** Accepted students
+
 Both Akshaj Verma and Salsabila Mahdi have been accepted on May 6, 2019 to participate to GSoC 2019. Congratulations to them. The hard work starts.
 
 
