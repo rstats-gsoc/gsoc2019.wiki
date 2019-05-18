@@ -65,7 +65,7 @@ If several students have an equal score after this first serie of questions, a f
 
 ** Solutions of tests
 
-Students, please send your test results at <+-_-+@-+_inmodelia.com> (Patrice Kiener and Christophe Dutang). 
+Students, please send your test results at <+-_-+@-+_inmodelia.com> (P. Kiener and C. Dutang). 
 
 List your answers to the various questions in the body of the email. For the R code, one attached -.R file at a maximum or one -.7z compressed file that concatenates a few -.R (-.Rmd) files. 
 
