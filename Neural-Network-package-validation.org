@@ -47,7 +47,7 @@ Students, please contact mentors below after completing the tests below.
 
 - [[http://www.inmodelia.com/][Patrice Kiener]] <+-_-+@-+_inmodelia.com> is the author of the R packages FatTailsR and RWsearch and has 18 years of experience with neural networks of perceptron type. 
 - [[http://dutangc.free.fr/][Christophe Dutang]] <+-_-+@-+_inmodelia.com> has authored or contributed to more than 10 packages and maintains the task views related to Probability Distributions and Extreme Value Analysis. He also had previous GSOC experience with the markovchain package in 2015 and 2016, see [[https://summerofcode.withgoogle.com/archive/2016/projects/6215670362537984/][https://summerofcode.withgoogle.com/archive/2016/]].
-
+- John Nash is retired Professor of Management in the Telfer School of Management, University of Ottawa. He has worked for approximately half a century in numerical methods for linear algebra and function minimization, in particular with R. See 'optim()' and packages such as optimx, Rvmmin, Rtnmin, Rcgmin, lbfgsb3 and nlsr. However, he also has been active in trying to simplify and unify access to the tools R makes available, that is, the navigation of the package space.
 
 ** Tests
 
