@@ -83,6 +83,18 @@ Interested students:
 
 ** Accepted students
 
-Both Akshaj Verma and Salsabila Mahdi have been accepted on May 6 to participate to GSoC 2019. Congratulations to them. The hard work starts!
+Both Akshaj Verma and Salsabila Mahdi have been accepted on May 6 to participate to GSoC 2019:
+- https://summerofcode.withgoogle.com/projects/#6319761942642688
+- https://summerofcode.withgoogle.com/projects/#5795523770974208
+
+Congratulations to them. The hard work starts!
+
+** Some results (26 August 2019)
+
+Visit:
+- https://akshajverma.com/NNbenchmarkWeb/index.html
+- https://akshajverma.com/NNbenchmarkWeb/notebooks.html
+- https://gist.github.com/ApaBila/cf9765c8ef6776a00cbbaa434439abb0
+
 
 
