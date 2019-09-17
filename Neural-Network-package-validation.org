@@ -91,7 +91,8 @@ Congratulations to them. The hard work starts!
 
 ** Some results (26 August 2019)
 
-Visit:
+49 packages/functions/algorithms have been evaluated during the 3 months work on 12 datasets with different levels of difficulty prepared by Patrice Kiener. One package, [[https://github.com/pkR-pkR/NNbenchmark][NNbenchmark]] and [[https://github.com/pkR-pkR/NNbenchmarkTemplates][49 templates]], one for each algorithm, have been published on GitHub. HTML pages with figures prepared from Rmardown code have been published on Akshaj Verma's website. An article is under preparation. Visit also the summary pages provided by the students:
+
 - https://akshajverma.com/NNbenchmarkWeb/index.html
 - https://akshajverma.com/NNbenchmarkWeb/notebooks.html
 - https://gist.github.com/ApaBila/cf9765c8ef6776a00cbbaa434439abb0
