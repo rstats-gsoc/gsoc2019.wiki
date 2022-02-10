@@ -30,7 +30,7 @@ The task of the student is to improve the R package **sentometrics** doing at le
 All implementations should account for proper parallelization and memory management, and be as fast as possible.
 
 # Expected impact
-The R package **sentometrics**, as initiated during Google Summer of Code 2017, has the ambition to become the go-to package for textual sentiment calculation, aggregation and modelling.  Altogether, the three proposed enhancements to **sentometrics** assure the R community to dispose of a user-friendly, fast and flexible package to gain informative sentiment insights from large collections of texts. 
+The R package **sentometrics**, as initiated during Google Summer of Code 2017, has the ambition to become the go-to package for textual sentiment calculation, aggregation and modelling. Altogether, the proposed enhancements to **sentometrics** would further ensure the R community access to a user-friendly, fast and flexible package to gain informative sentiment insights from large collections of texts. 
 
 # Mentors
 [Samuel Borms](https://github.com/sborms), PhD Researcher,
