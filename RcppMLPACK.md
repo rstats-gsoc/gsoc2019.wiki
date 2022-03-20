@@ -51,7 +51,7 @@ Students, please post a link to your test results here.
 
 - **Student name:** Anurag Singh   
 
-  **Email:** singhanurag024@gmail.com
+  **Email:** email@anuragsingh.dev
   
   **University:** Nitte Meenakshi Institute of Technology, Bangalore, India  
 
